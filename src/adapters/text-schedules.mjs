@@ -4,6 +4,7 @@ import { explicitTextDate, explicitTextEnd, clockTime } from './html.mjs';
 import { extractCalendarSpans, resolveEventDateRoles } from '../lib/date-semantics.mjs';
 
 const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const CLOCK_HINT = /\b(?:\d{1,2}:\d{2}|\d{1,2}\s*[ap]\.?m\.?|noon|midnight)\b/i;
 
 /**
  * Parse explicitly dated rows or heading sections in a publisher's live schedule.
@@ -19,9 +20,9 @@ export function parseTextSchedule(html, plan, context = {}) {
   $('br').replaceWith(' ');
   const options = plan.options || {};
   const events = new Map();
-  const warnings = [];
+  const internalIssues = [];
+  const nonBlockingIssues = [];
   let recognized = 0;
-  let partial = false;
   const series = plainText($(options.seriesSelector || 'h1').first().text());
   const contextText = options.contextSelector ? plainText($(options.contextSelector).text()) : '';
   const defaults = options.defaultTimePattern ? [...contextText.matchAll(new RegExp(options.defaultTimePattern, 'gi'))] : [];
@@ -50,19 +51,32 @@ export function parseTextSchedule(html, plan, context = {}) {
     dateText = dateText.replace(/\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)\s*,?\s*(?=\d{1,2}:\d{2}\s*[ap])/gi, '');
     let start = explicitTextDate(dateText);
     if (!start || !parseDate(start)) {
-      if (!options.followingSections) { partial = true; warnings.push(`Schedule row lacks an explicit valid full date: ${title}`); }
+      if (!options.followingSections) internalIssues.push({ code: 'INVALID_SCHEDULE_DATE', title,
+        reason: `Schedule row lacks an explicit valid full date: ${title}` });
       continue;
     }
     if (/^(?:TBD|TBA|to be announced)$/i.test(title)) {
-      if (!speaker || !series) { partial = true; warnings.push('A dated talk has neither a published topic nor a named speaker'); continue; }
+      if (!speaker || !series) {
+        internalIssues.push({ code: 'UNIDENTIFIED_DATED_TALK', reason: 'A dated talk has neither a published topic nor a named speaker' });
+        continue;
+      }
       title = `${series} — ${speaker}`;
     }
-    if (start.length === 10 && defaultClock && defaultDay
-      && WEEKDAYS[new Date(`${start}T12:00:00Z`).getUTCDay()].toLowerCase() === defaultDay.toLowerCase()) {
-      start = `${start}T${defaultClock}`;
-    }
-    if (start.length === 10 && options.requirePublishedClock) {
-      partial = true; warnings.push(`No applicable published clock for dated talk: ${title}; retained date precision`);
+    if (start.length === 10) {
+      const weekday = WEEKDAYS[new Date(`${start}T12:00:00Z`).getUTCDay()].toLowerCase();
+      const hasClockHint = options.requirePublishedClock && CLOCK_HINT.test(dateText);
+      if (!hasClockHint && defaultClock && defaultDay?.toLowerCase() === weekday) {
+        start = `${start}T${defaultClock}`;
+      } else if (options.requirePublishedClock) {
+        const applicableDefault = defaults.some(([, day]) => day?.toLowerCase() === weekday);
+        if (hasClockHint || applicableDefault) {
+          internalIssues.push({ code: 'UNPARSED_TALK_CLOCK', title, date: start,
+            reason: `Could not parse an unambiguous published clock for dated talk: ${title}` });
+        } else {
+          nonBlockingIssues.push({ code: 'UNPUBLISHED_TALK_CLOCK', title, date: start,
+            reason: `No applicable published clock for dated talk: ${title}; retained date precision` });
+        }
+      }
     }
     let location = field('location');
     let contextApplies = !locationMatch;
@@ -80,12 +94,19 @@ export function parseTextSchedule(html, plan, context = {}) {
       options.followingSections ? following : rowText].filter(Boolean).join('\n');
     const event = normalizeEvent({ title, start, end: explicitTextEnd(dateText, start), url: plan.url,
       description, location, ...(hybrid ? { mode: 'hybrid' } : {}) }, plan);
-    if (!event) { partial = true; warnings.push(`Published schedule fields are invalid: ${title}`); continue; }
+    if (!event) {
+      internalIssues.push({ code: 'INVALID_SCHEDULE_EVENT', title, reason: `Published schedule fields are invalid: ${title}` });
+      continue;
+    }
     recognized++;
     if (inWindow(event, context)) events.set(event.uid, event);
   }
-  if (!recognized) { partial = true; warnings.push('No explicitly dated schedule rows were recognized; the publisher structure or schedule needs review'); }
-  return { events: [...events.values()], warnings, recognized, ...(partial ? { partial: true } : {}) };
+  if (!recognized) internalIssues.push({ code: 'NO_DATED_SCHEDULE_ROWS',
+    reason: 'No explicitly dated schedule rows were recognized; the publisher structure or schedule needs review' });
+  const partial = internalIssues.length > 0;
+  return { events: [...events.values()], warnings: [...internalIssues, ...nonBlockingIssues].map(({ reason }) => reason),
+    recognized, ...(partial ? { partial: true } : {}), coverage: { version: 1, kind: 'text-schedule',
+      inspectionComplete: !partial, internalIssues, externalIssues: [], nonBlockingIssues } };
 }
 
 /**

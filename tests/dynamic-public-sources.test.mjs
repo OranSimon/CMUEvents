@@ -380,7 +380,8 @@ test('live seminar sections read their advertised clock and per-date exceptions 
   assert.equal(result.partial, undefined);
   const changed = parseTextSchedule(html.replace('Nov. 5, 2026', 'Nov. 6, 2026'), sectionPlan);
   assert.equal(changed.events[1].timePrecision, 'date', 'Thursday default is not borrowed for a Friday');
-  assert.equal(changed.partial, true);
+  assert.equal(changed.partial, undefined);
+  assert.equal(changed.coverage.nonBlockingIssues[0].code, 'UNPUBLISHED_TALK_CLOCK');
   const laterTerm = parseTextSchedule(html.replace('Nov. 5, 2026', 'Nov. 4, 2027'), sectionPlan);
   assert.equal(laterTerm.events[1].location, '', 'old semester room/stream promises do not carry into a newly posted year');
 });

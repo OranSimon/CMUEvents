@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { parseSeminarDirectory, parseSemanticSeminar, advertisedSeminarFeeds, fetchSeminarDirectory } from '../src/adapters/seminar-discovery.mjs';
 import { fetchEvents, combineSourceCoverage } from '../src/adapters/index.mjs';
 import { normalizeEvent } from '../src/lib/normalize.mjs';
+import { normalizeCoverage, validateSourceCoverage } from '../src/lib/source-coverage.mjs';
 import { openStore } from '../src/lib/store.mjs';
 
 const directory = JSON.parse(readFileSync(new URL('./fixtures/seminar-discovery/directory.json', import.meta.url)));
@@ -106,6 +107,53 @@ test('captured directory configuration inspects26 rows without generating weekda
   assert.equal(result.coverage.inspectionComplete, true);
   assert.equal(result.events.length, 0, 'directory weekday/time cannot create any occurrence');
   assert.equal(result.coverage.series.filter(row => !row.url && !row.reusedSourceIds.length).every(row => row.undated), true);
+});
+
+test('an advertised Crypto Seminar date without a published clock keeps date precision and passes publication coverage', async () => {
+  const binding = fixturePlan.options.bindings.find(item => item.name === 'Crypto Seminar');
+  const parent = dirPlan();
+  parent.options.bindings = [binding];
+  const schedule = `
+    <h1>CMU LayerZero CRYPTO SEMINAR</h1>
+    <section><p>The seminar meets every Thursday at 4:30 pm ET.</p></section>
+    <section>Coming Talks</section>
+    <section><p>New Constructions of Designated-Verifier SNARGs for P and Batch-NP</p><p>Aditya Hegde</p><p>Dec. 3, 2026</p></section>
+    <section><p>TBD</p><p>Amit Agarwal</p><p>Feb 4, 2026</p><p>Abstract: TBD</p></section>
+    <section>Previous Talks</section>`;
+  const collect = (windowStart, html = schedule) => fetchEvents(parent, { ...window, windowStart, sourcePlans: [parent],
+    fetchText: async url => url === parent.options.directoryUrl ? dataFor([[binding.name, '', binding.url]]) : html });
+  const publication = result => {
+    const coverage = normalizeCoverage(result.coverage, '2026-12-01T00:02:45Z');
+    return validateSourceCoverage([{ id: parent.id, coverage }], [parent.id], '2026-12-01T00:00:00Z', '2026-12-01T00:03:00Z');
+  };
+
+  const current = await collect(window.windowStart);
+  assert.equal(current.partial, undefined);
+  assert.equal(current.events.length, 1);
+  assert.equal(current.events[0].start, '2026-12-03T21:30:00.000Z');
+  assert.deepEqual(current.coverage.internalIssues, []);
+  const [omission] = current.coverage.nonBlockingIssues;
+  assert.equal(omission.code, 'UNPUBLISHED_TALK_CLOCK');
+  assert.equal(omission.series, binding.name);
+  assert.equal(omission.url, binding.url);
+  assert.equal(omission.title, 'CMU LayerZero CRYPTO SEMINAR — Amit Agarwal');
+  assert.equal(omission.date, '2026-02-04');
+  assert.equal(publication(current).passed, true);
+
+  const historical = await collect('2026-02-01');
+  const event = historical.events.find(item => item.title === omission.title);
+  assert.equal(event.start, '2026-02-04');
+  assert.equal(event.timePrecision, 'date');
+  assert.equal(publication(historical).passed, true);
+
+  const malformed = await collect(window.windowStart, schedule.replace('Feb 4, 2026', 'Feb 4'));
+  assert.equal(malformed.partial, true);
+  assert.equal(publication(malformed).passed, false);
+
+  const unparsedClock = await collect(window.windowStart, schedule.replace('Feb 4, 2026', 'Nov. 6, 2026, 16:30'));
+  assert.equal(unparsedClock.partial, true);
+  assert.equal(unparsedClock.coverage.internalIssues[0].code, 'UNPARSED_TALK_CLOCK');
+  assert.equal(publication(unparsedClock).passed, false);
 });
 
 test('per-run catalog reuse preserves aliases/provenance and official club reposts, and retries in a new run', async () => {
