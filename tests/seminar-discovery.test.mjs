@@ -6,6 +6,7 @@ import { fetchEvents, combineSourceCoverage } from '../src/adapters/index.mjs';
 import { normalizeEvent } from '../src/lib/normalize.mjs';
 import { normalizeCoverage, validateSourceCoverage } from '../src/lib/source-coverage.mjs';
 import { openStore } from '../src/lib/store.mjs';
+import { loadPlans } from '../src/config.mjs';
 
 const directory = JSON.parse(readFileSync(new URL('./fixtures/seminar-discovery/directory.json', import.meta.url)));
 const fixturePlan = JSON.parse(readFileSync(new URL('./fixtures/seminar-discovery/plan.json', import.meta.url)));
@@ -154,6 +155,53 @@ test('an advertised Crypto Seminar date without a published clock keeps date pre
   assert.equal(unparsedClock.partial, true);
   assert.equal(unparsedClock.coverage.internalIssues[0].code, 'UNPARSED_TALK_CLOCK');
   assert.equal(publication(unparsedClock).passed, false);
+});
+
+test('HCII verifies its empty Drupal schedule for the SCS directory while populated and changed views retain their normal handling', async () => {
+  const sourcePlans = loadPlans();
+  const hcii = sourcePlans.find(source => source.id === '83459e4d2608');
+  const directoryPlan = sourcePlans.find(source => source.options.format === 'scs-directory');
+  const parent = { ...directoryPlan, options: { ...directoryPlan.options, fallbackSourceId: undefined } };
+  const binding = parent.options.bindings.find(item => item.sourceId === hcii.id);
+  const schedule = content => `<main>
+    <nav><a href="${hcii.url}">Upcoming Seminars</a></nav>
+    <div id="block-hcii-content"><div class="views-element-container">
+      <div class="seminars-table view-id-upcoming_seminars view-display-id-page_1">${content}</div>
+    </div></div></main>`;
+  const requests = [];
+  const context = html => ({ ...window, sourcePlans: [hcii, parent], fetchText: async url => {
+    requests.push(url);
+    if (url === parent.options.directoryUrl) return dataFor([[binding.name, '', binding.url]]);
+    if (url === hcii.fetchUrl) return html;
+    throw new Error('HTTP 404');
+  } });
+
+  const emptyPage = schedule('\n  ');
+  const emptyContext = context(emptyPage);
+  const empty = await fetchEvents(hcii, emptyContext);
+  assert.deepEqual(empty.events, []);
+  assert.equal(empty.partial, undefined);
+  assert.equal(empty.coverage.inspectionComplete, true);
+  const directoryResult = await fetchEvents(parent, emptyContext);
+  assert.equal(directoryResult.coverage.inspectionComplete, true);
+  assert.deepEqual(directoryResult.coverage.internalIssues, []);
+  assert.equal(directoryResult.coverage.series[0].processed, true);
+  assert.deepEqual(requests, [hcii.fetchUrl, parent.options.directoryUrl]);
+
+  const rows = `<table class="views-table"><tbody><tr>
+    <td><time datetime="2026-12-10T16:00:00-05:00">Thursday</time></td>
+    <td headers="view-title-table-column"><a href="/news/seminars/example">Example Seminar</a></td>
+  </tr></tbody></table>`;
+  const populated = await fetchEvents(hcii, context(schedule(rows)));
+  assert.deepEqual(populated.events.map(event => [event.title, event.start]), [['Example Seminar', '2026-12-10T21:00:00.000Z']]);
+  assert.equal(populated.coverage.inspectionComplete, true);
+
+  for (const html of [emptyPage.replace('page_1', 'page_2'), schedule('Loading upcoming seminars'),
+    schedule('<div></div>'), schedule(rows.replace(/<time.*?<\/time>/, 'Date pending'))]) {
+    const invalid = await fetchEvents(hcii, context(html));
+    assert.equal(invalid.unsupported, true);
+    assert.equal(invalid.coverage.inspectionComplete, false);
+  }
 });
 
 test('per-run catalog reuse preserves aliases/provenance and official club reposts, and retries in a new run', async () => {

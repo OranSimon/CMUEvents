@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-06T20:18:51.521Z",
+  "generatedAt": "2026-12-05T19:47:18.929Z",
   "catalogCount": 317,
   "statusDefinitions": {
     "active": "An implemented adapter is scheduled for automatic extraction.",
@@ -7654,15 +7654,17 @@
         "eventSelector": "table.views-table tbody tr",
         "dateSelector": "time",
         "titleSelector": "td[headers=\"view-title-table-column\"] a",
-        "linkSelector": "td[headers=\"view-title-table-column\"] a"
+        "linkSelector": "td[headers=\"view-title-table-column\"] a",
+        "emptySelector": "main #block-hcii-content > .views-element-container:only-child > .seminars-table.view-id-upcoming_seminars.view-display-id-page_1:only-child:not(:has(*))",
+        "emptyPattern": "^\\s*$"
       },
-      "strategy": "Parse structured event data and explicitly dated event blocks, then follow event detail links for missing fields.",
+      "strategy": "Parse dated Drupal seminar rows and follow their detail links. Recognize the structurally empty Upcoming Seminars view when there are no published rows.",
       "reason": "",
       "evidence": {
         "anonymousAccessVerified": true,
-        "checkedAt": "2026-10-20T21:46:31.229552+00:00",
+        "checkedAt": "2026-12-05T19:46:53Z",
         "httpStatus": 200,
-        "structure": "Drupal seminar rows with machine-readable time datetime attributes."
+        "structure": "Populated Drupal views use seminar rows with time datetime attributes. The server returns the scoped upcoming page_1 view with only whitespace and no child elements when the list is empty."
       }
     },
     {

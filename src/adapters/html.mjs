@@ -390,7 +390,7 @@ export function parseHtml(html, plan = {}, context = {}) {
   if (options.detailLinks && !options.detailLinkSelector && !detailLinks.size) {
     $('main a[href],article a[href],#main a[href]').each((_, element) => {
       const href = absoluteUrl($(element).attr('href'), base);
-      if (href && htmlDetailUrl(href) && /\/(?:event|events|calendar|seminar|seminars)\/(?!$)[^?#]+/i.test(new URL(href).pathname)
+      if (href && href !== base && htmlDetailUrl(href) && /\/(?:event|events|calendar|seminar|seminars)\/(?!$)[^?#]+/i.test(new URL(href).pathname)
         && plainText($(element).text()).length > 8 && new URL(href).origin === new URL(base).origin) detailLinks.add(href);
     });
   }
