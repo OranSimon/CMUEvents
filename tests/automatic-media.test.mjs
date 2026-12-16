@@ -8,6 +8,7 @@ import { createCanvas } from '@napi-rs/canvas';
 import { extractMedia, parseOcrTsv } from '../src/lib/media-ocr.mjs';
 import { mediaDates, mediaClock, parseMediaPoster, parseMediaTable, fetchAutomaticMedia } from '../src/adapters/automatic-media.mjs';
 import { fetchEvents } from '../src/adapters/index.mjs';
+import { loadPlans } from '../src/config.mjs';
 
 const plan = { id: 'media-test', url: 'https://example.edu/seminars', adapter: 'html', options: { timezone: 'America/New_York' } };
 const lti = JSON.parse(await readFile(new URL('./fixtures/automatic-media/lti.json', import.meta.url), 'utf8'));
@@ -49,6 +50,26 @@ test('real LTI OCR rows keep geometric pairing, printed clock labels, and DST', 
   assert.equal(result.partial, false, 'uncertain speaker metadata does not erase complete occurrence coverage');
   assert.match(result.warnings.join(' '), /Speaker text is uncertain/);
   assert.ok(result.events.every(event => !event.title.includes('Mohit lyyer')));
+});
+
+test('LTI discovers the semester table across heading levels and skips unrelated posters', async () => {
+  const source = loadPlans().find(plan => plan.id === '528193392a78');
+  const collect = heading => fetchEvents(source, {
+    fetchText: async () => `<h2>Upcoming Speaker</h2><p><img src="poster.png"></p>
+      <${heading}><a id="schedule"></a>Fall 2026 Schedule</${heading}><p><img src="term.png"></p>
+      <h2>Past Speakers</h2><p><img src="archive.png"></p>`,
+    fetchBytes: async () => Buffer.from('schedule'),
+    extractMedia: async () => lti,
+  });
+  for (const heading of ['h1', 'h2', 'h3', 'h4']) {
+    const result = await collect(heading);
+    assert.deepEqual(result.coverage.assets.map(asset => asset.url), [new URL('term.png', source.url).href]);
+    assert.equal(result.events.length, 13);
+    assert.equal(result.coverage.inspectionComplete, true);
+  }
+  const missing = await collect('div');
+  assert.equal(missing.coverage.inspectionComplete, false);
+  assert.deepEqual(missing.events, []);
 });
 
 test('the same raw image cannot acquire a new semester year that conflicts with its printed weekday', () => {

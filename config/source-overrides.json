@@ -4750,7 +4750,7 @@
         "reviewedFragmentsOnly": true,
         "automaticMedia": [
           {
-            "selector": "h1:contains(\"Schedule\") + p img",
+            "selector": ":is(h1,h2,h3,h4):icontains(\"Schedule\") + p img",
             "profile": "table",
             "yearHeadingPattern": "^(?:Fall|Spring|Summer|Winter)\\s+20\\d{2}\\s+Schedule",
             "seriesTitle": "LTI Colloquium"

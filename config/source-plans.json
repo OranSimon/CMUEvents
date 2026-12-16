@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:47:18.929Z",
+  "generatedAt": "2026-12-16T06:06:27.406Z",
   "catalogCount": 317,
   "statusDefinitions": {
     "active": "An implemented adapter is scheduled for automatic extraction.",
@@ -7684,7 +7684,7 @@
         "reviewedFragmentsOnly": true,
         "automaticMedia": [
           {
-            "selector": "h1:contains(\"Schedule\") + p img",
+            "selector": ":is(h1,h2,h3,h4):icontains(\"Schedule\") + p img",
             "profile": "table",
             "yearHeadingPattern": "^(?:Fall|Spring|Summer|Winter)\\s+20\\d{2}\\s+Schedule",
             "seriesTitle": "LTI Colloquium"
