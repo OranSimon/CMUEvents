@@ -5,44 +5,44 @@
     "searchSchema": 1,
     "searchEngineVersion": "7.2.0",
     "mode": "static",
-    "generatedAt": "2026-12-16T20:21:22.346Z",
-    "lastUpdated": "2026-12-16T20:21:17.761Z",
+    "generatedAt": "2026-12-17T17:13:22.516Z",
+    "lastUpdated": "2026-12-17T17:13:19.465Z",
     "updateIntervalHours": 24,
     "staleAfterHours": 48,
-    "eventCount": 2439,
+    "eventCount": 2408,
     "sourceCount": 317,
     "sourceRepository": "https://github.com/OranSimon/CMUEvents",
     "workflowUrl": "https://github.com/OranSimon/CMUEvents/actions/workflows/daily-pages.yml"
   },
   "quality": {
-    "eventCount": 2439,
+    "eventCount": 2408,
     "sourceCount": 317,
     "checkedSources": 276,
     "completeSources": 254,
     "successRatio": 0.9202898550724637,
-    "previousEventCount": 2440,
-    "retainedRatio": 0.9995901639344262,
+    "previousEventCount": 2439,
+    "retainedRatio": 0.9872898728987289,
     "allowEventDrop": false
   },
   "refresh": {
-    "startedAt": "2026-12-16T20:13:59.603Z",
-    "completedAt": "2026-12-16T20:21:17.761Z",
+    "startedAt": "2026-12-17T17:11:09.431Z",
+    "completedAt": "2026-12-17T17:13:19.465Z",
     "total": 276,
     "completed": 276,
-    "ok": 144,
-    "empty": 107,
+    "ok": 135,
+    "empty": 116,
     "undated": 3,
     "error": 22,
-    "totalEvents": 2439,
+    "totalEvents": 2408,
     "transfers": {
-      "requests": 766,
+      "requests": 767,
       "cacheHits": 0,
-      "bytes": 685186142
+      "bytes": 685210482
     }
   },
   "coverage": {
     "version": 1,
-    "checkedAt": "2026-12-16T20:21:22.343Z",
+    "checkedAt": "2026-12-17T17:13:22.514Z",
     "passed": true,
     "sourceCount": 14,
     "passedSources": 14,
@@ -272,7 +272,7 @@
               "methods": [
                 "catalog_source_reuse"
               ],
-              "currentEvents": 3,
+              "currentEvents": 2,
               "scopeNote": "Use the official current /seminars/ index reached from the legacy /seminar2025/ page, rather than pinning April 2025."
             },
             {
@@ -515,7 +515,7 @@
               "methods": [
                 "catalog_source_reuse"
               ],
-              "currentEvents": 1
+              "currentEvents": 2
             },
             {
               "name": "SCS Professional Seminar",
@@ -531,7 +531,7 @@
               "currentEvents": 0
             }
           ],
-          "checkedAt": "2026-12-16T20:16:14.924Z"
+          "checkedAt": "2026-12-17T17:12:27.301Z"
         }
       },
       {
@@ -2078,7 +2078,7 @@
               }
             }
           ],
-          "checkedAt": "2026-12-16T20:16:07.481Z"
+          "checkedAt": "2026-12-17T17:12:42.982Z"
         }
       },
       {
@@ -2096,7 +2096,7 @@
           "internalIssues": [],
           "externalIssues": [],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-16T20:15:21.400Z"
+          "checkedAt": "2026-12-17T17:12:18.142Z"
         }
       },
       {
@@ -3007,7 +3007,7 @@
               "notes": []
             }
           ],
-          "checkedAt": "2026-12-16T20:15:26.980Z"
+          "checkedAt": "2026-12-17T17:12:23.634Z"
         }
       },
       {
@@ -3197,7 +3197,7 @@
               "evidence": "v2fall-2022-socialist-seminar-graphic.png"
             }
           ],
-          "checkedAt": "2026-12-16T20:16:03.840Z"
+          "checkedAt": "2026-12-17T17:12:45.812Z"
         }
       },
       {
@@ -3251,7 +3251,7 @@
               "method": "semantic_public_html"
             }
           ],
-          "checkedAt": "2026-12-16T20:15:45.761Z"
+          "checkedAt": "2026-12-17T17:12:29.525Z"
         }
       },
       {
@@ -3269,7 +3269,7 @@
           "internalIssues": [],
           "externalIssues": [],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-16T20:15:49.767Z"
+          "checkedAt": "2026-12-17T17:12:32.134Z"
         }
       },
       {
@@ -3301,7 +3301,7 @@
               "recognized": 12
             }
           ],
-          "checkedAt": "2026-12-16T20:16:00.420Z"
+          "checkedAt": "2026-12-17T17:12:29.519Z"
         }
       },
       {
@@ -4618,7 +4618,7 @@
               "totalPages": 51
             }
           ],
-          "checkedAt": "2026-12-16T20:21:15.788Z"
+          "checkedAt": "2026-12-17T17:13:17.905Z"
         }
       },
       {
@@ -4671,7 +4671,7 @@
             }
           ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-16T20:16:12.510Z"
+          "checkedAt": "2026-12-17T17:12:45.794Z"
         }
       },
       {
@@ -4689,7 +4689,7 @@
           "internalIssues": [],
           "externalIssues": [],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-16T20:16:09.149Z"
+          "checkedAt": "2026-12-17T17:12:45.813Z"
         }
       },
       {
@@ -4888,7 +4888,7 @@
               "reason": "The official card supplies a title, full date and registration link; optional detail enrichment is unavailable for this link. No clock time was inferred."
             }
           ],
-          "checkedAt": "2026-12-16T20:16:14.859Z"
+          "checkedAt": "2026-12-17T17:12:47.230Z"
         }
       },
       {
@@ -4937,7 +4937,7 @@
           "excludedHistorical": 0,
           "excludedNonEvent": 0,
           "unresolved": 0,
-          "checkedAt": "2026-12-16T20:16:16.490Z"
+          "checkedAt": "2026-12-17T17:12:48.429Z"
         }
       },
       {
@@ -5255,62 +5255,15 @@
               "evidence": "cause---gamble_heinz-speaker-series4.jpg"
             }
           ],
-          "checkedAt": "2026-12-16T20:16:36.415Z"
+          "checkedAt": "2026-12-17T17:13:07.363Z"
         }
       }
     ]
   },
   "eventExclusions": {
-    "checkedAt": "2026-12-16T20:21:22.296Z",
-    "count": 87,
+    "checkedAt": "2026-12-17T17:13:22.485Z",
+    "count": 85,
     "records": [
-      {
-        "uid": "livewhale:33083:range:2026-11-25",
-        "title": "Thanksgiving Break; University Closed",
-        "url": "https://events.cmu.edu/live/events/33058-thanksgiving-break-university-closed",
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "fc7db2cca6a2"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "livewhale:33091:range:2026-12-24",
-        "title": "Winter Break",
-        "url": "https://events.cmu.edu/live/events/33065-winter-break",
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "fc7db2cca6a2"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "livewhale:33095:range:2026-12-31",
-        "title": "Winter Break",
-        "url": "https://events.cmu.edu/live/events/33066-winter-break",
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "aa8390d8ece6",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "e8b71eac1119",
-          "fc7db2cca6a2"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
       {
         "uid": "livewhale:33106:range:2027-03-08",
         "title": "Spring Break; No Classes",
@@ -5330,40 +5283,68 @@
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
-        "uid": "livewhale:36639:range:2026-08-31",
-        "title": "A Crucible of Change: Carnegie Tech and World War I",
-        "url": "https://library.cmu.edu/about/exhibits/crucible-of-change",
+        "uid": "livewhale:33138:range:2027-05-08",
+        "title": "Reading Day",
+        "url": "https://events.cmu.edu/live/events/33074-reading-day",
         "sourceIds": [
-          "07130c683752",
+          "064e900f29b4",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
           "e8b71eac1119"
         ],
         "code": "date-window",
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
-        "uid": "livewhale:37722:range:2026-12-24",
-        "title": "University Closed",
-        "url": "https://events.cmu.edu/live/events/31807-university-closed",
+        "uid": "livewhale:33150:range:2027-05-14",
+        "title": "Commencement",
+        "url": "https://events.cmu.edu/live/events/33076-commencement",
         "sourceIds": [
-          "077418c6adc0",
-          "39b33e741d31",
-          "c7a2fb7ee246",
-          "fe717318a657"
+          "064e900f29b4",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
         ],
         "code": "date-window",
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
-        "uid": "livewhale:37723:range:2026-12-28",
-        "title": "University Closed",
-        "url": "https://events.cmu.edu/live/events/31808-university-closed",
+        "uid": "livewhale:37184:range:2026-12-24",
+        "title": "Winter Break",
+        "url": "https://events.cmu.edu/physics/event/37184-winter-break",
         "sourceIds": [
-          "077418c6adc0",
-          "39b33e741d31",
-          "982c26d90129",
-          "c7a2fb7ee246",
-          "e8b71eac1119",
-          "fe717318a657"
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
+      },
+      {
+        "uid": "livewhale:37398:range:2027-03-19",
+        "title": "Prospective PhD Student Visiting Weekend",
+        "url": "https://events.cmu.edu/physics/event/37398-prospective-phd-student-visiting-weekend",
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
+      },
+      {
+        "uid": "livewhale:36639:range:2026-08-31",
+        "title": "A Crucible of Change: Carnegie Tech and World War I",
+        "url": "https://library.cmu.edu/about/exhibits/crucible-of-change",
+        "sourceIds": [
+          "07130c683752",
+          "e8b71eac1119"
         ],
         "code": "date-window",
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
@@ -5402,28 +5383,28 @@
         "reason": "The published title and instructions identify a submission, registration or administrative deadline rather than an activity session."
       },
       {
-        "uid": "livewhale:34750:range:2026-10-26T10:00:00.000Z",
-        "title": "Open Enrollment for 2027 Benefits",
-        "url": "https://events.cmu.edu/hr/event/34750-open-enrollment-for-2027-benefits",
+        "uid": "livewhale:37000:range:2026-12-24",
+        "title": "University Closed",
+        "url": "https://events.cmu.edu/live/events/31807-university-closed",
         "sourceIds": [
-          "15e1f25e2dd5",
-          "e8b71eac1119",
-          "f924f93134be"
+          "39b33e741d31",
+          "cdd4d5698566",
+          "fe717318a657"
         ],
-        "code": "registration-window",
+        "code": "date-window",
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
-        "uid": "https://www.cs.cmu.edu/calendar/215533284",
-        "title": "FINAL GRADES - Deadline",
-        "url": "https://www.cs.cmu.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D215533284",
+        "uid": "livewhale:37001:range:2026-12-28",
+        "title": "University Closed",
+        "url": "https://events.cmu.edu/live/events/31808-university-closed",
         "sourceIds": [
-          "26680f057d80",
-          "426866c33d9d",
-          "d5814b89c528"
+          "39b33e741d31",
+          "cdd4d5698566",
+          "fe717318a657"
         ],
-        "code": "administrative-deadline",
-        "reason": "The published title and instructions identify a submission, registration or administrative deadline rather than an activity session."
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
         "uid": "livewhale:37004:2027-03-01",
@@ -5431,6 +5412,7 @@
         "url": "https://events.cmu.edu/live/events/31815-semester-drop-deadline-withdrawal-grade-assigned-after",
         "sourceIds": [
           "39b33e741d31",
+          "cdd4d5698566",
           "d93abdb4309a",
           "e8b71eac1119",
           "e8b71eac1119",
@@ -5445,6 +5427,7 @@
         "url": "https://events.cmu.edu/live/events/31820-spring-break-no-classes",
         "sourceIds": [
           "39b33e741d31",
+          "cdd4d5698566",
           "e8b71eac1119",
           "fe717318a657"
         ],
@@ -5512,6 +5495,48 @@
           "e8b71eac1119"
         ],
         "code": "registration-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
+      },
+      {
+        "uid": "livewhale:33080:range:2026-11-25",
+        "title": "Thanksgiving Break; University Closed",
+        "url": "https://events.cmu.edu/live/events/33058-thanksgiving-break-university-closed",
+        "sourceIds": [
+          "58220d8df81e",
+          "be4c1ac74f16",
+          "fc7db2cca6a2"
+        ],
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
+      },
+      {
+        "uid": "livewhale:33088:range:2026-12-24",
+        "title": "Winter Break",
+        "url": "https://events.cmu.edu/live/events/33065-winter-break",
+        "sourceIds": [
+          "58220d8df81e",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "be4c1ac74f16",
+          "fc7db2cca6a2"
+        ],
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
+      },
+      {
+        "uid": "livewhale:33092:range:2026-12-31",
+        "title": "Winter Break",
+        "url": "https://events.cmu.edu/live/events/33066-winter-break",
+        "sourceIds": [
+          "58220d8df81e",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "be4c1ac74f16",
+          "e8b71eac1119",
+          "fc7db2cca6a2"
+        ],
+        "code": "date-window",
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
@@ -5709,6 +5734,17 @@
         "reason": "The publisher describes venue/office availability rather than an activity session."
       },
       {
+        "uid": "livewhale:34897:2027-06-16",
+        "title": "Coulter Welcome Center Closed",
+        "url": "https://events.cmu.edu/admission/event/34897-coulter-welcome-center-closed",
+        "sourceIds": [
+          "59a00f8db799",
+          "e8b71eac1119"
+        ],
+        "code": "availability-notice",
+        "reason": "The publisher describes venue/office availability rather than an activity session."
+      },
+      {
         "uid": "livewhale:37669:range:2027-03-06",
         "title": "Coulter Welcome Center Closed",
         "url": "https://events.cmu.edu/admission/event/37669-coulter-welcome-center-closed",
@@ -5729,17 +5765,6 @@
         ],
         "code": "date-window",
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "84abc1f41fd03c09638b8a3c87081d3d552026_2:30:16_PM@campusgroups.com",
-        "title": "HOLD for MCC Workshop",
-        "url": "https://tartanconnect.cmu.edu/rsvp?id=1935955",
-        "sourceIds": [
-          "5d10172e6358",
-          "da985925fb40"
-        ],
-        "code": "administrative-hold",
-        "reason": "The publisher identifies an administrative calendar reservation, not a public activity."
       },
       {
         "uid": "ba0d4ce79b7887418a33a1ab767ef583982026_11:54:32_PM@campusgroups.com",
@@ -5804,30 +5829,6 @@
         "reason": "This multi-day interval is a merchandise ordering/sales window, not an activity session."
       },
       {
-        "uid": "livewhale:33137:range:2027-05-08",
-        "title": "Reading Day",
-        "url": "https://events.cmu.edu/live/events/33074-reading-day",
-        "sourceIds": [
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "livewhale:33149:range:2027-05-14",
-        "title": "Commencement",
-        "url": "https://events.cmu.edu/live/events/33076-commencement",
-        "sourceIds": [
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
         "uid": "livewhale:31793:range:2026-11-16",
         "title": "Spring 2027 Registration",
         "url": "https://events.cmu.edu/academic-calendar/event/31793-spring-2027-registration",
@@ -5840,29 +5841,7 @@
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
-        "uid": "livewhale:37184:range:2026-12-24",
-        "title": "Winter Break",
-        "url": "https://events.cmu.edu/physics/event/37184-winter-break",
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "livewhale:37398:range:2027-03-19",
-        "title": "Prospective PhD Student Visiting Weekend",
-        "url": "https://events.cmu.edu/physics/event/37398-prospective-phd-student-visiting-weekend",
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "6b21a46c151d2",
+        "uid": "6b2412080a453",
         "title": "FINAL GRADES - Deadline",
         "url": "https://csd.cmu.edu/ical/ical.ics",
         "sourceIds": [
@@ -6263,10 +6242,10 @@
   },
   "eventMerges": {
     "version": 1,
-    "inputOccurrences": 3548,
-    "outputOccurrences": 2526,
-    "mergedGroups": 698,
-    "absorbedOccurrences": 1022,
+    "inputOccurrences": 3545,
+    "outputOccurrences": 2493,
+    "mergedGroups": 703,
+    "absorbedOccurrences": 1052,
     "groups": [
       {
         "id": "b2bf53b5e8bdd248e1b75982",
@@ -6291,7 +6270,7 @@
         "title": "GenAI Center of Excellence (CoE)",
         "start": "2027-01-19T13:30:00.000Z",
         "end": "2027-01-19T21:00:00.000Z",
-        "sourceOccurrences": 5,
+        "sourceOccurrences": 4,
         "reasons": [
           "shared-event-link"
         ],
@@ -6300,7 +6279,6 @@
           "0173f91a44f2",
           "580e4a2ea37b",
           "982c26d90129",
-          "c7a2fb7ee246",
           "e8b71eac1119"
         ],
         "originalUrls": [
@@ -6523,7 +6501,7 @@
         "title": "Getting Started - An Overview of the Reappointment, Promotion and Tenure Process",
         "start": "2027-02-17T15:00:00.000Z",
         "end": "2027-02-17T16:30:00.000Z",
-        "sourceOccurrences": 5,
+        "sourceOccurrences": 6,
         "reasons": [
           "copied-description",
           "shared-event-link"
@@ -6531,7 +6509,9 @@
         "sourceConflicts": [],
         "sourceIds": [
           "01978dd6e627",
+          "064e900f29b4",
           "aa8390d8ece6",
+          "afe4cdd6eb3a",
           "d93abdb4309a",
           "e8b71eac1119"
         ],
@@ -6560,151 +6540,11 @@
         ]
       },
       {
-        "id": "7fa0ac6d369f33e81e08297c",
-        "title": "Thanksgiving Break; University Closed",
-        "start": "2026-11-25",
-        "end": "2026-11-28",
-        "sourceOccurrences": 5,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "fc7db2cca6a2"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33058-thanksgiving-break-university-closed",
-          "https://events.cmu.edu/mcs/event/33058-thanksgiving-break-university-closed"
-        ]
-      },
-      {
-        "id": "533c55495e7867605194c098",
-        "title": "Last Day of Classes",
-        "start": "2026-12-04",
-        "end": "2026-12-05",
-        "sourceOccurrences": 5,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "fc7db2cca6a2"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33059-last-day-of-classes",
-          "https://events.cmu.edu/mcs/event/33059-last-day-of-classes"
-        ]
-      },
-      {
-        "id": "b940744046320b2f544be7c6",
-        "title": "Reading Day",
-        "start": "2026-12-09",
-        "end": "2026-12-10",
-        "sourceOccurrences": 5,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "fc7db2cca6a2"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33061-reading-day",
-          "https://events.cmu.edu/mcs/event/33061-reading-day"
-        ]
-      },
-      {
-        "id": "cb40e43d58410f79ce4fe1f7",
-        "title": "Reading Day",
-        "start": "2026-12-12",
-        "end": "2026-12-13",
-        "sourceOccurrences": 5,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "fc7db2cca6a2"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33063-reading-day",
-          "https://events.cmu.edu/mcs/event/33063-reading-day"
-        ]
-      },
-      {
-        "id": "5666f33ed9336c985cbcc8bc",
-        "title": "Winter Break",
-        "start": "2026-12-24",
-        "end": "2026-12-26",
-        "sourceOccurrences": 5,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "fc7db2cca6a2"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33065-winter-break",
-          "https://events.cmu.edu/mcs/event/33065-winter-break"
-        ]
-      },
-      {
-        "id": "933c8ba1ab217a5fa425ed1d",
-        "title": "Winter Break",
-        "start": "2026-12-31",
-        "end": "2027-01-02",
-        "sourceOccurrences": 7,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "064e900f29b4",
-          "58220d8df81e",
-          "7493d352b89a",
-          "aa8390d8ece6",
-          "afe4cdd6eb3a",
-          "be4c1ac74f16",
-          "e8b71eac1119",
-          "fc7db2cca6a2"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33066-winter-break",
-          "https://events.cmu.edu/mcs/event/33066-winter-break"
-        ]
-      },
-      {
         "id": "38fd0793cc2b8b2e8c4f1a71",
         "title": "Martin Luther King, Jr. Day; No Classes & University Closed",
         "start": "2027-01-18",
         "end": "2027-01-19",
-        "sourceOccurrences": 7,
+        "sourceOccurrences": 8,
         "reasons": [
           "shared-event-link"
         ],
@@ -6712,6 +6552,7 @@
         "sourceIds": [
           "064e900f29b4",
           "58220d8df81e",
+          "68c9b0b21fb8",
           "7493d352b89a",
           "aa8390d8ece6",
           "afe4cdd6eb3a",
@@ -6729,7 +6570,7 @@
         "title": "First Day of Classes",
         "start": "2027-01-19",
         "end": "2027-01-20",
-        "sourceOccurrences": 6,
+        "sourceOccurrences": 7,
         "reasons": [
           "shared-event-link"
         ],
@@ -6737,6 +6578,7 @@
         "sourceIds": [
           "064e900f29b4",
           "58220d8df81e",
+          "68c9b0b21fb8",
           "7493d352b89a",
           "aa8390d8ece6",
           "afe4cdd6eb3a",
@@ -6772,6 +6614,121 @@
         "originalUrls": [
           "https://events.cmu.edu/live/events/33069-spring-break-no-classes",
           "https://events.cmu.edu/mcs/event/33069-spring-break-no-classes"
+        ]
+      },
+      {
+        "id": "f21220db5569cb9720d7416d",
+        "title": "Last Day of Classes",
+        "start": "2027-04-30",
+        "end": "2027-05-01",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33070-last-day-of-classes",
+          "https://events.cmu.edu/mcs/event/33070-last-day-of-classes"
+        ]
+      },
+      {
+        "id": "f75e86296ddba84b939dc96c",
+        "title": "Reading Day",
+        "start": "2027-05-05",
+        "end": "2027-05-06",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33072-reading-day",
+          "https://events.cmu.edu/mcs/event/33072-reading-day"
+        ]
+      },
+      {
+        "id": "d62835f693667d033b20e4d7",
+        "title": "Reading Day",
+        "start": "2027-05-08",
+        "end": "2027-05-10",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33074-reading-day",
+          "https://events.cmu.edu/mcs/event/33074-reading-day"
+        ]
+      },
+      {
+        "id": "66854694ecdb990b8f7ba30b",
+        "title": "Commencement",
+        "start": "2027-05-14",
+        "end": "2027-05-17",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33076-commencement",
+          "https://events.cmu.edu/mcs/event/33076-commencement"
+        ]
+      },
+      {
+        "id": "bcaa762a1e5a137b3f7a1965",
+        "title": "Memorial Day; University Closed",
+        "start": "2027-05-31",
+        "end": "2027-06-01",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33077-memorial-day-university-closed",
+          "https://events.cmu.edu/mcs/event/33077-memorial-day-university-closed"
         ]
       },
       {
@@ -6814,6 +6771,27 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/physics/event/33803-cmupitt-colloquium-loukas-gouskos-brown-university"
+        ]
+      },
+      {
+        "id": "f63f1d1d5a5e14d50f076be6",
+        "title": "CMU/Pitt Colloquium",
+        "start": "2027-04-26T19:30:00.000Z",
+        "end": "2027-04-26T19:30:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "c7cbdbabd4e7",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/33804-cmupitt-colloquium"
         ]
       },
       {
@@ -6921,6 +6899,557 @@
         ]
       },
       {
+        "id": "9b22ee67cb979a69235a92b2",
+        "title": "CMU/Pitt Colloquium: Zoltan Haiman (ISTA Austria)",
+        "start": "2027-05-03T19:30:00.000Z",
+        "end": "2027-05-03T19:30:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "c7cbdbabd4e7",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/35279-cmupitt-colloquium-zoltan-haiman-ista-austria"
+        ]
+      },
+      {
+        "id": "b3067e68fba44fe7d83be532",
+        "title": "Dickson Prize in Science Award Ceremony and Lecture: Meg Urry",
+        "start": "2027-03-18",
+        "end": "2027-03-19",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37117-dickson-prize-in-science-award-ceremony-and"
+        ]
+      },
+      {
+        "id": "c8b811cfe0b73dace78f06c3",
+        "title": "Physics Faculty Visits with Meg Urry (Dickson Prize Recipient)",
+        "start": "2027-03-19T13:00:00.000Z",
+        "end": "2027-03-19T17:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37118-physics-faculty-visits-with-meg-urry-dickson-prize"
+        ]
+      },
+      {
+        "id": "8fee2e1b638e6ae2d99edd4f",
+        "title": "Winter Break",
+        "start": "2026-12-24",
+        "end": "2027-01-02",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37184-winter-break"
+        ]
+      },
+      {
+        "id": "b62a4f6cd97667a8d88a28aa",
+        "title": "Prospective PhD Student Visiting Weekend",
+        "start": "2027-03-19",
+        "end": "2027-03-21",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37398-prospective-phd-student-visiting-weekend"
+        ]
+      },
+      {
+        "id": "195cee283262f860fd17abeb",
+        "title": "Faculty Meeting on PhD Candidacy",
+        "start": "2027-01-15T19:30:00.000Z",
+        "end": "2027-01-15T21:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37457-faculty-meeting-on-phd-candidacy"
+        ]
+      },
+      {
+        "id": "7908cca7444a52fc729ebbf4",
+        "title": "CMU Physics Colloquium - Adrian Bayer (MIT)",
+        "start": "2027-01-21T16:00:00.000Z",
+        "end": "2027-01-21T17:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37557-cmu-physics-colloquium-adrian-bayer-mit"
+        ]
+      },
+      {
+        "id": "ad185820c49ee3c1ff16da02",
+        "title": "CMU Physics Colloquium - Joshua Speagle (University of Toronto)",
+        "start": "2027-01-25T20:30:00.000Z",
+        "end": "2027-01-25T21:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37558-cmu-physics-colloquium-joshua-speagle-university-of-to"
+        ]
+      },
+      {
+        "id": "9c6f569b94d1f2bd54babe18",
+        "title": "Pitt/CMU AstroLunch",
+        "start": "2027-01-22T16:00:00.000Z",
+        "end": "2027-01-22T17:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37559-pittcmu-astrolunch"
+        ]
+      },
+      {
+        "id": "3081f151de87cbd3c554d09d",
+        "title": "CMU/Pitt AstroLunch: Aditya Vijaykumar (Caltech)",
+        "start": "2027-01-29T16:00:00.000Z",
+        "end": "2027-01-29T17:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37560-cmupitt-astrolunch-aditya-vijaykumar-caltech"
+        ]
+      },
+      {
+        "id": "2942e5daf27646a802043eb1",
+        "title": "Pitt/CMU AstroLunch",
+        "start": "2027-02-05T16:00:00.000Z",
+        "end": "2027-02-05T17:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37561-pittcmu-astrolunch"
+        ]
+      },
+      {
+        "id": "8caf0c69b7a67e6fbf01baec",
+        "title": "CMU/Pitt AstroLunch: Kishalay De (Columbia)",
+        "start": "2027-02-12T16:00:00.000Z",
+        "end": "2027-02-12T17:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37562-cmupitt-astrolunch-kishalay-de-columbia"
+        ]
+      },
+      {
+        "id": "e22189d080f25df3ec009ebd",
+        "title": "Pitt/CMU AstroLunch",
+        "start": "2027-02-19T16:00:00.000Z",
+        "end": "2027-02-19T17:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37563-pittcmu-astrolunch"
+        ]
+      },
+      {
+        "id": "ee34d02c30a32a4710838f25",
+        "title": "CMU/Pitt AstroLunch: Chengcheng Xin (Harvard)",
+        "start": "2027-02-26T16:00:00.000Z",
+        "end": "2027-02-26T17:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37564-cmupitt-astrolunch-chengcheng-xin-harvard"
+        ]
+      },
+      {
+        "id": "655ffa3b71aa8bb05a86d143",
+        "title": "Pitt/CMU AstroLunch: Charlie Mpetha (NASA Goddard)",
+        "start": "2027-03-19T15:00:00.000Z",
+        "end": "2027-03-19T16:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37565-pittcmu-astrolunch-charlie-mpetha-nasa-goddard"
+        ]
+      },
+      {
+        "id": "f2bcc28623f1e84c9204d454",
+        "title": "CMU/Pitt AstroLunch: Shun-Sheng Li (Stanford)",
+        "start": "2027-03-26T15:00:00.000Z",
+        "end": "2027-03-26T16:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37566-cmupitt-astrolunch-shun-sheng-li-stanford"
+        ]
+      },
+      {
+        "id": "4fe2b396add15e62d0565623",
+        "title": "Pitt/CMU AstroLunch",
+        "start": "2027-04-02T15:00:00.000Z",
+        "end": "2027-04-02T16:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37567-pittcmu-astrolunch-copy"
+        ]
+      },
+      {
+        "id": "457139838b1aec590504a3b9",
+        "title": "Pitt/CMU AstroLunch",
+        "start": "2027-04-30T15:00:00.000Z",
+        "end": "2027-04-30T16:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37568-pittcmu-astrolunch"
+        ]
+      },
+      {
+        "id": "5c375bda053beb4d1b4c15f3",
+        "title": "Pitt/CMU AstroLunch: Adam Muzzin (York University)",
+        "start": "2027-04-16T15:00:00.000Z",
+        "end": "2027-04-16T16:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37569-pittcmu-astrolunch-adam-muzzin-york-university"
+        ]
+      },
+      {
+        "id": "3f4c717377433790bfa2a979",
+        "title": "CMU/Pitt AstroLunch: Marla Geha (Yale)",
+        "start": "2027-04-09T15:00:00.000Z",
+        "end": "2027-04-09T16:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37570-cmupitt-astrolunch-marla-geha-yale"
+        ]
+      },
+      {
+        "id": "9ef016b923d4ae44509e0b0b",
+        "title": "CMU/Pitt AstroLunch: Carrie Filion (CCA)",
+        "start": "2027-04-23T15:00:00.000Z",
+        "end": "2027-04-23T16:00:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "2b1bd766c2cd",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37571-cmupitt-astrolunch-carrie-filion-cca"
+        ]
+      },
+      {
+        "id": "d68bbcdc66d98ee2814c202d",
+        "title": "CMU Theory Seminar: Duarte Fontes (Pitt)",
+        "start": "2027-01-20T17:00:00.000Z",
+        "end": "2027-01-20T18:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37572-cmu-theory-seminar-duarte-fontes-pitt"
+        ]
+      },
+      {
+        "id": "6f7bed0d57b29ff118a73f71",
+        "title": "CMU Theory Seminar",
+        "start": "2027-01-27T17:00:00.000Z",
+        "end": "2027-01-27T18:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37573-cmu-theory-seminar"
+        ]
+      },
+      {
+        "id": "8ca71bdf31c6905febd579f6",
+        "title": "CMU Theory Seminar",
+        "start": "2027-02-03T17:00:00.000Z",
+        "end": "2027-02-03T18:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37574-cmu-theory-seminar"
+        ]
+      },
+      {
+        "id": "36bae351bfd323d9f2e9ebf8",
+        "title": "CMU Theory Seminar",
+        "start": "2027-02-10T17:00:00.000Z",
+        "end": "2027-02-10T18:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37575-cmu-theory-seminar"
+        ]
+      },
+      {
+        "id": "8dbe6388d7e49f913e1dc37f",
+        "title": "CMU Theory Seminar",
+        "start": "2027-02-17T17:00:00.000Z",
+        "end": "2027-02-17T18:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37576-cmu-theory-seminar"
+        ]
+      },
+      {
+        "id": "638ea38c5d332064bf93025b",
+        "title": "CMU Theory Seminar",
+        "start": "2027-02-24T17:00:00.000Z",
+        "end": "2027-02-24T18:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "064e900f29b4",
+          "aa8390d8ece6",
+          "afe4cdd6eb3a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/physics/event/37577-cmu-theory-seminar"
+        ]
+      },
+      {
         "id": "33ac15afe2807f4502a6764e",
         "title": "Jonathan González: Visiting Artist Lecture",
         "start": "2027-01-26T22:30:00.000Z",
@@ -6979,6 +7508,25 @@
         ]
       },
       {
+        "id": "01988f87292469156d5f1b0a",
+        "title": "Paws to Relax: Pet Therapy Program",
+        "start": "2026-11-18T23:30:00.000Z",
+        "end": "2026-11-19T00:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "07130c683752",
+          "c7a2fb7ee246"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/student-affairs/event/33298-paws-to-relax-pet-therapy-program",
+          "https://events.cmu.edu/live/events/33298-paws-to-relax-pet-therapy-program"
+        ]
+      },
+      {
         "id": "20ca4f5299988d793ae44462",
         "title": "CommuniTEA",
         "start": "2026-11-30T23:00:00.000Z",
@@ -6997,6 +7545,44 @@
         "originalUrls": [
           "https://events.cmu.edu/student-affairs/event/33370-communitea",
           "https://tartanconnect.cmu.edu/rsvp?id=1936417"
+        ]
+      },
+      {
+        "id": "598a8b11d01330cf6f862c46",
+        "title": "Heartfulness Sunday Meditation: Guided Meditation Masterclass",
+        "start": "2026-11-22T14:00:00.000Z",
+        "end": "2026-11-22T16:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "07130c683752",
+          "c7a2fb7ee246"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/student-affairs/event/33605-heartfulness-sunday-meditation-guided-meditation",
+          "https://events.cmu.edu/live/events/33605-heartfulness-sunday-meditation-guided-meditation"
+        ]
+      },
+      {
+        "id": "7498e0a4af16d68bf4494525",
+        "title": "Heartfulness Sunday Meditation: Guided Meditation Masterclass",
+        "start": "2026-11-29T14:00:00.000Z",
+        "end": "2026-11-29T16:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "07130c683752",
+          "c7a2fb7ee246"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/student-affairs/event/33606-heartfulness-sunday-meditation-guided-meditation",
+          "https://events.cmu.edu/live/events/33606-heartfulness-sunday-meditation-guided-meditation"
         ]
       },
       {
@@ -7021,6 +7607,44 @@
         ]
       },
       {
+        "id": "612a9623277fc0b09c3ba33a",
+        "title": "CaPS Global Connections: International Student Support Group",
+        "start": "2026-11-17T22:30:00.000Z",
+        "end": "2026-11-17T23:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "07130c683752",
+          "c7a2fb7ee246"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/student-affairs/event/35525-caps-global-connections-international-student",
+          "https://events.cmu.edu/live/events/35525-caps-global-connections-international-student"
+        ]
+      },
+      {
+        "id": "375918794cd2e1a5c89a15c7",
+        "title": "CaPS Global Connections: International Student Support Group",
+        "start": "2026-11-24T22:30:00.000Z",
+        "end": "2026-11-24T23:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "07130c683752",
+          "c7a2fb7ee246"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/student-affairs/event/35526-caps-global-connections-international-student",
+          "https://events.cmu.edu/live/events/35526-caps-global-connections-international-student"
+        ]
+      },
+      {
         "id": "f623cec24c2775047ef1720f",
         "title": "A Crucible of Change: Carnegie Tech and World War I",
         "start": "2026-08-31",
@@ -7036,96 +7660,6 @@
         ],
         "originalUrls": [
           "https://library.cmu.edu/about/exhibits/crucible-of-change"
-        ]
-      },
-      {
-        "id": "10a4ebe2aca397e96dc4cb8d",
-        "title": "University Closed",
-        "start": "2026-12-24",
-        "end": "2026-12-26",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "077418c6adc0",
-          "39b33e741d31",
-          "c7a2fb7ee246",
-          "fe717318a657"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/31807-university-closed",
-          "https://events.cmu.edu/academic-calendar/event/31807-university-closed"
-        ]
-      },
-      {
-        "id": "54cde82154f1f41acaee88a1",
-        "title": "University Closed",
-        "start": "2026-12-28",
-        "end": "2027-01-02",
-        "sourceOccurrences": 6,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "077418c6adc0",
-          "39b33e741d31",
-          "982c26d90129",
-          "c7a2fb7ee246",
-          "e8b71eac1119",
-          "fe717318a657"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/31808-university-closed",
-          "https://events.cmu.edu/academic-calendar/event/31808-university-closed"
-        ]
-      },
-      {
-        "id": "11328a3384eadabe8aed2725",
-        "title": "Martin Luther King Jr. Day; No Classes & University Closed",
-        "start": "2027-01-18",
-        "end": "2027-01-19",
-        "sourceOccurrences": 6,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "077418c6adc0",
-          "39b33e741d31",
-          "982c26d90129",
-          "c7a2fb7ee246",
-          "e8b71eac1119",
-          "fe717318a657"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/31810-martin-luther-king-jr-day-no-classes-university-closed",
-          "https://events.cmu.edu/academic-calendar/event/31810-martin-luther-king-jr-day-no-classes-university-closed"
-        ]
-      },
-      {
-        "id": "d1cf4ed409c7f3b5d1baa02c",
-        "title": "First Day of Classes",
-        "start": "2027-01-19",
-        "end": "2027-01-20",
-        "sourceOccurrences": 6,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "077418c6adc0",
-          "39b33e741d31",
-          "982c26d90129",
-          "c7a2fb7ee246",
-          "e8b71eac1119",
-          "fe717318a657"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/31811-first-day-of-classes",
-          "https://events.cmu.edu/academic-calendar/event/31811-first-day-of-classes"
         ]
       },
       {
@@ -7741,7 +8275,7 @@
         "title": "Philharmonic Soloist Competition Final Round",
         "start": "2027-02-28T23:00:00.000Z",
         "end": "2027-02-28T23:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 4,
         "reasons": [
           "shared-event-link"
         ],
@@ -7749,10 +8283,12 @@
         "sourceIds": [
           "0ae111c719fe",
           "35a21105454b",
+          "d93abdb4309a",
           "e8b71eac1119"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/music/event/34948-philharmonic-soloist-competition-final-round"
+          "https://events.cmu.edu/music/event/34948-philharmonic-soloist-competition-final-round",
+          "https://events.cmu.edu/live/events/34948-philharmonic-soloist-competition-final-round"
         ]
       },
       {
@@ -9147,6 +9683,44 @@
         ]
       },
       {
+        "id": "6216d1994b5fb4cf3351db4f",
+        "title": "“Flames of Folly”: Logan Larsen (MFA 2027)",
+        "start": "2027-01-15T16:00:00.000Z",
+        "end": "2027-01-17T22:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "116abd92f9b3",
+          "185507d927cb",
+          "c3ca78b7b805"
+        ],
+        "originalUrls": [
+          "https://art.cmu.edu/event/flames-of-folly-logan-larsen-mfa-2027/"
+        ]
+      },
+      {
+        "id": "d2165c902267b7c2fd5db823",
+        "title": "How do you know my eyes so well?",
+        "start": "2027-03-13T15:00:00.000Z",
+        "end": "2027-03-27T21:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "116abd92f9b3",
+          "185507d927cb",
+          "c3ca78b7b805"
+        ],
+        "originalUrls": [
+          "https://art.cmu.edu/event/how-do-you-know-my-eyes-so-well/"
+        ]
+      },
+      {
         "id": "51c4ac7d0931b607a0fce5e2",
         "title": "Jason Hirata: Visiting Artist Lecture",
         "start": "2027-04-06T21:30:00.000Z",
@@ -9366,36 +9940,17 @@
         ]
       },
       {
-        "id": "187557022b6bdb011ac125c7",
-        "title": "Turso: An SQLite-compatible, Open-Contribution RDBMS",
-        "start": "2026-11-16",
-        "end": "2026-11-17",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "1185bc345a9a",
-          "804b8b6951fe"
-        ],
-        "originalUrls": [
-          "https://db.cs.cmu.edu/events/andy-at-sea-turso/"
-        ]
-      },
-      {
         "id": "aef81aa5fd9a230a5803448d",
         "title": "AI-SDM Seminar Series: Aadirupa Saha",
         "start": "2026-12-03T14:00:00.000Z",
         "end": "2026-12-03T15:30:00.000Z",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "1185bc345a9a",
-          "15f9784bee3a",
           "5a47a3eb65bf",
           "87507d15b7a1"
         ],
@@ -9415,10 +9970,10 @@
         "sourceConflicts": [],
         "sourceIds": [
           "1185bc345a9a",
-          "15f9784bee3a",
           "2a77547af411",
           "5a47a3eb65bf",
           "87507d15b7a1",
+          "9903c32bf0ab",
           "bf6c8d5cccc3"
         ],
         "originalUrls": [
@@ -9450,14 +10005,13 @@
         "title": "ACO Seminar: Aleyah Dawkins (Carnegie Mellon University)",
         "start": "2026-12-03T20:00:00.000Z",
         "end": "2026-12-03T21:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "1185bc345a9a",
-          "7493d352b89a",
           "a35bf71459aa"
         ],
         "originalUrls": [
@@ -9469,14 +10023,13 @@
         "title": "ACO Seminar: Jonathan Leake (University of Waterloo)",
         "start": "2026-11-19T20:00:00.000Z",
         "end": "2026-11-19T21:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "1185bc345a9a",
-          "7493d352b89a",
           "a35bf71459aa"
         ],
         "originalUrls": [
@@ -9789,6 +10342,29 @@
         ]
       },
       {
+        "id": "ec5cb957c7259edfda87be0a",
+        "title": "Griffin School Perlis \"Fun\" Lecture - Scott Berkun",
+        "start": "2027-03-30T20:30:00.000Z",
+        "end": "2027-03-30T21:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "scoped-uid",
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "1185bc345a9a",
+          "26680f057d80",
+          "426866c33d9d",
+          "d31338711e1f",
+          "d5814b89c528"
+        ],
+        "originalUrls": [
+          "https://www.cs.cmu.edu/calendar/215664769",
+          "https://www.cs.cmu.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D215664769"
+        ]
+      },
+      {
         "id": "28763d89e8930807e30ad533",
         "title": "LTI Colloquium",
         "start": "2026-11-20T20:30:00.000Z",
@@ -9843,25 +10419,6 @@
         ],
         "originalUrls": [
           "https://www.ri.cmu.edu/event/ri-seminar-with-jonathan-tsay/"
-        ]
-      },
-      {
-        "id": "33f9dfcdf4a46b5234c1cb1e",
-        "title": "Open Enrollment for 2027 Benefits",
-        "start": "2026-10-26T10:00:00.000Z",
-        "end": "2026-11-16T22:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "15e1f25e2dd5",
-          "e8b71eac1119",
-          "f924f93134be"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/hr/event/34750-open-enrollment-for-2027-benefits"
         ]
       },
       {
@@ -9925,44 +10482,6 @@
         "originalUrls": [
           "https://events.cmu.edu/live/events/32379-staff-council-general-body-meeting",
           "https://events.cmu.edu/event/32379-staff-council-general-body-meeting"
-        ]
-      },
-      {
-        "id": "6aef4e5cc755ca6a66d3a17c",
-        "title": "AI-SDM Student Session: DLC Lunch & Learn",
-        "start": "2026-12-03T17:00:00.000Z",
-        "end": "2026-12-03T18:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "15f9784bee3a",
-          "87507d15b7a1",
-          "bf6c8d5cccc3"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/ai-sdm/event/33820-ai-sdm-student-session-dlc-lunch-learn",
-          "https://events.cmu.edu/live/events/33820-ai-sdm-student-brainstorming-session"
-        ]
-      },
-      {
-        "id": "14553206e5fb49cd32be81eb",
-        "title": "AI-SDM Public Workshop Series - Creative AI and the Ethics of Art",
-        "start": "2026-11-17T23:00:00.000Z",
-        "end": "2026-11-18T00:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "15f9784bee3a",
-          "87507d15b7a1"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/ai-sdm/event/33823-ai-sdm-public-workshop-series-creative-ai-and-the-ethi"
         ]
       },
       {
@@ -10049,14 +10568,16 @@
         "title": "RETI Consortium seminar with Idaho National Laboratory’s Greg Shannon",
         "start": "2026-11-19T17:00:00.000Z",
         "end": "2026-11-19T17:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "1b0f0b6e62fa",
+          "9e775d8561f3",
           "a387644dcf0a",
+          "c7a2fb7ee246",
           "e2ff798380de"
         ],
         "originalUrls": [
@@ -10069,7 +10590,7 @@
         "title": "Colloquium: Jade Fletcher, University of St. Andrews",
         "start": "2027-03-19T19:30:00.000Z",
         "end": "2027-03-19T21:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 4,
         "reasons": [
           "jev-same-occurrence",
           "shared-event-link"
@@ -10078,11 +10599,12 @@
         "sourceIds": [
           "2396716fbb7e",
           "b56c2bb6b1d1",
+          "d93abdb4309a",
           "e8b71eac1119"
         ],
         "originalUrls": [
           "https://events.cmu.edu/philosophy/event/34382-colloquium-jade-fletcher-u-of-st-andrews",
-          "https://events.cmu.edu/philosophy/event/34382-colloquium-jade-fletcher-university-of-st-andrews"
+          "https://events.cmu.edu/live/events/34382-colloquium-jade-fletcher-university-of-st-andrews"
         ]
       },
       {
@@ -10090,7 +10612,7 @@
         "title": "Distinguished Speaker Series: Kristen Smith-Edwards",
         "start": "2027-03-04",
         "end": "2027-03-05",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 4,
         "reasons": [
           "shared-event-link"
         ],
@@ -10098,10 +10620,12 @@
         "sourceIds": [
           "24468d6e45aa",
           "aa8390d8ece6",
+          "d93abdb4309a",
           "e8b71eac1119"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/ni/event/34454-distinguished-speaker-series-kristen-smith-edwards"
+          "https://events.cmu.edu/ni/event/34454-distinguished-speaker-series-kristen-smith-edwards",
+          "https://events.cmu.edu/live/events/34454-distinguished-speaker-series-kristen-smith-edwards"
         ]
       },
       {
@@ -10109,7 +10633,7 @@
         "title": "Distinguished Speaker Series: Stefano Fusi",
         "start": "2027-03-18",
         "end": "2027-03-19",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 4,
         "reasons": [
           "shared-event-link"
         ],
@@ -10117,10 +10641,12 @@
         "sourceIds": [
           "24468d6e45aa",
           "aa8390d8ece6",
+          "d93abdb4309a",
           "e8b71eac1119"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/ni/event/34455-distinguished-speaker-series-stefano-fusi"
+          "https://events.cmu.edu/ni/event/34455-distinguished-speaker-series-stefano-fusi",
+          "https://events.cmu.edu/live/events/34455-distinguished-speaker-series-stefano-fusi"
         ]
       },
       {
@@ -10164,193 +10690,28 @@
         ]
       },
       {
-        "id": "8caf0c69b7a67e6fbf01baec",
-        "title": "CMU/Pitt AstroLunch: Kishalay De (Columbia)",
-        "start": "2027-02-12T16:00:00.000Z",
-        "end": "2027-02-12T17:00:00.000Z",
-        "sourceOccurrences": 3,
+        "id": "9fd54b13248f42b23d45f4da",
+        "title": "CMU Data Privacy Day",
+        "start": "2027-01-24T16:00:00.000Z",
+        "end": "2027-01-24T19:00:00.000Z",
+        "sourceOccurrences": 4,
         "reasons": [
+          "copied-description",
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
+          "26680f057d80",
+          "426866c33d9d",
+          "982c26d90129",
+          "d5814b89c528",
+          "d93abdb4309a",
           "e8b71eac1119"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/physics/event/37562-cmupitt-astrolunch-kishalay-de-columbia"
-        ]
-      },
-      {
-        "id": "e22189d080f25df3ec009ebd",
-        "title": "Pitt/CMU AstroLunch",
-        "start": "2027-02-19T16:00:00.000Z",
-        "end": "2027-02-19T17:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37563-pittcmu-astrolunch"
-        ]
-      },
-      {
-        "id": "ee34d02c30a32a4710838f25",
-        "title": "CMU/Pitt AstroLunch: Chengcheng Xin (Harvard)",
-        "start": "2027-02-26T16:00:00.000Z",
-        "end": "2027-02-26T17:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37564-cmupitt-astrolunch-chengcheng-xin-harvard"
-        ]
-      },
-      {
-        "id": "655ffa3b71aa8bb05a86d143",
-        "title": "Pitt/CMU AstroLunch: Charlie Mpetha (NASA Goddard)",
-        "start": "2027-03-19T15:00:00.000Z",
-        "end": "2027-03-19T16:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37565-pittcmu-astrolunch-charlie-mpetha-nasa-goddard"
-        ]
-      },
-      {
-        "id": "f2bcc28623f1e84c9204d454",
-        "title": "CMU/Pitt AstroLunch: Shun-Sheng Li (Stanford)",
-        "start": "2027-03-26T15:00:00.000Z",
-        "end": "2027-03-26T16:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37566-cmupitt-astrolunch-shun-sheng-li-stanford"
-        ]
-      },
-      {
-        "id": "4fe2b396add15e62d0565623",
-        "title": "Pitt/CMU AstroLunch",
-        "start": "2027-04-02T15:00:00.000Z",
-        "end": "2027-04-02T16:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37567-pittcmu-astrolunch-copy"
-        ]
-      },
-      {
-        "id": "457139838b1aec590504a3b9",
-        "title": "Pitt/CMU AstroLunch",
-        "start": "2027-04-30T15:00:00.000Z",
-        "end": "2027-04-30T16:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37568-pittcmu-astrolunch"
-        ]
-      },
-      {
-        "id": "5c375bda053beb4d1b4c15f3",
-        "title": "Pitt/CMU AstroLunch: Adam Muzzin (York University)",
-        "start": "2027-04-16T15:00:00.000Z",
-        "end": "2027-04-16T16:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37569-pittcmu-astrolunch-adam-muzzin-york-university"
-        ]
-      },
-      {
-        "id": "3f4c717377433790bfa2a979",
-        "title": "CMU/Pitt AstroLunch: Marla Geha (Yale)",
-        "start": "2027-04-09T15:00:00.000Z",
-        "end": "2027-04-09T16:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37570-cmupitt-astrolunch-marla-geha-yale"
-        ]
-      },
-      {
-        "id": "9ef016b923d4ae44509e0b0b",
-        "title": "CMU/Pitt AstroLunch: Carrie Filion (CCA)",
-        "start": "2027-04-23T15:00:00.000Z",
-        "end": "2027-04-23T16:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "2b1bd766c2cd",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37571-cmupitt-astrolunch-carrie-filion-cca"
+          "https://www.cs.cmu.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D215664684",
+          "https://events.cmu.edu/live/events/37386-cmu-data-privacy-day",
+          "https://events.cmu.edu/event/37386-cmu-data-privacy-day"
         ]
       },
       {
@@ -10790,11 +11151,95 @@
         ]
       },
       {
+        "id": "10a4ebe2aca397e96dc4cb8d",
+        "title": "University Closed",
+        "start": "2026-12-24",
+        "end": "2026-12-26",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "39b33e741d31",
+          "cdd4d5698566",
+          "fe717318a657"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/31807-university-closed",
+          "https://events.cmu.edu/academic-calendar/event/31807-university-closed"
+        ]
+      },
+      {
+        "id": "54cde82154f1f41acaee88a1",
+        "title": "University Closed",
+        "start": "2026-12-28",
+        "end": "2027-01-02",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "39b33e741d31",
+          "cdd4d5698566",
+          "fe717318a657"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/31808-university-closed",
+          "https://events.cmu.edu/academic-calendar/event/31808-university-closed"
+        ]
+      },
+      {
+        "id": "11328a3384eadabe8aed2725",
+        "title": "Martin Luther King Jr. Day; No Classes & University Closed",
+        "start": "2027-01-18",
+        "end": "2027-01-19",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "39b33e741d31",
+          "982c26d90129",
+          "cdd4d5698566",
+          "e8b71eac1119",
+          "fe717318a657"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/31810-martin-luther-king-jr-day-no-classes-university-closed",
+          "https://events.cmu.edu/academic-calendar/event/31810-martin-luther-king-jr-day-no-classes-university-closed"
+        ]
+      },
+      {
+        "id": "d1cf4ed409c7f3b5d1baa02c",
+        "title": "First Day of Classes",
+        "start": "2027-01-19",
+        "end": "2027-01-20",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "39b33e741d31",
+          "982c26d90129",
+          "cdd4d5698566",
+          "e8b71eac1119",
+          "fe717318a657"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/31811-first-day-of-classes",
+          "https://events.cmu.edu/academic-calendar/event/31811-first-day-of-classes"
+        ]
+      },
+      {
         "id": "d8c98c4f86a896e881762028",
         "title": "Semester Drop Deadline; Withdrawal Grade Assigned After This Date",
         "start": "2027-03-01",
         "end": "2027-03-02",
-        "sourceOccurrences": 5,
+        "sourceOccurrences": 6,
         "reasons": [
           "copied-description",
           "shared-event-link"
@@ -10802,6 +11247,7 @@
         "sourceConflicts": [],
         "sourceIds": [
           "39b33e741d31",
+          "cdd4d5698566",
           "d93abdb4309a",
           "e8b71eac1119",
           "fe717318a657"
@@ -10817,13 +11263,14 @@
         "title": "Spring Break; No Classes",
         "start": "2027-03-08",
         "end": "2027-03-13",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 4,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "39b33e741d31",
+          "cdd4d5698566",
           "e8b71eac1119",
           "fe717318a657"
         ],
@@ -11295,24 +11742,6 @@
         ]
       },
       {
-        "id": "2402b3729aaddf862746cd25",
-        "title": "Matcha & Mingle",
-        "start": "2026-11-16T21:30:00.000Z",
-        "end": "2026-11-16T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "40f7fd9f957c",
-          "5d10172e6358"
-        ],
-        "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1938317"
-        ]
-      },
-      {
         "id": "adacbb39adf88ee21a2d13c5",
         "title": "Long Night Against Procrastination",
         "start": "2026-12-10T01:00:00.000Z",
@@ -11328,24 +11757,6 @@
         ],
         "originalUrls": [
           "https://tartanconnect.cmu.edu/rsvp?id=1938393"
-        ]
-      },
-      {
-        "id": "09c40980c1a3df28d422c195",
-        "title": "Senior Presentation Game Show",
-        "start": "2026-11-17T10:00:00.000Z",
-        "end": "2026-11-17T11:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "42c864cad300",
-          "6cda0234594e"
-        ],
-        "originalUrls": [
-          "https://scottyconnect.qatar.cmu.edu/rsvp?id=375491"
         ]
       },
       {
@@ -11425,6 +11836,25 @@
         ]
       },
       {
+        "id": "6b96e0e5fb2f7f0dac1da97a",
+        "title": "The Five Love Languages of Research Data",
+        "start": "2027-02-04T17:00:00.000Z",
+        "end": "2027-02-04T18:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "491df87feb08",
+          "7f03d1a54c59",
+          "b37d02b73df8"
+        ],
+        "originalUrls": [
+          "https://cmu.libcal.com/calendar/workshops/RDM_LoveLanguages"
+        ]
+      },
+      {
         "id": "29dbe31c0bfecda995b49ec1",
         "title": "Tiny Teaching Tools: CollectionBuilder",
         "start": "2026-12-03T15:00:00.000Z",
@@ -11460,25 +11890,6 @@
         ],
         "originalUrls": [
           "https://cmu.libcal.com/calendar/workshops/t3manifold"
-        ]
-      },
-      {
-        "id": "a3fb9fb79f6a134a15b2475a",
-        "title": "Managing and semi-automating collaborative literature reviews with Sysrev",
-        "start": "2026-11-17T16:00:00.000Z",
-        "end": "2026-11-17T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "491df87feb08",
-          "7f03d1a54c59",
-          "b37d02b73df8"
-        ],
-        "originalUrls": [
-          "https://cmu.libcal.com/event/17257983"
         ]
       },
       {
@@ -11808,6 +12219,82 @@
         ]
       },
       {
+        "id": "630de3e3a7aed2e88bb55aca",
+        "title": "Breathe, Reset, and Connect with Your Heart [Virtual]",
+        "start": "2027-01-20T17:00:00.000Z",
+        "end": "2027-01-20T17:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "491df87feb08",
+          "7f03d1a54c59",
+          "b37d02b73df8"
+        ],
+        "originalUrls": [
+          "https://cmu.libcal.com/event/18280566"
+        ]
+      },
+      {
+        "id": "f07fe7eea00fdc252a783c10",
+        "title": "Breathe, Reset, and Connect with Your Heart [Virtual]",
+        "start": "2027-02-24T17:00:00.000Z",
+        "end": "2027-02-24T17:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "491df87feb08",
+          "7f03d1a54c59",
+          "b37d02b73df8"
+        ],
+        "originalUrls": [
+          "https://cmu.libcal.com/event/18280652"
+        ]
+      },
+      {
+        "id": "244cc9b5b83db9dd9142b48a",
+        "title": "Breathe, Reset, and Connect with Your Heart [Virtual]",
+        "start": "2027-03-17T16:00:00.000Z",
+        "end": "2027-03-17T16:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "491df87feb08",
+          "7f03d1a54c59",
+          "b37d02b73df8"
+        ],
+        "originalUrls": [
+          "https://cmu.libcal.com/event/18280671"
+        ]
+      },
+      {
+        "id": "fa086b17b6511033f51bb706",
+        "title": "Breathe, Reset, and Connect with Your Heart [Virtual]",
+        "start": "2027-04-21T16:00:00.000Z",
+        "end": "2027-04-21T16:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "491df87feb08",
+          "7f03d1a54c59",
+          "b37d02b73df8"
+        ],
+        "originalUrls": [
+          "https://cmu.libcal.com/event/18280701"
+        ]
+      },
+      {
         "id": "dca50f26c1c8d513bb1baf34",
         "title": "INI Virtual Guide to Applying - Finalizing Your Application",
         "start": "2027-01-19T15:00:00.000Z",
@@ -11877,46 +12364,6 @@
         ],
         "originalUrls": [
           "https://gradadmissions.engineering.cmu.edu/register/?id=d39e193b-57a7-4e9e-ae8c-92ab23a05ad6"
-        ]
-      },
-      {
-        "id": "1f557f5c1ca87992fc08b320",
-        "title": "Stained Glass: A Reflective History of Antisemitism, a book talk by Flora Cassen",
-        "start": "2027-02-02T22:00:00.000Z",
-        "end": "2027-02-02T22:00:00.000Z",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "4f75e74a4136",
-          "d93abdb4309a",
-          "da2117ec52f4",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/history/event/37199-stained-glass-a-reflective-history-of-antisemitism",
-          "https://events.cmu.edu/live/events/37199-stained-glass-a-reflective-history-of-antisemitism"
-        ]
-      },
-      {
-        "id": "fe1d2e2bb6e507085969833d",
-        "title": "In the Shadow of the Holocaust: Short Fiction by Jewish Writers from the Soviet Union, a book talk by Harriet Murav and Sasha Senderovich",
-        "start": "2027-03-01T22:00:00.000Z",
-        "end": "2027-03-01T22:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "4f75e74a4136",
-          "da2117ec52f4",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/history/event/37201-in-the-shadow-of-the-holocaust-short-fiction-by"
         ]
       },
       {
@@ -12013,7 +12460,7 @@
         "title": "Project Management Center of Excellence (CoE)",
         "start": "2027-01-13T13:30:00.000Z",
         "end": "2027-01-13T20:00:00.000Z",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
         ],
@@ -12021,7 +12468,6 @@
         "sourceIds": [
           "580e4a2ea37b",
           "982c26d90129",
-          "c7a2fb7ee246",
           "e8b71eac1119"
         ],
         "originalUrls": [
@@ -12334,6 +12780,132 @@
         ]
       },
       {
+        "id": "7fa0ac6d369f33e81e08297c",
+        "title": "Thanksgiving Break; University Closed",
+        "start": "2026-11-25",
+        "end": "2026-11-28",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "58220d8df81e",
+          "be4c1ac74f16",
+          "fc7db2cca6a2"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33058-thanksgiving-break-university-closed",
+          "https://events.cmu.edu/mcs/event/33058-thanksgiving-break-university-closed"
+        ]
+      },
+      {
+        "id": "533c55495e7867605194c098",
+        "title": "Last Day of Classes",
+        "start": "2026-12-04",
+        "end": "2026-12-05",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "58220d8df81e",
+          "be4c1ac74f16",
+          "fc7db2cca6a2"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33059-last-day-of-classes",
+          "https://events.cmu.edu/mcs/event/33059-last-day-of-classes"
+        ]
+      },
+      {
+        "id": "b940744046320b2f544be7c6",
+        "title": "Reading Day",
+        "start": "2026-12-09",
+        "end": "2026-12-10",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "58220d8df81e",
+          "be4c1ac74f16",
+          "fc7db2cca6a2"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33061-reading-day",
+          "https://events.cmu.edu/mcs/event/33061-reading-day"
+        ]
+      },
+      {
+        "id": "cb40e43d58410f79ce4fe1f7",
+        "title": "Reading Day",
+        "start": "2026-12-12",
+        "end": "2026-12-13",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "58220d8df81e",
+          "be4c1ac74f16",
+          "fc7db2cca6a2"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33063-reading-day",
+          "https://events.cmu.edu/mcs/event/33063-reading-day"
+        ]
+      },
+      {
+        "id": "5666f33ed9336c985cbcc8bc",
+        "title": "Winter Break",
+        "start": "2026-12-24",
+        "end": "2026-12-26",
+        "sourceOccurrences": 5,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "58220d8df81e",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "be4c1ac74f16",
+          "fc7db2cca6a2"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33065-winter-break",
+          "https://events.cmu.edu/mcs/event/33065-winter-break"
+        ]
+      },
+      {
+        "id": "933c8ba1ab217a5fa425ed1d",
+        "title": "Winter Break",
+        "start": "2026-12-31",
+        "end": "2027-01-02",
+        "sourceOccurrences": 7,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "58220d8df81e",
+          "68c9b0b21fb8",
+          "7493d352b89a",
+          "aa8390d8ece6",
+          "be4c1ac74f16",
+          "e8b71eac1119",
+          "fc7db2cca6a2"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33066-winter-break",
+          "https://events.cmu.edu/mcs/event/33066-winter-break"
+        ]
+      },
+      {
         "id": "5ce6343859c48cfc1ac7c3cd",
         "title": "Coulter Welcome Center Closed",
         "start": "2027-02-24",
@@ -12586,6 +13158,24 @@
         ]
       },
       {
+        "id": "18653bd646ac3c63fee0c1d6",
+        "title": "Coulter Welcome Center Closed",
+        "start": "2027-06-16",
+        "end": "2027-06-17",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "59a00f8db799",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/admission/event/34897-coulter-welcome-center-closed"
+        ]
+      },
+      {
         "id": "68931bb0ca8dd4414219e867",
         "title": "Virtual Student-Led Campus Tour",
         "start": "2027-03-01T20:00:00.000Z",
@@ -12673,24 +13263,6 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/admission/event/37449-virtual-residence-hall-tour"
-        ]
-      },
-      {
-        "id": "c6e5b4f476e68e3ae023691d",
-        "title": "Campus Visit (Info Session + Campus Tour)",
-        "start": "2027-02-22T15:00:00.000Z",
-        "end": "2027-02-22T17:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "59a00f8db799",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/admission/event/37539-campus-visit-info-session-campus-tour"
         ]
       },
       {
@@ -14260,10 +14832,10 @@
         ]
       },
       {
-        "id": "2133112de28bdc231db27c89",
-        "title": "HOLD for MCC Workshop",
-        "start": "2027-01-29T18:00:00.000Z",
-        "end": "2027-01-29T19:00:00.000Z",
+        "id": "1da01ed74bd6661176fce41e",
+        "title": "CONFIRMED MCC Workshop - On-campus, All Programs",
+        "start": "2027-01-29T16:00:00.000Z",
+        "end": "2027-01-29T17:15:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
@@ -14405,45 +14977,39 @@
         ]
       },
       {
-        "id": "92bd97673722c5d96aeae04c",
-        "title": "Study Abroad Drop-in Advising",
+        "id": "4bd3becb16842a98c1ec719d",
+        "title": "Study Abroad Drop-in Advising - La Prima, Gates",
         "start": "2026-11-18T16:00:00.000Z",
         "end": "2026-11-18T17:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 2,
         "reasons": [
-          "jev-same-occurrence",
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "5d10172e6358",
-          "5e852d711da8",
           "ea5aa441be7a"
         ],
         "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1936158",
-          "https://events.cmu.edu/studyabroad/event/32568-study-abroad-drop-in-advising"
+          "https://tartanconnect.cmu.edu/rsvp?id=1936158"
         ]
       },
       {
-        "id": "bd72ccce85be0fdfa61ee7b3",
-        "title": "Study Abroad Drop-in Advising",
+        "id": "24b69e79638bc8dc8a450494",
+        "title": "Study Abroad Drop-in Advising - De Fer, Hunt Library",
         "start": "2026-12-01T15:00:00.000Z",
         "end": "2026-12-01T16:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 2,
         "reasons": [
-          "jev-same-occurrence",
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "5d10172e6358",
-          "5e852d711da8",
           "ea5aa441be7a"
         ],
         "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1936159",
-          "https://events.cmu.edu/studyabroad/event/32569-study-abroad-drop-in-advising"
+          "https://tartanconnect.cmu.edu/rsvp?id=1936159"
         ]
       },
       {
@@ -14630,24 +15196,6 @@
         ]
       },
       {
-        "id": "9e0cf1107e232a3b0495ae72",
-        "title": "Bystander Intervention Training",
-        "start": "2026-11-16T22:00:00.000Z",
-        "end": "2026-11-16T23:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "5d10172e6358",
-          "8f287d906a20"
-        ],
-        "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1938153"
-        ]
-      },
-      {
         "id": "08db13c01f45a510a462d0d9",
         "title": "Inside Government Relations: A Lunch & Learn with Tim McNulty",
         "start": "2026-11-17T17:00:00.000Z",
@@ -14682,24 +15230,6 @@
         ],
         "originalUrls": [
           "https://tartanconnect.cmu.edu/rsvp?id=1938280"
-        ]
-      },
-      {
-        "id": "cef7990809d6144bc05bd1e2",
-        "title": "Hunger & Homelessness Awareness Week: Thanksgiving2Go with GIFT",
-        "start": "2026-11-17T15:00:00.000Z",
-        "end": "2026-11-17T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "5d10172e6358",
-          "ecdebc9ba1fb"
-        ],
-        "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1938327"
         ]
       },
       {
@@ -14790,25 +15320,6 @@
         ],
         "originalUrls": [
           "https://tartanconnect.cmu.edu/rsvp?id=1938394"
-        ]
-      },
-      {
-        "id": "0268f3a8116673e4ef6c391e",
-        "title": "Advocacy Committee Town Hall with The Center!",
-        "start": "2026-11-16T22:00:00.000Z",
-        "end": "2026-11-16T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "5d10172e6358",
-          "8b1011752a20",
-          "d5a270fc4ae8"
-        ],
-        "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1938422"
         ]
       },
       {
@@ -15200,6 +15711,24 @@
         ],
         "originalUrls": [
           "https://tartanconnect.cmu.edu/rsvp?id=1938539"
+        ]
+      },
+      {
+        "id": "c8fa310284c2e05b88af4fd5",
+        "title": "Winter FAIR 2027 (Attendees)",
+        "start": "2027-01-27T22:00:00.000Z",
+        "end": "2027-01-27T23:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "5d10172e6358",
+          "bc53a6b7f99f"
+        ],
+        "originalUrls": [
+          "https://tartanconnect.cmu.edu/rsvp?id=1938540"
         ]
       },
       {
@@ -16095,117 +16624,18 @@
         ]
       },
       {
-        "id": "f21220db5569cb9720d7416d",
-        "title": "Last Day of Classes",
-        "start": "2027-04-30",
-        "end": "2027-05-01",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33070-last-day-of-classes",
-          "https://events.cmu.edu/mcs/event/33070-last-day-of-classes"
-        ]
-      },
-      {
-        "id": "f75e86296ddba84b939dc96c",
-        "title": "Reading Day",
-        "start": "2027-05-05",
-        "end": "2027-05-06",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33072-reading-day",
-          "https://events.cmu.edu/mcs/event/33072-reading-day"
-        ]
-      },
-      {
-        "id": "d62835f693667d033b20e4d7",
-        "title": "Reading Day",
-        "start": "2027-05-08",
-        "end": "2027-05-10",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33074-reading-day",
-          "https://events.cmu.edu/mcs/event/33074-reading-day"
-        ]
-      },
-      {
-        "id": "66854694ecdb990b8f7ba30b",
-        "title": "Commencement",
-        "start": "2027-05-14",
-        "end": "2027-05-17",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33076-commencement",
-          "https://events.cmu.edu/mcs/event/33076-commencement"
-        ]
-      },
-      {
-        "id": "bcaa762a1e5a137b3f7a1965",
-        "title": "Memorial Day; University Closed",
-        "start": "2027-05-31",
-        "end": "2027-06-01",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33077-memorial-day-university-closed",
-          "https://events.cmu.edu/mcs/event/33077-memorial-day-university-closed"
-        ]
-      },
-      {
         "id": "d47c93b3c456e5102a28735a",
         "title": "New Horizons in the Calculus of Variations and Its Applications",
         "start": "2027-05-24",
         "end": "2027-05-29",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 4,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "68c9b0b21fb8",
+          "7493d352b89a",
           "aa8390d8ece6",
           "e8b71eac1119"
         ],
@@ -16225,8 +16655,8 @@
         "sourceConflicts": [],
         "sourceIds": [
           "68c9b0b21fb8",
+          "7493d352b89a",
           "aa8390d8ece6",
-          "dbff20b57ed6",
           "e8b71eac1119"
         ],
         "originalUrls": [
@@ -16238,13 +16668,14 @@
         "title": "CNA seminar: Sara Daneri (Gran Sasso Science Institute, Italy)",
         "start": "2027-03-30T17:00:00.000Z",
         "end": "2027-03-30T18:00:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 4,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "68c9b0b21fb8",
+          "7493d352b89a",
           "aa8390d8ece6",
           "e8b71eac1119"
         ],
@@ -16363,204 +16794,6 @@
         ]
       },
       {
-        "id": "7b07b2daf0dd4d806202d9b3",
-        "title": "Probability/Math Finance Seminar: Scott Robertson (Boston University)",
-        "start": "2026-11-16T21:00:00.000Z",
-        "end": "2026-11-16T22:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "715ac9581276",
-          "7493d352b89a"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/33172-probabilitymath-finance-seminar-scott-robertson-boston"
-        ]
-      },
-      {
-        "id": "1caaa189e2abe5d94d3d7330",
-        "title": "Probability/Math Finance Seminar: Antonios Zitridis (University of Michigan)",
-        "start": "2026-11-23T21:00:00.000Z",
-        "end": "2026-11-23T22:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "715ac9581276",
-          "7493d352b89a"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/33173-probabilitymath-finance-seminar-antonios-zitridis-univ"
-        ]
-      },
-      {
-        "id": "35e61ec07bce65a2f71f0e64",
-        "title": "Probability/Math Finance Seminar: Alejandra Quintos (University of Wisconsin)",
-        "start": "2026-11-30T21:00:00.000Z",
-        "end": "2026-11-30T22:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "715ac9581276",
-          "7493d352b89a"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/33174-probabilitymath-finance-seminar-alejandra-quintos-univ"
-        ]
-      },
-      {
-        "id": "8005beb1208c06cbb451591b",
-        "title": "Probability/Math Finance Seminar: Subhro Ghosh (National University of Singapore)",
-        "start": "2026-11-30T22:00:00.000Z",
-        "end": "2026-11-30T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "715ac9581276",
-          "7493d352b89a"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/35965-probabilitymath-finance-seminar-subhro-ghosh-national-"
-        ]
-      },
-      {
-        "id": "b66427e488a01cbad8ce5cef",
-        "title": "CNA seminar: Qin Li (UW Madison)",
-        "start": "2026-11-17T18:00:00.000Z",
-        "end": "2026-11-17T19:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "84c0944b67c6"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/31875-cna-seminar-qin-li-uw-madison"
-        ]
-      },
-      {
-        "id": "c8143c1e0182cbaec80210cf",
-        "title": "CNA seminar: Melanie Rupflin (University of Oxford)",
-        "start": "2026-11-17T19:00:00.000Z",
-        "end": "2026-11-17T20:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "84c0944b67c6"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/33620-cna-seminar-melanie-rupflin-university-of-oxford"
-        ]
-      },
-      {
-        "id": "1a01ea57d0fcea64476a441e",
-        "title": "Mathematics Teaching Seminar",
-        "start": "2026-11-17T17:00:00.000Z",
-        "end": "2026-11-17T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "baefd9c56c2b"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/34592-mathematics-teaching-seminar"
-        ]
-      },
-      {
-        "id": "d9588b6e27a0004454c3f592",
-        "title": "Mathematical logic seminar: Roy Shalev (University of Toronto)",
-        "start": "2026-11-17T21:00:00.000Z",
-        "end": "2026-11-17T22:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "d27a8a967b3c"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/34811-mathematical-logic-seminar-roy-shalev-university-of-to"
-        ]
-      },
-      {
-        "id": "0f235223d54b59b6acc085ad",
-        "title": "CNA seminar: Anastasija Pešić (Carnegie Mellon University)",
-        "start": "2026-12-01T18:00:00.000Z",
-        "end": "2026-12-01T19:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "84c0944b67c6"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/35703-cna-seminar-anastasija-pei-carnegie-mellon-university"
-        ]
-      },
-      {
-        "id": "5f863ac3bd99458967dabce4",
-        "title": "GSPS: Zelong Li",
-        "start": "2026-11-19T22:30:00.000Z",
-        "end": "2026-11-19T23:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "90cd2ffe2c86"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/35905-gsps-zelong-li"
-        ]
-      },
-      {
-        "id": "494112b4ef72354bf9c6e8fa",
-        "title": "GSPS: Yucheng Guo",
-        "start": "2026-12-03T22:30:00.000Z",
-        "end": "2026-12-03T23:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "90cd2ffe2c86"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/35906-gsps-yucheng-guo"
-        ]
-      },
-      {
         "id": "3f1824378341c3389763270f",
         "title": "A Conversation on AI and Expert Work",
         "start": "2027-01-20",
@@ -16615,6 +16848,43 @@
         ]
       },
       {
+        "id": "1b9d8b68d3cdedd9bb16eb78",
+        "title": "Adamson Awards feat. Danez Smith",
+        "start": "2027-04-29T21:00:00.000Z",
+        "end": "2027-04-29T21:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "7dd208226033",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/english/event/37115-adamson-awards-feat-danez-smith"
+        ]
+      },
+      {
+        "id": "6aef4e5cc755ca6a66d3a17c",
+        "title": "AI-SDM Student Session: DLC Lunch & Learn",
+        "start": "2026-12-03T17:00:00.000Z",
+        "end": "2026-12-03T18:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "87507d15b7a1",
+          "bf6c8d5cccc3"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/ai-sdm/event/33820-ai-sdm-student-session-dlc-lunch-learn",
+          "https://events.cmu.edu/live/events/33820-ai-sdm-student-brainstorming-session"
+        ]
+      },
+      {
         "id": "68e53fc05ad741a4bae321a0",
         "title": "Early Warning Signals for Critical Goods Supply",
         "start": "2027-01-21T16:00:00.000Z",
@@ -16644,56 +16914,12 @@
         "sourceConflicts": [],
         "sourceIds": [
           "982c26d90129",
-          "c7a2fb7ee246",
+          "ccabd5dde2a8",
           "e8b71eac1119"
         ],
         "originalUrls": [
           "https://events.cmu.edu/live/events/25624-pride-month-begins",
           "https://events.cmu.edu/interfaith-calendar/event/25624-pride-month-begins"
-        ]
-      },
-      {
-        "id": "23721b21c50e887d2212c7c5",
-        "title": "Fall Deans’ Lists Posted",
-        "start": "2027-01-04",
-        "end": "2027-01-05",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "982c26d90129",
-          "c7a2fb7ee246",
-          "e8b71eac1119",
-          "fe717318a657"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/31809-fall-deans-lists-posted",
-          "https://events.cmu.edu/academic-calendar/event/31809-fall-deans-lists-posted"
-        ]
-      },
-      {
-        "id": "1541f644153a3ea5a5285445",
-        "title": "CMU Data Privacy Day",
-        "start": "2027-01-24T16:00:00.000Z",
-        "end": "2027-01-24T19:00:00.000Z",
-        "sourceOccurrences": 5,
-        "reasons": [
-          "copied-description",
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "982c26d90129",
-          "9903c32bf0ab",
-          "c7a2fb7ee246",
-          "d93abdb4309a",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/37386-cmu-data-privacy-day",
-          "https://events.cmu.edu/event/37386-cmu-data-privacy-day"
         ]
       },
       {
@@ -16708,12 +16934,11 @@
         "sourceConflicts": [],
         "sourceIds": [
           "982c26d90129",
-          "c7a2fb7ee246",
+          "d93abdb4309a",
           "e8b71eac1119"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/37406-film-screening-crip-camp-a-disability-revolution",
-          "https://events.cmu.edu/computing/event/37406-film-screening-crip-camp-a-disability-revolution"
+          "https://events.cmu.edu/live/events/37406-film-screening-crip-camp-a-disability-revolution"
         ]
       },
       {
@@ -16762,17 +16987,19 @@
         "title": "Graduate Student Seminar",
         "start": "2026-11-20T17:30:00.000Z",
         "end": "2026-11-20T17:30:00.000Z",
-        "sourceOccurrences": 2,
+        "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "a7c788b3ea2a",
+          "b7c01c6836cd",
           "b7fd3056adb2"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/32772-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/32772-graduate-student-seminar",
+          "https://events.cmu.edu/mse/event/32772-graduate-student-seminar"
         ]
       },
       {
@@ -16780,17 +17007,19 @@
         "title": "CANCELED: Graduate Student Seminar",
         "start": "2026-11-27T17:30:00.000Z",
         "end": "2026-11-27T17:30:00.000Z",
-        "sourceOccurrences": 2,
+        "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "a7c788b3ea2a",
+          "b7c01c6836cd",
           "b7fd3056adb2"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/32773-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/32773-graduate-student-seminar",
+          "https://events.cmu.edu/mse/event/32773-graduate-student-seminar"
         ]
       },
       {
@@ -16798,17 +17027,19 @@
         "title": "Graduate Student Seminar",
         "start": "2026-12-04T17:30:00.000Z",
         "end": "2026-12-04T17:30:00.000Z",
-        "sourceOccurrences": 2,
+        "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "a7c788b3ea2a",
+          "b7c01c6836cd",
           "b7fd3056adb2"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/32774-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/32774-graduate-student-seminar",
+          "https://events.cmu.edu/mse/event/32774-graduate-student-seminar"
         ]
       },
       {
@@ -16872,332 +17103,6 @@
         ]
       },
       {
-        "id": "f63f1d1d5a5e14d50f076be6",
-        "title": "CMU/Pitt Colloquium",
-        "start": "2027-04-26T19:30:00.000Z",
-        "end": "2027-04-26T19:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "c7cbdbabd4e7",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/33804-cmupitt-colloquium"
-        ]
-      },
-      {
-        "id": "9b22ee67cb979a69235a92b2",
-        "title": "CMU/Pitt Colloquium: Zoltan Haiman (ISTA Austria)",
-        "start": "2027-05-03T19:30:00.000Z",
-        "end": "2027-05-03T19:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "c7cbdbabd4e7",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/35279-cmupitt-colloquium-zoltan-haiman-ista-austria"
-        ]
-      },
-      {
-        "id": "b3067e68fba44fe7d83be532",
-        "title": "Dickson Prize in Science Award Ceremony and Lecture: Meg Urry",
-        "start": "2027-03-18",
-        "end": "2027-03-19",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37117-dickson-prize-in-science-award-ceremony-and"
-        ]
-      },
-      {
-        "id": "c8b811cfe0b73dace78f06c3",
-        "title": "Physics Faculty Visits with Meg Urry (Dickson Prize Recipient)",
-        "start": "2027-03-19T13:00:00.000Z",
-        "end": "2027-03-19T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37118-physics-faculty-visits-with-meg-urry-dickson-prize"
-        ]
-      },
-      {
-        "id": "8fee2e1b638e6ae2d99edd4f",
-        "title": "Winter Break",
-        "start": "2026-12-24",
-        "end": "2027-01-02",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37184-winter-break"
-        ]
-      },
-      {
-        "id": "b62a4f6cd97667a8d88a28aa",
-        "title": "Prospective PhD Student Visiting Weekend",
-        "start": "2027-03-19",
-        "end": "2027-03-21",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37398-prospective-phd-student-visiting-weekend"
-        ]
-      },
-      {
-        "id": "195cee283262f860fd17abeb",
-        "title": "Faculty Meeting on PhD Candidacy",
-        "start": "2027-01-15T19:30:00.000Z",
-        "end": "2027-01-15T21:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37457-faculty-meeting-on-phd-candidacy"
-        ]
-      },
-      {
-        "id": "7908cca7444a52fc729ebbf4",
-        "title": "CMU Physics Colloquium - Adrian Bayer (MIT)",
-        "start": "2027-01-21T16:00:00.000Z",
-        "end": "2027-01-21T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37557-cmu-physics-colloquium-adrian-bayer-mit"
-        ]
-      },
-      {
-        "id": "ad185820c49ee3c1ff16da02",
-        "title": "CMU Physics Colloquium - Joshua Speagle (University of Toronto)",
-        "start": "2027-01-25T20:30:00.000Z",
-        "end": "2027-01-25T21:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37558-cmu-physics-colloquium-joshua-speagle-university-of-to"
-        ]
-      },
-      {
-        "id": "9c6f569b94d1f2bd54babe18",
-        "title": "Pitt/CMU AstroLunch",
-        "start": "2027-01-22T16:00:00.000Z",
-        "end": "2027-01-22T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37559-pittcmu-astrolunch"
-        ]
-      },
-      {
-        "id": "3081f151de87cbd3c554d09d",
-        "title": "CMU/Pitt AstroLunch: Aditya Vijaykumar (Caltech)",
-        "start": "2027-01-29T16:00:00.000Z",
-        "end": "2027-01-29T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37560-cmupitt-astrolunch-aditya-vijaykumar-caltech"
-        ]
-      },
-      {
-        "id": "2942e5daf27646a802043eb1",
-        "title": "Pitt/CMU AstroLunch",
-        "start": "2027-02-05T16:00:00.000Z",
-        "end": "2027-02-05T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37561-pittcmu-astrolunch"
-        ]
-      },
-      {
-        "id": "d68bbcdc66d98ee2814c202d",
-        "title": "CMU Theory Seminar: Duarte Fontes (Pitt)",
-        "start": "2027-01-20T17:00:00.000Z",
-        "end": "2027-01-20T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37572-cmu-theory-seminar-duarte-fontes-pitt"
-        ]
-      },
-      {
-        "id": "6f7bed0d57b29ff118a73f71",
-        "title": "CMU Theory Seminar",
-        "start": "2027-01-27T17:00:00.000Z",
-        "end": "2027-01-27T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37573-cmu-theory-seminar"
-        ]
-      },
-      {
-        "id": "8ca71bdf31c6905febd579f6",
-        "title": "CMU Theory Seminar",
-        "start": "2027-02-03T17:00:00.000Z",
-        "end": "2027-02-03T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37574-cmu-theory-seminar"
-        ]
-      },
-      {
-        "id": "36bae351bfd323d9f2e9ebf8",
-        "title": "CMU Theory Seminar",
-        "start": "2027-02-10T17:00:00.000Z",
-        "end": "2027-02-10T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37575-cmu-theory-seminar"
-        ]
-      },
-      {
-        "id": "8dbe6388d7e49f913e1dc37f",
-        "title": "CMU Theory Seminar",
-        "start": "2027-02-17T17:00:00.000Z",
-        "end": "2027-02-17T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37576-cmu-theory-seminar"
-        ]
-      },
-      {
-        "id": "638ea38c5d332064bf93025b",
-        "title": "CMU Theory Seminar",
-        "start": "2027-02-24T17:00:00.000Z",
-        "end": "2027-02-24T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37577-cmu-theory-seminar"
-        ]
-      },
-      {
         "id": "ccea6490c669768a9bc57585",
         "title": "Hack & Hang at CMU: An AI Buildathon",
         "start": "2026-12-05T15:30:00.000Z",
@@ -17213,25 +17118,6 @@
         "originalUrls": [
           "https://t.e2ma.net/click/52hiik/dhqcd57b/dlxw8rb",
           "https://t.e2ma.net/click/5imshk/dhqcd57b/91je5rb"
-        ]
-      },
-      {
-        "id": "bb94932026635c1354e7fef2",
-        "title": "Inaugural Massalski Lecture",
-        "start": "2027-04-09T14:30:00.000Z",
-        "end": "2027-04-09T14:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "b7c01c6836cd",
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/35234-inaugural-massalski-lecture"
         ]
       },
       {
@@ -17289,61 +17175,6 @@
         "originalUrls": [
           "https://events.cmu.edu/interfaith-calendar/event/25660-black-history-month-begins",
           "https://events.cmu.edu/live/events/25660-black-history-month-begins"
-        ]
-      },
-      {
-        "id": "ebbfd7bf0dffc1d465bfb8db",
-        "title": "Transgender Day of Remembrance",
-        "start": "2026-11-20",
-        "end": "2026-11-21",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "c6bf444aa58e",
-          "ccabd5dde2a8"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/interfaith-calendar/event/29763-transgender-day-of-remembrance",
-          "https://events.cmu.edu/live/events/29763-transgender-day-of-remembrance"
-        ]
-      },
-      {
-        "id": "d4c21ea4896f99d344ef5cd1",
-        "title": "Kwanzaa Ends",
-        "start": "2027-01-01",
-        "end": "2027-01-02",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "c6bf444aa58e",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/interfaith-calendar/event/29777-kwanzaa-ends"
-        ]
-      },
-      {
-        "id": "85991de4e4787bd29b46d562",
-        "title": "Watch Night or Freedom’s Eve",
-        "start": "2026-12-31",
-        "end": "2027-01-01",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "c6bf444aa58e",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/interfaith-calendar/event/29778-watch-night-or-freedoms-eve"
         ]
       },
       {
@@ -18031,45 +17862,21 @@
         ]
       },
       {
-        "id": "b337a8cab1c241654c02ca1b",
-        "title": "Final Grades Due at 4 p.m.",
-        "start": "2026-12-16",
-        "end": "2026-12-17",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "copied-description",
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "c7a2fb7ee246",
-          "d93abdb4309a",
-          "fe717318a657"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/31806-final-grades-due-at-4-pm",
-          "https://events.cmu.edu/dietrich/event/32087-final-grades-due-at-4-pm",
-          "https://events.cmu.edu/academic-calendar/event/31806-final-grades-due-at-4-pm"
-        ]
-      },
-      {
-        "id": "10a245dafbe8d9d2700eaa22",
-        "title": "Soft Tech Quilting Bee",
-        "start": "2026-12-16T22:00:00.000Z",
-        "end": "2026-12-17T00:00:00.000Z",
-        "sourceOccurrences": 3,
+        "id": "ac85a68177ea9df724ff756c",
+        "title": "Heartfulness Sunday Meditation: Guided Meditation Masterclass",
+        "start": "2026-12-20T14:00:00.000Z",
+        "end": "2026-12-20T16:00:00.000Z",
+        "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "c7a2fb7ee246",
-          "ccabd5dde2a8",
           "d93abdb4309a"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/34040-soft-tech-quilting-bee",
-          "https://events.cmu.edu/ideate/event/34040-soft-tech-quilting-bee"
+          "https://events.cmu.edu/live/events/33609-heartfulness-sunday-meditation-guided-meditation"
         ]
       },
       {
@@ -18089,6 +17896,24 @@
         "originalUrls": [
           "https://events.cmu.edu/live/events/34941-humanities-hang",
           "https://events.cmu.edu/dietrich/event/34941-humanities-hang"
+        ]
+      },
+      {
+        "id": "bb94932026635c1354e7fef2",
+        "title": "Inaugural Massalski Lecture",
+        "start": "2027-04-09T14:30:00.000Z",
+        "end": "2027-04-09T14:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/35234-inaugural-massalski-lecture"
         ]
       },
       {
@@ -19103,6 +18928,304 @@
         ]
       },
       {
+        "id": "f56521812038dd2ee2a4f983",
+        "title": "Supporting Student Well-Being: Faculty Professional Development in Recognizing and Assisting Students in Distress",
+        "start": "2027-02-24T18:00:00.000Z",
+        "end": "2027-02-24T19:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37178-supporting-student-well-being-faculty-professional"
+        ]
+      },
+      {
+        "id": "1158e4b476e76d45e9c2d404",
+        "title": "Supporting Student Well-Being: Faculty Professional Development in Recognizing and Assisting Students in Distress",
+        "start": "2027-03-02T17:00:00.000Z",
+        "end": "2027-03-02T18:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37179-supporting-student-well-being-faculty-professional"
+        ]
+      },
+      {
+        "id": "1f557f5c1ca87992fc08b320",
+        "title": "Stained Glass: A Reflective History of Antisemitism, a book talk by Flora Cassen",
+        "start": "2027-02-02T22:00:00.000Z",
+        "end": "2027-02-02T22:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "da2117ec52f4",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37199-stained-glass-a-reflective-history-of-antisemitism",
+          "https://events.cmu.edu/history/event/37199-stained-glass-a-reflective-history-of-antisemitism"
+        ]
+      },
+      {
+        "id": "fe1d2e2bb6e507085969833d",
+        "title": "In the Shadow of the Holocaust: Short Fiction by Jewish Writers from the Soviet Union, a book talk by Harriet Murav and Sasha Senderovich",
+        "start": "2027-03-01T22:00:00.000Z",
+        "end": "2027-03-01T22:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "da2117ec52f4",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37201-in-the-shadow-of-the-holocaust-short-fiction-by",
+          "https://events.cmu.edu/history/event/37201-in-the-shadow-of-the-holocaust-short-fiction-by"
+        ]
+      },
+      {
+        "id": "cf7ca146aca78732e8690b45",
+        "title": "IDP Luncheon Workshop Series for Postdocs",
+        "start": "2027-02-04T17:00:00.000Z",
+        "end": "2027-02-04T18:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37377-idp-luncheon-workshop-series-for-postdocs"
+        ]
+      },
+      {
+        "id": "3f5254a824ec526d9b780498",
+        "title": "Accessibility 101",
+        "start": "2027-02-03T17:00:00.000Z",
+        "end": "2027-02-03T18:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37408-accessibility-101"
+        ]
+      },
+      {
+        "id": "84ca9419a0fa5866cb17b1df",
+        "title": "Accessible PDF Solutions",
+        "start": "2027-02-17T17:00:00.000Z",
+        "end": "2027-02-17T18:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37410-accessible-pdf-solutions"
+        ]
+      },
+      {
+        "id": "fbd78f654e2f1ecd8a25aa37",
+        "title": "Accessible Data Visualizations",
+        "start": "2027-02-24T17:00:00.000Z",
+        "end": "2027-02-24T18:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37411-accessible-data-visualizations"
+        ]
+      },
+      {
+        "id": "8ccf3b1afd13f2727221bacc",
+        "title": "Digital Accessibility Open Office Hours",
+        "start": "2027-03-03T18:00:00.000Z",
+        "end": "2027-03-03T20:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37412-digital-accessibility-open-office-hours"
+        ]
+      },
+      {
+        "id": "f3fa68205b18eef725522fd3",
+        "title": "Mental Health First Aid Training (MHFA)",
+        "start": "2027-01-26T14:00:00.000Z",
+        "end": "2027-01-26T21:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37706-mental-health-first-aid-training-mhfa",
+          "https://events.cmu.edu/student-affairs/event/37706-mental-health-first-aid-training-mhfa"
+        ]
+      },
+      {
+        "id": "ad54953a9501f72048909c0b",
+        "title": "Mentoring Undergraduate Researchers Institute - Day 1",
+        "start": "2027-01-14T14:00:00.000Z",
+        "end": "2027-01-14T17:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "copied-description"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37712-mentoring-undergraduate-researchers-institute-day-1",
+          "https://events.cmu.edu/event/37712-mentoring-undergraduate-researchers-institute-day-1"
+        ]
+      },
+      {
+        "id": "2f09ef49fd09104b89f06ccd",
+        "title": "Winter Welcome: Burgh Basket Giveaway",
+        "start": "2027-01-19",
+        "end": "2027-01-20",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37714-winter-welcome-burgh-basket-giveaway",
+          "https://events.cmu.edu/student-affairs/event/37714-winter-welcome-burgh-basket-giveaway"
+        ]
+      },
+      {
+        "id": "4f53026a40490a1770e40c7a",
+        "title": "Winter Welcome: Burgh Basket Giveaway",
+        "start": "2027-01-20",
+        "end": "2027-01-21",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37726-winter-welcome-burgh-basket-giveaway",
+          "https://events.cmu.edu/student-affairs/event/37726-winter-welcome-burgh-basket-giveaway"
+        ]
+      },
+      {
+        "id": "77a37011072a29516d7b1307",
+        "title": "Winter Welcome: Burgh Basket Giveaway",
+        "start": "2027-01-21",
+        "end": "2027-01-22",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37727-winter-welcome-burgh-basket-giveaway",
+          "https://events.cmu.edu/student-affairs/event/37727-winter-welcome-burgh-basket-giveaway"
+        ]
+      },
+      {
+        "id": "aa69d3c30895e7ca9e23f540",
+        "title": "Winter Welcome: Burgh Basket Giveaway",
+        "start": "2027-01-22",
+        "end": "2027-01-23",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "d93abdb4309a",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37728-winter-welcome-burgh-basket-giveaway",
+          "https://events.cmu.edu/student-affairs/event/37728-winter-welcome-burgh-basket-giveaway"
+        ]
+      },
+      {
+        "id": "23721b21c50e887d2212c7c5",
+        "title": "Fall Deans’ Lists Posted",
+        "start": "2027-01-04",
+        "end": "2027-01-05",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "e8b71eac1119",
+          "fe717318a657"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/academic-calendar/event/31809-fall-deans-lists-posted"
+        ]
+      },
+      {
         "id": "196c88ca0ffd37337386036e",
         "title": "Mini-3 Last Day of Classes",
         "start": "2027-03-05",
@@ -19429,6 +19552,24 @@
         ]
       },
       {
+        "id": "3b7718bb47e37c474041135f",
+        "title": "Staff Supervisory Essentials Session",
+        "start": "2027-06-16T13:00:00.000Z",
+        "end": "2027-06-16T17:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "e8b71eac1119",
+          "f924f93134be"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/hr/event/37072-staff-supervisory-essentials-session"
+        ]
+      },
+      {
         "id": "79541a9807e148c0705af298",
         "title": "New Hire Orientation - Campus Connections",
         "start": "2027-02-09T14:00:00.000Z",
@@ -19447,6 +19588,6 @@
         ]
       }
     ],
-    "checkedAt": "2026-12-16T20:21:22.293Z"
+    "checkedAt": "2026-12-17T17:13:22.483Z"
   }
 }
