@@ -5,44 +5,44 @@
     "searchSchema": 1,
     "searchEngineVersion": "7.2.0",
     "mode": "static",
-    "generatedAt": "2026-12-19T15:51:43.514Z",
-    "lastUpdated": "2026-12-19T15:51:39.159Z",
+    "generatedAt": "2026-12-20T16:06:38.061Z",
+    "lastUpdated": "2026-12-20T16:06:34.826Z",
     "updateIntervalHours": 24,
     "staleAfterHours": 48,
-    "eventCount": 2299,
+    "eventCount": 2246,
     "sourceCount": 317,
     "sourceRepository": "https://github.com/OranSimon/CMUEvents",
     "workflowUrl": "https://github.com/OranSimon/CMUEvents/actions/workflows/daily-pages.yml"
   },
   "quality": {
-    "eventCount": 2299,
+    "eventCount": 2246,
     "sourceCount": 317,
     "checkedSources": 276,
-    "completeSources": 240,
-    "successRatio": 0.8695652173913043,
-    "previousEventCount": 2309,
-    "retainedRatio": 0.9956691208315288,
+    "completeSources": 234,
+    "successRatio": 0.8478260869565217,
+    "previousEventCount": 2299,
+    "retainedRatio": 0.976946498477599,
     "allowEventDrop": false
   },
   "refresh": {
-    "startedAt": "2026-12-19T15:47:58.735Z",
-    "completedAt": "2026-12-19T15:51:39.159Z",
+    "startedAt": "2026-12-20T16:02:17.881Z",
+    "completedAt": "2026-12-20T16:06:34.827Z",
     "total": 276,
     "completed": 276,
-    "ok": 124,
-    "empty": 115,
+    "ok": 120,
+    "empty": 113,
     "undated": 1,
-    "error": 36,
-    "totalEvents": 2299,
+    "error": 42,
+    "totalEvents": 2246,
     "transfers": {
-      "requests": 717,
+      "requests": 595,
       "cacheHits": 0,
-      "bytes": 681327222
+      "bytes": 54368868
     }
   },
   "coverage": {
     "version": 1,
-    "checkedAt": "2026-12-19T15:51:43.511Z",
+    "checkedAt": "2026-12-20T16:06:38.059Z",
     "passed": true,
     "sourceCount": 14,
     "passedSources": 14,
@@ -52,7 +52,7 @@
         "org": "SCS Seminars directory",
         "url": "https://www.cs.cmu.edu/events/scs-seminar-series",
         "state": "error",
-        "eventCount": 47,
+        "eventCount": 44,
         "passed": true,
         "internalIssues": [],
         "coverage": {
@@ -67,7 +67,7 @@
             }
           ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:49:53.984Z"
+          "checkedAt": "2026-12-20T16:04:07.631Z"
         }
       },
       {
@@ -1614,25 +1614,30 @@
               }
             }
           ],
-          "checkedAt": "2026-12-19T15:49:51.482Z"
+          "checkedAt": "2026-12-20T16:04:04.053Z"
         }
       },
       {
         "id": "277b78a887e9",
         "org": "CUPS Calendar",
         "url": "https://cups.cs.cmu.edu/calendar.php",
-        "state": "empty",
+        "state": "error",
         "eventCount": 0,
         "passed": true,
         "internalIssues": [],
         "coverage": {
           "version": 1,
-          "kind": "source-endpoint",
+          "kind": "source-endpoint-failure",
           "inspectionComplete": true,
           "internalIssues": [],
-          "externalIssues": [],
+          "externalIssues": [
+            {
+              "url": "https://cups.cs.cmu.edu/cups-calendar.html",
+              "reason": "fetch failed (Connect Timeout Error (attempted address: cups.cs.cmu.edu:443, timeout: 10000ms))"
+            }
+          ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:49:52.288Z"
+          "checkedAt": "2026-12-20T16:04:27.605Z"
         }
       },
       {
@@ -1655,7 +1660,7 @@
             }
           ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:50:15.150Z"
+          "checkedAt": "2026-12-20T16:04:29.600Z"
         }
       },
       {
@@ -1845,7 +1850,7 @@
               "evidence": "v2fall-2022-socialist-seminar-graphic.png"
             }
           ],
-          "checkedAt": "2026-12-19T15:50:16.273Z"
+          "checkedAt": "2026-12-20T16:04:51.001Z"
         }
       },
       {
@@ -1899,7 +1904,7 @@
               "method": "semantic_public_html"
             }
           ],
-          "checkedAt": "2026-12-19T15:49:59.732Z"
+          "checkedAt": "2026-12-20T16:04:39.189Z"
         }
       },
       {
@@ -1917,7 +1922,7 @@
           "internalIssues": [],
           "externalIssues": [],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:50:01.354Z"
+          "checkedAt": "2026-12-20T16:04:40.227Z"
         }
       },
       {
@@ -1940,7 +1945,7 @@
             }
           ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:50:24.144Z"
+          "checkedAt": "2026-12-20T16:05:09.063Z"
         }
       },
       {
@@ -1953,1311 +1958,17 @@
         "internalIssues": [],
         "coverage": {
           "version": 1,
-          "kind": "automatic-media",
+          "kind": "source-endpoint-failure",
           "inspectionComplete": true,
-          "discovered": 123,
-          "processed": 47,
-          "excludedHistorical": 75,
-          "excludedNonEvent": 0,
-          "unresolved": 1,
           "internalIssues": [],
           "externalIssues": [
-            "Media extraction failed (https://egon.cheme.cmu.edu/ewo/docs/pdf/David_Miller_ESI_Seminar_2021-04-30.pdf): HTTP 404 from egon.cheme.cmu.edu"
-          ],
-          "nonBlockingIssues": [
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_January_22_2026_Lara.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/CP-SAT%20and%20OR-Tools.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/2023_4_6_Yankai_Cao.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_Dimitrakopoulos.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Kyle_Harshbarger_Emerging_Topics_in_Dow_Supply_Chain.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Supply_chain_resilience.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/CAPD-NS.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Wil_van_der_Aalst_Process_mining_10_27_2021.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/RuthMisener_2020_03_30.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Secchi_Talk_LADES_Digital_Tech.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO-inventorySnyder.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWOSeminar2020-DiegoCafaro-Egon.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Venkat_CMU_EWOTalk_Mar_2020.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Sustainable_supply_chains_in_a_circular_economy_Adisa_Azapagic.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_03_2019.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Tatsushi_Nishi_EWO.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_04_10_2018.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_08_2018.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_04_2016.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_2015_NVS.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Presentation_Laird_2014.key.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_02_2014.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_11_19_2013.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_17_2013.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_17_2013.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_02_19_2013.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Nishi_CAPD2013_print_final.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/DavisEdgarEWOWebinar12213v4.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Ian_Cameron_seminar.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_06_2012.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_02_15_2012.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_29_2011.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/Vielma_ewo_robust_opt.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/CAPD_Chmielewski_March2011.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/VRP_Presentation%20INTEC.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/rlima_cplex_ewo_dec2010.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/VargasForecasting.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/SnyderEWO-FacilLoc-100421.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/SahinidisEWO_DFO2010.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/BieglerNLP_ewo.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/CornuejolsEWO.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWOLagrangeanGrossmann.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/ErikEWO_Feb_2008.pdf)",
-            "Presentation archive document has no complete occurrence date on its cover/agenda (https://egon.cheme.cmu.edu/ewo/docs/EWOMINLPGrossmann.pdf)"
-          ],
-          "assets": [
             {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO%20Seminar%20Carnegie%20Mellon%20-%20Fred%20Gardi%20-%20Hexaly.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2026-05-07",
-                "end": "2026-05-08",
-                "line": "May 7, 2026",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 34
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/DDsChemE2026.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2026-04-01",
-                "end": "2026-05-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 139
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_January_22_2026_Lara.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 50,
-              "pendingPages": [],
-              "ocrPagesCompleted": 8
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/HSVEM-Data%20Analytics%20and%20Optimization%20for%20Manufacture-Circulation%20Industrial%20System-2025-10-30-CMU.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2025-10-29",
-                "end": "2025-10-30",
-                "line": "October 29 2025",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 94
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/MetinTurkay_CMU_2025-09-17.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2025-09-17",
-                "end": "2025-09-18",
-                "line": "CAPD, Carnegie Mellon University – September 17, 2025",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 49
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_01_2025_Digital_Supply_Chain_and_the_Human_Element.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2025-01-23",
-                "end": "2025-01-24",
-                "line": "January 23, 2025",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 39
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_11_25_2024_Alan_Scheller-Wolf_Technology%20Paths.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2024-11-25",
-                "end": "2024-11-26",
-                "line": "November 25, 2024",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 25
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Data_Analytics_and_Optimization_for_Smart_Industry-2024-10-23.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2024-10-23",
-                "end": "2024-10-24",
-                "line": "October 23 2024",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 76
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_April_03_2024_Gomes.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2024-04-03",
-                "end": "2024-04-04",
-                "line": "April 3rd, 2024",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 66
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/CMU-EWO-Nagurney-2023.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2023-11-01",
-                "end": "2023-11-02",
-                "line": "November 1, 2023",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 92
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/CP-SAT%20and%20OR-Tools.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 38,
-              "pendingPages": [],
-              "ocrPagesCompleted": 6
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/2023_4_6_Yankai_Cao.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 49,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/CMU_EWO_Swartz_2023.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2023-03-01",
-                "end": "2023-04-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 38
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_Kokossis.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2022-11-10",
-                "end": "2022-11-11",
-                "line": "November 10, 2022, Pittsburgh, USA",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 180
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_Dimitrakopoulos.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 43,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/RLIMA_CMU_PSE_October_2022.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2022-10-19",
-                "end": "2022-10-20",
-                "line": "CMU, EWO Seminar, October 19, 2022",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 50
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Kyle_Harshbarger_Emerging_Topics_in_Dow_Supply_Chain.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 16,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Supply_chain_resilience.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 29,
-              "pendingPages": [],
-              "ocrPagesCompleted": 2
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/CAPD-NS.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 37,
-              "pendingPages": [],
-              "ocrPagesCompleted": 4
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Wil_van_der_Aalst_Process_mining_10_27_2021.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 45,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/ElectroplatingScheduling@CMU20210907.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2021-09-07",
-                "end": "2021-09-08",
-                "line": "Sep 7th, 2021",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 22
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/pdf/David_Miller_ESI_Seminar_2021-04-30.pdf",
-              "classification": "unresolved",
-              "error": "HTTP 404 from egon.cheme.cmu.edu"
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/AC_Network-Constrained_Unit_Commitment_Conejo.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2021-04-20",
-                "end": "2021-04-21",
-                "line": "April 20, 2021",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 49
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/RuthMisener_2020_03_30.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 125,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Secchi_Talk_LADES_Digital_Tech.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 50,
-              "pendingPages": [],
-              "ocrPagesCompleted": 5
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO-inventorySnyder.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 82,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWOseminarVenturelli.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2020-09-17",
-                "end": "2020-09-18",
-                "line": "September 17, 2020 – EWO Virtual Seminar @ CMU",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 27
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWOSeminar2020-DiegoCafaro-Egon.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 29,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Venkat_CMU_EWOTalk_Mar_2020.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 45,
-              "pendingPages": [],
-              "ocrPagesCompleted": 3
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/MDPintro_4_Yixin_Ye.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2020-02-13",
-                "end": "2020-02-14",
-                "line": "Feb 13, 2020",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 42
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Caciki_EWO_Seminar_23_01_2020_v1.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2020-01-23",
-                "end": "2020-01-24",
-                "line": "January 23, 2020",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 34
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Data_Analytics_and_Optimization_in_Steel_Industry.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2019-11-21",
-                "end": "2019-11-22",
-                "line": "November 21 2019",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 61
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Sustainable_supply_chains_in_a_circular_economy_Adisa_Azapagic.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 39,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_03_2019.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 28,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_04_25_2019.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2019-04-01",
-                "end": "2019-05-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 36
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Webinar_ForecastingSoftware_v2.2.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2018-04-12",
-                "end": "2018-04-13",
-                "line": "04/12/2018",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 24
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Tatsushi_Nishi_EWO.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 57,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Feb19-SridharTayur-EWOQCFinal-2019.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2019-02-19",
-                "end": "2019-02-20",
-                "line": "February 19, 2019",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 42
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_11_13_2018.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2018-09-01",
-                "end": "2018-10-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 43
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_04_2018.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2018-10-04",
-                "end": "2018-10-05",
-                "line": "October 4, 2018 CMU EWO Webinar",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 66
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_11_2018.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2018-09-11",
-                "end": "2018-09-12",
-                "line": "September 11, 2018",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 107
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_04_10_2018.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 74,
-              "pendingPages": [],
-              "ocrPagesCompleted": 26
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_29_2018.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2018-03-29",
-                "end": "2018-03-30",
-                "line": "March 29, 2018",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 16
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_08_2018.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 39,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_11_09_2017.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2017-11-01",
-                "end": "2017-12-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 20
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_19_2017.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2017-10-01",
-                "end": "2017-11-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 20
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_07_2017.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2017-07-01",
-                "end": "2018-01-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 56
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_04_21_2017.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2017-04-21",
-                "end": "2017-04-22",
-                "line": "April 21, 2017",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 62
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_Grossmann_Castro_Zhang.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2017-01-10",
-                "end": "2017-01-11",
-                "line": "January 10, 2017",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 49
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_10_2017.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2017-03-10",
-                "end": "2017-03-11",
-                "line": "March 10, 2017",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 58
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_11_01_2016.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2016-11-01",
-                "end": "2016-11-02",
-                "line": "Pittsburgh\t ̶\t \tNovember 1st, 2016",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 67
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_13_2016.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2016-10-13",
-                "end": "2016-10-14",
-                "line": "October 13, 2016",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 45
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_27_2016.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2016-09-27",
-                "end": "2016-09-28",
-                "line": "EWO Seminar - Carnegie Mellon University - September 27, 2016",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 67
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_05_11_2016.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2016-05-11",
-                "end": "2016-05-12",
-                "line": "May 11, 2016",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 32
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_04_2016.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 128,
-              "pendingPages": [],
-              "ocrPagesCompleted": 63
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_02_03_2016.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2016-02-03",
-                "end": "2016-02-04",
-                "line": "Carnegie Mellon University, February 3, 2016",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 58
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_2015_NVS.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 39,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_06_2015.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2015-10-01",
-                "end": "2015-11-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 57
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Uncertainty_Grossmann.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2015-09-15",
-                "end": "2015-09-16",
-                "line": "EWO Seminar, September 15, 2015",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 54
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_20_2015.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2015-03-20",
-                "end": "2015-03-21",
-                "line": "March 20, 2015",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 20
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_02_13_2015.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2015-02-13",
-                "end": "2015-02-14",
-                "line": "February 13, 2015",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 56
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_01_22_2015.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2015-01-22",
-                "end": "2015-01-23",
-                "line": "January 22, 2015",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 60
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Presentation_Laird_2014.key.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 37,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_02_2014.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 48,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Iiro_Harjunkoski_Paper_review_2014-03-11_CAPD.pdf",
-              "classification": "processed",
-              "recognized": 1,
-              "totalPages": 29,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_02_27_2014.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2014-02-27",
-                "end": "2014-02-28",
-                "line": "February 27, 2014",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 59
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_23_01_2014.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2014-01-23",
-                "end": "2014-01-24",
-                "line": "Jan 23, 2014",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 48
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_11_19_2013.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 56,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_17_2013.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 69,
-              "pendingPages": [],
-              "ocrPagesCompleted": 10
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_17_2013.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 29,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_04_18_2013.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2013-04-18",
-                "end": "2013-04-19",
-                "line": "4/18/2013",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 40
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_02_19_2013.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 35,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Nishi_CAPD2013_print_final.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 30,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/DavisEdgarEWOWebinar12213v4.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 37,
-              "pendingPages": [],
-              "ocrPagesCompleted": 2
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_11_27_2012.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2012-11-27",
-                "end": "2012-11-28",
-                "line": "CAPD EWO Seminar – November 27, 2012",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 44
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_10_25_2012.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2012-10-01",
-                "end": "2012-11-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 35
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_08_30_2012.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2012-08-01",
-                "end": "2012-09-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 92
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/GrossmannEWOAdvancesMathProg.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2012-04-24",
-                "end": "2012-04-25",
-                "line": "April 24, 2012",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 58
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Ian_Cameron_seminar.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 30,
-              "pendingPages": [],
-              "ocrPagesCompleted": 6
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Petrobras_CAPD_meeting_Mar2012.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2012-03-01",
-                "end": "2012-04-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 36
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_03_06_2012.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 63,
-              "pendingPages": [],
-              "ocrPagesCompleted": 9
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_02_15_2012.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 48,
-              "pendingPages": [],
-              "ocrPagesCompleted": 6
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_11_03_2011.pdf",
-              "classification": "processed",
-              "recognized": 3,
-              "totalPages": 34,
-              "pendingPages": [],
-              "ocrPagesCompleted": 4
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_29_2011.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 32,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_Seminar_09_08_2011.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2011-09-07",
-                "end": "2011-09-08",
-                "line": "September 7, 2011",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 57
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Vielma_ewo_robust_opt.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 32,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/CAPD_Chmielewski_March2011.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 115,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/NishiGame_Theoretic_Approach_for_Supply_Chain_Optimization_under_Demand_Uncertainty.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2011-03-09",
-                "end": "2011-03-10",
-                "line": "March 9, 2011",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 31
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/VazacopolousCAPD_MARCH_2011.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2011-03-01",
-                "end": "2011-04-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 60
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/VRP_Presentation%20INTEC.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 91,
-              "pendingPages": [],
-              "ocrPagesCompleted": 22
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/rlima_cplex_ewo_dec2010.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 72,
-              "pendingPages": [],
-              "ocrPagesCompleted": 1
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/VargasForecasting.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 70,
-              "pendingPages": [],
-              "ocrPagesCompleted": 13
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SnyderEWO-FacilLoc-100421.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 36,
-              "pendingPages": [],
-              "ocrPagesCompleted": 4
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/MargotSlidessym_hand.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2010-02-25",
-                "end": "2010-02-26",
-                "line": "February 25, 2010",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 29
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SahinidisEWO_DFO2010.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 49,
-              "pendingPages": [],
-              "ocrPagesCompleted": 9
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SrinivasanSupply_Chain_Agents.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2009-12-01",
-                "end": "2010-01-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 52
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_seminar_van_Hoeve.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2009-11-17",
-                "end": "2009-11-18",
-                "line": "EWO Seminar - November 17, 2009",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 54
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_You.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2009-10-20",
-                "end": "2009-10-21",
-                "line": "October 20, 2009",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 56
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/Secomandi.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2009-09-03",
-                "end": "2009-09-04",
-                "line": "September 3, 2009",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 34
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/BieglerNLP_ewo.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 43,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/LinderothStochastic.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2009-03-10",
-                "end": "2009-03-11",
-                "line": "March 10th, 2009",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 82
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/CornuejolsEWO.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 30,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/ah0b3n40.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2009-01-22",
-                "end": "2009-01-23",
-                "line": "January 22, 2009",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 51
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SnyderEWO_081113.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2008-11-13",
-                "end": "2008-11-14",
-                "line": "EWO SEMINAR SERIES – NOVEMBER 13, 2008",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 60
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SPSeminarSchaefer_October16.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2008-10-16",
-                "end": "2008-10-17",
-                "line": "October 16, 2008\tOctober 16, 2008",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 50
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/CMU_EWO_Sep_08.pdf",
-              "classification": "processed",
-              "recognized": 1,
-              "totalPages": 35,
-              "pendingPages": [],
-              "ocrPagesCompleted": 2
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWOLagrangeanGrossmann.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 56,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SecomandiEWOseminar.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2008-04-09",
-                "end": "2008-04-10",
-                "line": "April 9, 2008",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 30
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/ErikEWO_Feb_2008.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 32,
-              "pendingPages": [],
-              "ocrPagesCompleted": 2
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/HookermodelingEWO.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2008-02-01",
-                "end": "2008-03-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 76
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/GonzaloEWO-GG-11Dec.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2007-12-01",
-                "end": "2008-01-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 41
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWO_NVS.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2007-10-01",
-                "end": "2007-11-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 45
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWOSnyder_nomovie.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2007-09-20",
-                "end": "2007-09-21",
-                "line": "September 20, 2007",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 76
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWOBieglerControl.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2007-04-12",
-                "end": "2007-04-13",
-                "line": "April 12, 2007",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 43
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWOMINLPGrossmann.pdf",
-              "classification": "undated-resource",
-              "recognized": 0,
-              "totalPages": 60,
-              "pendingPages": [],
-              "ocrPagesCompleted": 0
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/LinderothJan07.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2007-01-17",
-                "end": "2007-01-18",
-                "line": "January 17, 2007",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 87
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SchaeferMDP.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2006-10-26",
-                "end": "2006-10-27",
-                "line": "October 26, 2006",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 47
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/HookerSeminarpitaplanningsched.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2006-09-01",
-                "end": "2006-10-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 76
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/LinderothSEminaroptimization_grid.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2006-05-09",
-                "end": "2006-05-10",
-                "line": "May 9, 2006",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 67
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/HookerCP.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2002-09-01",
-                "end": "2002-10-01"
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 111
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/ewo_talkBiegler.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2006-02-15",
-                "end": "2006-02-16",
-                "line": "February 15, 2006",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 47
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/EWOSchedulingGrossmann.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2006-01-18",
-                "end": "2006-01-19",
-                "line": "January 18, 2006",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 53
-            },
-            {
-              "url": "https://egon.cheme.cmu.edu/ewo/docs/SPSeminarSchaefer.pdf",
-              "classification": "excluded-historical",
-              "period": {
-                "start": "2005-10-20",
-                "end": "2005-10-21",
-                "line": "October 20, 2005",
-                "weekday": null
-              },
-              "evidence": "Visible current document cover date/publication period",
-              "totalPages": 51
+              "url": "https://egon.cheme.cmu.edu/ewo/seminars.html",
+              "reason": "fetch failed (Connect Timeout Error (attempted address: egon.cheme.cmu.edu:443, timeout: 10000ms))"
             }
           ],
-          "checkedAt": "2026-12-19T15:51:11.821Z"
+          "nonBlockingIssues": [],
+          "checkedAt": "2026-12-20T16:05:13.559Z"
         }
       },
       {
@@ -3272,8 +1983,8 @@
           "version": 1,
           "kind": "public-dom-pagination-and-details",
           "inspectionComplete": true,
-          "pages": 2,
-          "listingCards": 10,
+          "pages": 1,
+          "listingCards": 9,
           "inspectedDetails": [
             {
               "url": "https://www.givecampus.com/schools/CarnegieMellonUniversity/events/a-conversation-on-ai-and-expert-work",
@@ -3310,7 +2021,7 @@
             }
           ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:50:24.320Z"
+          "checkedAt": "2026-12-20T16:04:57.349Z"
         }
       },
       {
@@ -3333,7 +2044,7 @@
             }
           ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:50:46.274Z"
+          "checkedAt": "2026-12-20T16:05:34.327Z"
         }
       },
       {
@@ -3341,24 +2052,20 @@
         "org": "CMU Alumni and Community Events",
         "url": "https://www.cmu.edu/engage/events",
         "state": "error",
-        "eventCount": 10,
+        "eventCount": 9,
         "passed": true,
         "internalIssues": [],
         "coverage": {
           "version": 1,
           "kind": "public-dom-pagination-and-details",
           "inspectionComplete": true,
-          "pages": 2,
-          "listingCards": 10,
+          "pages": 1,
+          "listingCards": 9,
           "inspectedDetails": [
             {
               "url": "https://www.mitcnc.org/events/310221",
               "outcome": "PUBLIC_LISTING_DATE_ONLY",
               "detailInspected": false
-            },
-            {
-              "url": "https://www.givecampus.com/schools/CarnegieMellonUniversity/events/sf-2026-winter-student-career-workshop",
-              "outcome": "PUBLIC_DETAIL_ACCESS_FAILURE"
             },
             {
               "url": "https://www.givecampus.com/schools/CarnegieMellonUniversity/events/dc-new-year-s-resolution-party-at-the-chastleton-hosted-by-boomers-to-busters-dc",
@@ -3395,17 +2102,6 @@
           ],
           "internalIssues": [],
           "externalIssues": [
-            {
-              "code": "PUBLIC_DETAIL_ACCESS_FAILURE",
-              "url": "https://www.givecampus.com/schools/CarnegieMellonUniversity/events/sf-2026-winter-student-career-workshop",
-              "reason": "Public page returned HTTP 403; public page diagnostic: {\"httpStatus\":403,\"finalUrl\":\"https://www.givecampus.com/schools/CarnegieMellonUniversity/events/sf-2026-winter-student-career-workshop\",\"title\":\"Just a moment...\",\"firstVisibleH1\":null}",
-              "diagnostic": {
-                "httpStatus": 403,
-                "finalUrl": "https://www.givecampus.com/schools/CarnegieMellonUniversity/events/sf-2026-winter-student-career-workshop",
-                "title": "Just a moment...",
-                "firstVisibleH1": null
-              }
-            },
             {
               "code": "PUBLIC_DETAIL_ACCESS_FAILURE",
               "url": "https://www.givecampus.com/schools/CarnegieMellonUniversity/events/dc-new-year-s-resolution-party-at-the-chastleton-hosted-by-boomers-to-busters-dc",
@@ -3502,7 +2198,7 @@
               "reason": "The official card supplies a title, full date and registration link; optional detail enrichment is unavailable for this link. No clock time was inferred."
             }
           ],
-          "checkedAt": "2026-12-19T15:50:25.247Z"
+          "checkedAt": "2026-12-20T16:05:13.008Z"
         }
       },
       {
@@ -3525,7 +2221,7 @@
             }
           ],
           "nonBlockingIssues": [],
-          "checkedAt": "2026-12-19T15:50:47.273Z"
+          "checkedAt": "2026-12-20T16:05:35.826Z"
         }
       },
       {
@@ -3843,13 +2539,13 @@
               "evidence": "cause---gamble_heinz-speaker-series4.jpg"
             }
           ],
-          "checkedAt": "2026-12-19T15:51:17.526Z"
+          "checkedAt": "2026-12-20T16:06:08.704Z"
         }
       }
     ]
   },
   "eventExclusions": {
-    "checkedAt": "2026-12-19T15:51:43.465Z",
+    "checkedAt": "2026-12-20T16:06:37.990Z",
     "count": 81,
     "records": [
       {
@@ -3858,6 +2554,7 @@
         "url": "https://events.cmu.edu/live/events/33058-thanksgiving-break-university-closed",
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -3872,6 +2569,7 @@
         "url": "https://events.cmu.edu/live/events/33065-winter-break",
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -3886,6 +2584,7 @@
         "url": "https://events.cmu.edu/live/events/33066-winter-break",
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -4067,43 +2766,6 @@
           "e8b71eac1119"
         ],
         "code": "registration-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "livewhale:37765:range:2026-12-24",
-        "title": "Winter Break",
-        "url": "https://events.cmu.edu/live/events/33066-winter-break",
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "livewhale:33135:range:2027-05-08",
-        "title": "Reading Day",
-        "url": "https://events.cmu.edu/live/events/33074-reading-day",
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "code": "date-window",
-        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
-      },
-      {
-        "uid": "livewhale:33147:range:2027-05-14",
-        "title": "Commencement",
-        "url": "https://events.cmu.edu/live/events/33076-commencement",
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "code": "date-window",
         "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
@@ -4384,6 +3046,40 @@
         ],
         "code": "sales-window",
         "reason": "This multi-day interval is a merchandise ordering/sales window, not an activity session."
+      },
+      {
+        "uid": "livewhale:37767:range:2026-12-24",
+        "title": "Winter Break",
+        "url": "https://events.cmu.edu/live/events/33066-winter-break",
+        "sourceIds": [
+          "68c9b0b21fb8"
+        ],
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
+      },
+      {
+        "uid": "livewhale:33137:range:2027-05-08",
+        "title": "Reading Day",
+        "url": "https://events.cmu.edu/live/events/33074-reading-day",
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
+      },
+      {
+        "uid": "livewhale:33149:range:2027-05-14",
+        "title": "Commencement",
+        "url": "https://events.cmu.edu/live/events/33076-commencement",
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "code": "date-window",
+        "reason": "The publisher supplies a registration/program window without independently scheduled occurrences."
       },
       {
         "uid": "livewhale:32109:range:2026-11-16",
@@ -4768,10 +3464,10 @@
   },
   "eventMerges": {
     "version": 1,
-    "inputOccurrences": 3343,
-    "outputOccurrences": 2380,
-    "mergedGroups": 682,
-    "absorbedOccurrences": 963,
+    "inputOccurrences": 3271,
+    "outputOccurrences": 2327,
+    "mergedGroups": 667,
+    "absorbedOccurrences": 944,
     "groups": [
       {
         "id": "b2bf53b5e8bdd248e1b75982",
@@ -4810,29 +3506,6 @@
         "originalUrls": [
           "https://events.cmu.edu/computing/event/33928-genai-center-of-excellence-coe",
           "https://events.cmu.edu/live/events/33928-genai-center-of-excellence-coe"
-        ]
-      },
-      {
-        "id": "d1e29e48a6e35377cde388eb",
-        "title": "Getting Through Finals - Grab ‘n Go Breakfast",
-        "start": "2026-12-10T14:00:00.000Z",
-        "end": "2026-12-10T15:30:00.000Z",
-        "sourceOccurrences": 6,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "01978dd6e627",
-          "1b0f0b6e62fa",
-          "2562f6465463",
-          "333036f75a50",
-          "57e6f4d7729d",
-          "a8f74f3c224a"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33278-getting-through-finals-grab-n-go-breakfast",
-          "https://events.cmu.edu/faculty-office/event/33278-getting-through-finals-grab-n-go-breakfast"
         ]
       },
       {
@@ -5036,17 +3709,57 @@
         ]
       },
       {
+        "id": "0ba0555262a6a87edb02e125",
+        "title": "Getting Started - An Overview of the Reappointment, Promotion and Tenure Process",
+        "start": "2027-02-17T15:00:00.000Z",
+        "end": "2027-02-17T16:30:00.000Z",
+        "sourceOccurrences": 4,
+        "reasons": [
+          "copied-description",
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "01978dd6e627",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37037-getting-started-an-overview-of-the-reappointment",
+          "https://events.cmu.edu/physics/event/37375-getting-started-an-overview-of-the-reappointment"
+        ]
+      },
+      {
+        "id": "c5083ed5f3036f92dbe29dac",
+        "title": "End of Year Celebration",
+        "start": "2027-05-03T13:00:00.000Z",
+        "end": "2027-05-03T14:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "01978dd6e627",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/37038-end-of-year-celebration"
+        ]
+      },
+      {
         "id": "7fa0ac6d369f33e81e08297c",
         "title": "Thanksgiving Break; University Closed",
         "start": "2026-11-25",
         "end": "2026-11-28",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -5062,13 +3775,14 @@
         "title": "Last Day of Classes",
         "start": "2026-12-04",
         "end": "2026-12-05",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -5084,13 +3798,14 @@
         "title": "Reading Day",
         "start": "2026-12-09",
         "end": "2026-12-10",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -5106,13 +3821,14 @@
         "title": "Reading Day",
         "start": "2026-12-12",
         "end": "2026-12-13",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -5128,13 +3844,14 @@
         "title": "Winter Break",
         "start": "2026-12-24",
         "end": "2026-12-26",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -5150,13 +3867,14 @@
         "title": "Winter Break",
         "start": "2026-12-31",
         "end": "2027-01-02",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "064e900f29b4",
+          "58220d8df81e",
           "7493d352b89a",
           "afe4cdd6eb3a",
           "be4c1ac74f16",
@@ -5429,25 +4147,6 @@
         ]
       },
       {
-        "id": "99fa3f1e4fba3fa630b3c8a8",
-        "title": "Three Minute Thesis (3MT) 2027 Championship",
-        "start": "2027-03-24T22:00:00.000Z",
-        "end": "2027-03-25T00:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "07130c683752",
-          "6bab7f11462d",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://cmu.libcal.com/calendar/events/2027-3MT-Champ"
-        ]
-      },
-      {
         "id": "20ca4f5299988d793ae44462",
         "title": "CommuniTEA",
         "start": "2026-11-30T23:00:00.000Z",
@@ -5545,6 +4244,24 @@
         ]
       },
       {
+        "id": "c2c599cf4f903ba7c929fe68",
+        "title": "Carnegie Mellon Philharmonic and Chorus",
+        "start": "2026-12-04T01:00:00.000Z",
+        "end": "2026-12-04T01:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34164-carnegie-mellon-philharmonic-and-chorus"
+        ]
+      },
+      {
         "id": "1dbeebe8b5d724efd4990ced",
         "title": "Carnegie Mellon Philharmonic",
         "start": "2027-03-06T01:00:00.000Z",
@@ -5602,6 +4319,24 @@
         "originalUrls": [
           "https://events.cmu.edu/music/event/34248-carnegie-mellon-wind-ensemble",
           "https://events.cmu.edu/live/events/34248-carnegie-mellon-wind-ensemble"
+        ]
+      },
+      {
+        "id": "be0842fd0f1f1938907a6ec7",
+        "title": "Carnegie Mellon Philharmonic and Chorus",
+        "start": "2026-12-04T17:00:00.000Z",
+        "end": "2026-12-04T17:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34250-carnegie-mellon-philharmonic-and-chorus"
         ]
       },
       {
@@ -5684,10 +4419,10 @@
         ]
       },
       {
-        "id": "e574ae0cb4a5249704f6d908",
+        "id": "8102a2c37e24b1a9198ae170",
         "title": "Carnegie Mellon Opera: Hansel und Gretel",
-        "start": "2027-01-29T00:30:00.000Z",
-        "end": "2027-01-29T00:30:00.000Z",
+        "start": "2027-01-29T01:00:00.000Z",
+        "end": "2027-01-29T01:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
@@ -5695,18 +4430,17 @@
         "sourceConflicts": [],
         "sourceIds": [
           "0ae111c719fe",
-          "e8b71eac1119"
+          "35a21105454b"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/music/event/34332-carnegie-mellon-opera-hansel-und-gretel",
-          "https://events.cmu.edu/live/events/34332-carnegie-mellon-opera-hansel-und-gretel"
+          "https://events.cmu.edu/music/event/34332-carnegie-mellon-opera-hansel-und-gretel"
         ]
       },
       {
-        "id": "48abc7816d07d2b33ce4cbd2",
+        "id": "837523dc1b092045036f3fe9",
         "title": "Carnegie Mellon Opera: Hansel und Gretel",
-        "start": "2027-01-30T00:30:00.000Z",
-        "end": "2027-01-30T00:30:00.000Z",
+        "start": "2027-01-30T01:00:00.000Z",
+        "end": "2027-01-30T01:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
@@ -5714,7 +4448,7 @@
         "sourceConflicts": [],
         "sourceIds": [
           "0ae111c719fe",
-          "e8b71eac1119"
+          "35a21105454b"
         ],
         "originalUrls": [
           "https://events.cmu.edu/music/event/34333-carnegie-mellon-opera-hansel-und-gretel"
@@ -5740,10 +4474,10 @@
         ]
       },
       {
-        "id": "b848aa4fb4fb52ec5d3c8ae7",
+        "id": "b5a1f35257b35e6f2be5af75",
         "title": "Carnegie Mellon Opera: Hansel und Gretel",
-        "start": "2027-01-31T00:30:00.000Z",
-        "end": "2027-01-31T00:30:00.000Z",
+        "start": "2027-01-31T01:00:00.000Z",
+        "end": "2027-01-31T01:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
@@ -5751,7 +4485,7 @@
         "sourceConflicts": [],
         "sourceIds": [
           "0ae111c719fe",
-          "e8b71eac1119"
+          "35a21105454b"
         ],
         "originalUrls": [
           "https://events.cmu.edu/music/event/34336-carnegie-mellon-opera-hansel-und-gretel"
@@ -5774,63 +4508,6 @@
         "originalUrls": [
           "https://events.cmu.edu/music/event/34727-carnegie-mellon-jazz-orchestra-and-jazz-choir",
           "https://events.cmu.edu/live/events/34727-carnegie-mellon-jazz-orchestra-and-jazz-choir"
-        ]
-      },
-      {
-        "id": "3284cacea67eae4ee0488818",
-        "title": "Chamber Music Class Recital",
-        "start": "2027-04-21T23:30:00.000Z",
-        "end": "2027-04-21T23:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "35a21105454b",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/34729-chamber-music-class-recital"
-        ]
-      },
-      {
-        "id": "802e5ad4c074251c6e527f2c",
-        "title": "Spring Student Composers’ Concert",
-        "start": "2027-03-26T23:30:00.000Z",
-        "end": "2027-03-26T23:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "35a21105454b",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/34731-spring-student-composers-concert"
-        ]
-      },
-      {
-        "id": "260bd9a1ad1139b8f2d0c6e0",
-        "title": "Freshman Composition Showcase Concert",
-        "start": "2027-03-27T23:30:00.000Z",
-        "end": "2027-03-27T23:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "35a21105454b",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/34732-freshman-composition-showcase-concert"
         ]
       },
       {
@@ -5947,10 +4624,10 @@
         ]
       },
       {
-        "id": "f5c280ec7b8869f1652d5fde",
-        "title": "Student Recital: Matthew Tao",
-        "start": "2027-02-01T22:00:00.000Z",
-        "end": "2027-02-01T22:00:00.000Z",
+        "id": "166ac5df588896097b90e8ba",
+        "title": "Student Recital: Morgan Fanyo-Tabak",
+        "start": "2026-12-05T22:00:00.000Z",
+        "end": "2026-12-05T22:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
@@ -5958,36 +4635,17 @@
         "sourceConflicts": [],
         "sourceIds": [
           "0ae111c719fe",
-          "e8b71eac1119"
+          "35a21105454b"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/music/event/34779-student-recital-matthew-tao"
+          "https://events.cmu.edu/music/event/34781-student-recital-morgan-fanyo-tabak"
         ]
       },
       {
-        "id": "59315bbb33c5517b61c13ea5",
-        "title": "Student Recital: Zekai Huang",
-        "start": "2027-04-23T23:30:00.000Z",
-        "end": "2027-04-23T23:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "35a21105454b",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/34780-student-recital-zekai-huang"
-        ]
-      },
-      {
-        "id": "b8eee9c30c56e220203f67f1",
+        "id": "6ffa17087c463ad7f31de283",
         "title": "Student Recital: Luke Balaguer",
-        "start": "2027-03-27T19:00:00.000Z",
-        "end": "2027-03-27T19:00:00.000Z",
+        "start": "2027-03-20T22:30:00.000Z",
+        "end": "2027-03-20T22:30:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
@@ -5995,7 +4653,7 @@
         "sourceConflicts": [],
         "sourceIds": [
           "0ae111c719fe",
-          "e8b71eac1119"
+          "35a21105454b"
         ],
         "originalUrls": [
           "https://events.cmu.edu/music/event/34782-student-recital-luke-balaguer"
@@ -6134,6 +4792,24 @@
         ]
       },
       {
+        "id": "b0c5a692bd0d58dee56f4d48",
+        "title": "Holiday Brass Concert",
+        "start": "2026-12-01T00:30:00.000Z",
+        "end": "2026-12-01T00:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34945-holiday-brass-concert"
+        ]
+      },
+      {
         "id": "85b8f2f2a239427a8c2f56d5",
         "title": "Student Recital: Elizabeth Hebing",
         "start": "2027-04-07T23:30:00.000Z",
@@ -6192,6 +4868,24 @@
         ]
       },
       {
+        "id": "cd28163a277fe467b02334ea",
+        "title": "Wind Ensemble Concerto Competition",
+        "start": "2026-11-23T18:30:00.000Z",
+        "end": "2026-11-23T18:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34950-wind-ensemble-concerto-competition"
+        ]
+      },
+      {
         "id": "b7c309f2a9a9b7889953e707",
         "title": "Chamber Music Competition",
         "start": "2027-03-13T22:00:00.000Z",
@@ -6208,6 +4902,168 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/music/event/34951-chamber-music-competition"
+        ]
+      },
+      {
+        "id": "ba947b7fb10814d0d7377353",
+        "title": "Exploded Ensemble",
+        "start": "2026-12-04T22:00:00.000Z",
+        "end": "2026-12-05T00:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34959-exploded-ensemble"
+        ]
+      },
+      {
+        "id": "0a65080f528e52d47d6a4c97",
+        "title": "Music Preparatory School String Recital",
+        "start": "2026-12-06T15:30:00.000Z",
+        "end": "2026-12-06T15:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35007-music-preparatory-school-string-recital"
+        ]
+      },
+      {
+        "id": "cb898b44a4a543d76613a508",
+        "title": "Music Preparatory School String Recital",
+        "start": "2026-12-06T17:00:00.000Z",
+        "end": "2026-12-06T17:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35008-music-preparatory-school-string-recital"
+        ]
+      },
+      {
+        "id": "635a481de05b4a57848c5f6e",
+        "title": "Music Preparatory School Piano Recital",
+        "start": "2026-12-12T21:00:00.000Z",
+        "end": "2026-12-12T21:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35009-music-preparatory-school-piano-recital"
+        ]
+      },
+      {
+        "id": "5f37793903528f635fff65b8",
+        "title": "Music Preparatory School Piano Recital",
+        "start": "2026-12-12T23:00:00.000Z",
+        "end": "2026-12-12T23:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35010-music-preparatory-school-piano-recital"
+        ]
+      },
+      {
+        "id": "8156e2086a2c0e491b114131",
+        "title": "Music Preparatory School Piano Recital",
+        "start": "2026-12-13T17:00:00.000Z",
+        "end": "2026-12-13T17:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35011-music-preparatory-school-piano-recital"
+        ]
+      },
+      {
+        "id": "1d58788fbf6aebcfa3aefff0",
+        "title": "Music Preparatory School Piano Recital",
+        "start": "2026-12-13T19:00:00.000Z",
+        "end": "2026-12-13T19:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35012-music-preparatory-school-piano-recital"
+        ]
+      },
+      {
+        "id": "8b68a972fa33fc18085e11fe",
+        "title": "Music Preparatory School Piano Recital",
+        "start": "2026-12-13T21:00:00.000Z",
+        "end": "2026-12-13T21:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35013-music-preparatory-school-piano-recital"
+        ]
+      },
+      {
+        "id": "51deb0b54422f143bede49c5",
+        "title": "Music Preparatory School Piano Recital",
+        "start": "2026-12-13T23:00:00.000Z",
+        "end": "2026-12-13T23:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35014-music-preparatory-school-piano-recital"
         ]
       },
       {
@@ -6752,6 +5608,24 @@
         ]
       },
       {
+        "id": "a44bfe3b4e95f370743b4a0c",
+        "title": "Joint Student Recital: Jonathan Kaseff and Bella Molineaux.",
+        "start": "2026-12-07T00:00:00.000Z",
+        "end": "2026-12-07T00:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35271-joint-student-recital-jonathan-kaseff-and-bella-moline"
+        ]
+      },
+      {
         "id": "f3563161290726db83db44e8",
         "title": "Student Recital: Tabitha Mo",
         "start": "2027-02-06T00:00:00.000Z",
@@ -6903,6 +5777,24 @@
         ]
       },
       {
+        "id": "a54aa4679c44b74a2685acee",
+        "title": "Student Recital: Isabella Bernal",
+        "start": "2026-12-10T22:30:00.000Z",
+        "end": "2026-12-10T22:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35349-student-recital-isabella-bernal"
+        ]
+      },
+      {
         "id": "36cb126fffbcbe7ac868289f",
         "title": "Student Recital: Arianna Greggs",
         "start": "2027-03-24T23:30:00.000Z",
@@ -7016,6 +5908,24 @@
         ]
       },
       {
+        "id": "7ca7d1c93762d38d7e21f4f5",
+        "title": "Student Recital: Nathan Dishon",
+        "start": "2026-12-06T20:00:00.000Z",
+        "end": "2026-12-06T20:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "0ae111c719fe",
+          "35a21105454b"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/35879-student-recital-nathan-dishon"
+        ]
+      },
+      {
         "id": "8ee1f22196b8873f883dfc34",
         "title": "Student Recital: Madiba Johnson",
         "start": "2027-03-31T20:30:00.000Z",
@@ -7088,420 +5998,6 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/music/event/35884-student-recital-anastasia-arango"
-        ]
-      },
-      {
-        "id": "ae6985a5b8375e56c69072af",
-        "title": "Student Recital: Aurora Martinez - Henning",
-        "start": "2027-04-30T21:00:00.000Z",
-        "end": "2027-04-30T21:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/35986-student-recital-aurora-martinez-henning"
-        ]
-      },
-      {
-        "id": "a15a493e37c92901f0b016b6",
-        "title": "Student Recital: Dayven Martinez",
-        "start": "2027-04-04T23:00:00.000Z",
-        "end": "2027-04-04T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/35987-student-recital-dayven-martinez"
-        ]
-      },
-      {
-        "id": "f2d36a63858a864af9b18329",
-        "title": "Student Recital: Claire Patana",
-        "start": "2027-03-05T00:30:00.000Z",
-        "end": "2027-03-05T00:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/35988-student-recital-claire-patana"
-        ]
-      },
-      {
-        "id": "9972e93b86f1d3d1bb4b37a3",
-        "title": "Student Recital: Josiah Provan",
-        "start": "2027-04-24T14:30:00.000Z",
-        "end": "2027-04-24T14:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/36645-student-recital-josiah-provan"
-        ]
-      },
-      {
-        "id": "d16c6c66eb242097fce73a77",
-        "title": "Faculty Recital: Frederic Chiu",
-        "start": "2027-02-04T00:30:00.000Z",
-        "end": "2027-02-04T00:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/36646-faculty-recital-frederic-chiu"
-        ]
-      },
-      {
-        "id": "42acb517de759c917247811c",
-        "title": "Student Recital: Benjamin Mera",
-        "start": "2027-05-02T22:00:00.000Z",
-        "end": "2027-05-02T22:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/36736-student-recital-benjamin-mera"
-        ]
-      },
-      {
-        "id": "73520d3c54987f4714f4af0c",
-        "title": "Student Recital: Peter Naughton",
-        "start": "2027-04-28T23:00:00.000Z",
-        "end": "2027-04-28T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/36737-student-recital-peter-naughton"
-        ]
-      },
-      {
-        "id": "e08855c15849e32ea01a8daf",
-        "title": "Student Recital: Spencer Stover",
-        "start": "2027-05-06T22:00:00.000Z",
-        "end": "2027-05-06T22:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37025-student-recital-spencer-stover"
-        ]
-      },
-      {
-        "id": "261923be17fc5d68c624084c",
-        "title": "Student Recital: Xinhao Ye",
-        "start": "2027-04-08T23:00:00.000Z",
-        "end": "2027-04-08T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37026-student-recital-xinhao-ye"
-        ]
-      },
-      {
-        "id": "844d856fb5509d215566a4d3",
-        "title": "Student Recital: Adeline Dunn",
-        "start": "2027-02-20T01:00:00.000Z",
-        "end": "2027-02-20T01:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37027-student-recital-adeline-dunn"
-        ]
-      },
-      {
-        "id": "b7090e1f10a81f5a77d85446",
-        "title": "Student Recital: Clementine Constantino",
-        "start": "2027-04-18T14:00:00.000Z",
-        "end": "2027-04-18T14:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37028-student-recital-clementine-constantino"
-        ]
-      },
-      {
-        "id": "70d7743adcf4abe9b6521a68",
-        "title": "Student Recital: Ava Barruffi",
-        "start": "2027-04-18T16:00:00.000Z",
-        "end": "2027-04-18T16:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37029-student-recital-ava-barruffi"
-        ]
-      },
-      {
-        "id": "a93238ced25c036b167ac661",
-        "title": "Student Recital: Isla Radisich",
-        "start": "2027-04-25T15:00:00.000Z",
-        "end": "2027-04-25T15:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37030-student-recital-isla-radisich"
-        ]
-      },
-      {
-        "id": "c0f342025c75602c5d7a5bfb",
-        "title": "Harp Studio Chamber Recital",
-        "start": "2027-05-05T23:00:00.000Z",
-        "end": "2027-05-05T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37081-harp-studio-chamber-recital"
-        ]
-      },
-      {
-        "id": "3245c90ab4c5908469275ff3",
-        "title": "Harp Studio Recital",
-        "start": "2027-04-25T22:00:00.000Z",
-        "end": "2027-04-25T22:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37082-harp-studio-recital"
-        ]
-      },
-      {
-        "id": "7c02f5079b813d74657dcc33",
-        "title": "Student Recital: David Nasr-Zalubovsky",
-        "start": "2027-05-09T23:30:00.000Z",
-        "end": "2027-05-09T23:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37084-student-recital-david-nasr-zalubovsky"
-        ]
-      },
-      {
-        "id": "0fa2d19feb390a3a36b5ff83",
-        "title": "Student Recital: Eric Barnes",
-        "start": "2027-04-10T18:00:00.000Z",
-        "end": "2027-04-10T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37399-student-recital-eric-barnes"
-        ]
-      },
-      {
-        "id": "bf3bbebf015f9fbac19a9743",
-        "title": "Student Recital: Ye Ryung Kim",
-        "start": "2027-02-25T01:00:00.000Z",
-        "end": "2027-02-25T01:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37400-student-recital-ye-ryung-kim"
-        ]
-      },
-      {
-        "id": "2da2118db48f61d08371b4eb",
-        "title": "Student Recital: Jordan Proctor",
-        "start": "2027-05-07T22:00:00.000Z",
-        "end": "2027-05-07T22:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37401-student-recital-jordan-proctor"
-        ]
-      },
-      {
-        "id": "98dcfbc0ccdccd7049bcf1fd",
-        "title": "Student Recital: Carrie Wang",
-        "start": "2027-03-01T19:00:00.000Z",
-        "end": "2027-03-01T19:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37402-student-recital-carrie-wang"
-        ]
-      },
-      {
-        "id": "1e953da7ef9cb4147b37b49d",
-        "title": "Guest Recital & Masterclass: Mammoth Tuba Quartet",
-        "start": "2027-04-07T19:00:00.000Z",
-        "end": "2027-04-07T19:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37403-guest-recital-masterclass-mammoth-tuba-quartet"
-        ]
-      },
-      {
-        "id": "0d17ff5650e31b88bdca0162",
-        "title": "ConcertoFest: Frederic Chiu Studio Concerto Showcase",
-        "start": "2027-03-18T23:00:00.000Z",
-        "end": "2027-03-18T23:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37404-concertofest-frederic-chiu-studio-concerto-showcase"
-        ]
-      },
-      {
-        "id": "e3674a9f63cd0deea787f5dd",
-        "title": "Student Recital: Marek Malone Raivel",
-        "start": "2027-03-04T02:00:00.000Z",
-        "end": "2027-03-04T02:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "0ae111c719fe",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/music/event/37513-student-recital-marek-malone-raivel"
         ]
       },
       {
@@ -7817,10 +6313,10 @@
         ]
       },
       {
-        "id": "5e056bfdbae01acd3988c6d7",
-        "title": "AI-SDM Seminar Series: Jeannette Sutton",
-        "start": "2026-11-19T17:00:00.000Z",
-        "end": "2026-11-19T18:30:00.000Z",
+        "id": "8b24d20eac8b58a330816467",
+        "title": "CyLab Seminar: Andrew Ilyas",
+        "start": "2026-11-30T17:00:00.000Z",
+        "end": "2026-11-30T17:00:00.000Z",
         "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
@@ -7828,26 +6324,7 @@
         "sourceConflicts": [],
         "sourceIds": [
           "1185bc345a9a",
-          "87507d15b7a1",
-          "bf6c8d5cccc3"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/ai-sdm/event/33694-ai-sdm-seminar-series-jeannette-sutton",
-          "https://events.cmu.edu/live/events/33694-ai-sdm-seminar-series-jeannette-sutton"
-        ]
-      },
-      {
-        "id": "8b24d20eac8b58a330816467",
-        "title": "CyLab Seminar: Andrew Ilyas",
-        "start": "2026-11-30T17:00:00.000Z",
-        "end": "2026-11-30T17:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "1185bc345a9a",
+          "2a77547af411",
           "9903c32bf0ab"
         ],
         "originalUrls": [
@@ -7871,25 +6348,6 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/math/event/34914-aco-seminar-aleyah-dawkins-carnegie-mellon-university"
-        ]
-      },
-      {
-        "id": "8fb512a784b11fd02747586f",
-        "title": "ACO Seminar: Jonathan Leake (University of Waterloo)",
-        "start": "2026-11-19T20:00:00.000Z",
-        "end": "2026-11-19T21:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "1185bc345a9a",
-          "7493d352b89a",
-          "a35bf71459aa"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/34915-aco-seminar-jonathan-leake-university-of-waterloo"
         ]
       },
       {
@@ -8053,24 +6511,6 @@
         "title": "Online Prediction Intervals with Prior Knowledge: A Conformal Approach for Time Series",
         "start": "2026-12-04T15:00:00.000Z",
         "end": "2026-12-04T15:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "scoped-uid"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "1185bc345a9a",
-          "276c414f1ee0"
-        ],
-        "originalUrls": [
-          "https://www.cs.cmu.edu/~mlaiseminar/"
-        ]
-      },
-      {
-        "id": "0c5af9e6ef11bcd6eab73e90",
-        "title": "Inference Auctions",
-        "start": "2026-11-20T15:00:00.000Z",
-        "end": "2026-11-20T15:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "scoped-uid"
@@ -8341,28 +6781,10 @@
         ]
       },
       {
-        "id": "1c0e86c6dd183d855b53913e",
-        "title": "ETIM MS Information Session",
+        "id": "d1e29e48a6e35377cde388eb",
+        "title": "Getting Through Finals - Grab ‘n Go Breakfast",
         "start": "2026-12-10T14:00:00.000Z",
-        "end": "2026-12-10T14:45:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "1b0f0b6e62fa",
-          "e2ff798380de"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/epp/event/35427-etim-ms-information-session"
-        ]
-      },
-      {
-        "id": "18811e4c1866f6fcb17f57bf",
-        "title": "RETI Consortium seminar with Idaho National Laboratory’s Greg Shannon",
-        "start": "2026-11-19T17:00:00.000Z",
-        "end": "2026-11-19T17:00:00.000Z",
+        "end": "2026-12-10T15:30:00.000Z",
         "sourceOccurrences": 5,
         "reasons": [
           "shared-event-link"
@@ -8370,14 +6792,34 @@
         "sourceConflicts": [],
         "sourceIds": [
           "1b0f0b6e62fa",
-          "9e775d8561f3",
-          "a387644dcf0a",
-          "c7a2fb7ee246",
-          "e2ff798380de"
+          "2562f6465463",
+          "333036f75a50",
+          "57e6f4d7729d",
+          "a8f74f3c224a"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/35454-reti-consortium-seminar-with-idaho-national",
-          "https://events.cmu.edu/energy/event/35454-reti-consortium-seminar-with-idaho-national"
+          "https://events.cmu.edu/live/events/33278-getting-through-finals-grab-n-go-breakfast",
+          "https://events.cmu.edu/faculty-office/event/33278-getting-through-finals-grab-n-go-breakfast"
+        ]
+      },
+      {
+        "id": "6aef4e5cc755ca6a66d3a17c",
+        "title": "AI-SDM Student Session: DLC Lunch & Learn",
+        "start": "2026-12-03T17:00:00.000Z",
+        "end": "2026-12-03T18:00:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "1d5bc0c83871",
+          "87507d15b7a1",
+          "bf6c8d5cccc3"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33820-ai-sdm-student-brainstorming-session",
+          "https://events.cmu.edu/ai-sdm/event/33820-ai-sdm-student-session-dlc-lunch-learn"
         ]
       },
       {
@@ -8484,7 +6926,7 @@
         "title": "CMU Data Privacy Day",
         "start": "2027-01-24T16:00:00.000Z",
         "end": "2027-01-24T19:00:00.000Z",
-        "sourceOccurrences": 5,
+        "sourceOccurrences": 4,
         "reasons": [
           "copied-description",
           "shared-event-link"
@@ -8492,7 +6934,6 @@
         "sourceConflicts": [],
         "sourceIds": [
           "26680f057d80",
-          "2a77547af411",
           "426866c33d9d",
           "982c26d90129",
           "9903c32bf0ab",
@@ -9090,6 +7531,78 @@
         ],
         "originalUrls": [
           "https://calendar.google.com/calendar/embed?src=jc6aikc4u6u7rr8npd7lkbs6qk%40group.calendar.google.com&mode=AGENDA&ctz=America%2FNew_York&dates=20270519%2F20270520"
+        ]
+      },
+      {
+        "id": "3284cacea67eae4ee0488818",
+        "title": "Chamber Music Class Recital",
+        "start": "2027-04-21T23:30:00.000Z",
+        "end": "2027-04-21T23:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "35a21105454b",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34729-chamber-music-class-recital"
+        ]
+      },
+      {
+        "id": "802e5ad4c074251c6e527f2c",
+        "title": "Spring Student Composers’ Concert",
+        "start": "2027-03-26T23:30:00.000Z",
+        "end": "2027-03-26T23:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "35a21105454b",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34731-spring-student-composers-concert"
+        ]
+      },
+      {
+        "id": "260bd9a1ad1139b8f2d0c6e0",
+        "title": "Freshman Composition Showcase Concert",
+        "start": "2027-03-27T23:30:00.000Z",
+        "end": "2027-03-27T23:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "35a21105454b",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34732-freshman-composition-showcase-concert"
+        ]
+      },
+      {
+        "id": "59315bbb33c5517b61c13ea5",
+        "title": "Student Recital: Zekai Huang",
+        "start": "2027-04-23T23:30:00.000Z",
+        "end": "2027-04-23T23:30:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "35a21105454b",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/music/event/34780-student-recital-zekai-huang"
         ]
       },
       {
@@ -9949,28 +8462,6 @@
         ]
       },
       {
-        "id": "053830dbda58548774d8d385",
-        "title": "Bat Movies and Blueprints: The Dark Knight Rises",
-        "start": "2026-11-19T22:00:00.000Z",
-        "end": "2026-11-20T01:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "copied-description",
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "491df87feb08",
-          "5d10172e6358",
-          "9390a36d167b",
-          "b37d02b73df8"
-        ],
-        "originalUrls": [
-          "https://cmu.libcal.com/event/17850381",
-          "https://tartanconnect.cmu.edu/rsvp?id=1938361"
-        ]
-      },
-      {
         "id": "9e4af4acb766b213e4502e79",
         "title": "Introduction to Bibliometrics",
         "start": "2027-01-28T16:00:00.000Z",
@@ -10366,6 +8857,44 @@
         ]
       },
       {
+        "id": "1f557f5c1ca87992fc08b320",
+        "title": "Stained Glass: A Reflective History of Antisemitism, a book talk by Flora Cassen",
+        "start": "2027-02-02T22:00:00.000Z",
+        "end": "2027-02-02T22:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "4f75e74a4136",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/history/event/37199-stained-glass-a-reflective-history-of-antisemitism",
+          "https://events.cmu.edu/live/events/37199-stained-glass-a-reflective-history-of-antisemitism"
+        ]
+      },
+      {
+        "id": "fe1d2e2bb6e507085969833d",
+        "title": "In the Shadow of the Holocaust: Short Fiction by Jewish Writers from the Soviet Union, a book talk by Harriet Murav and Sasha Senderovich",
+        "start": "2027-03-01T22:00:00.000Z",
+        "end": "2027-03-01T22:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "4f75e74a4136",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/history/event/37201-in-the-shadow-of-the-holocaust-short-fiction-by",
+          "https://events.cmu.edu/live/events/37201-in-the-shadow-of-the-holocaust-short-fiction-by"
+        ]
+      },
+      {
         "id": "7543d550224231dc78af9d34",
         "title": "Change Management Center of Excellence (CoE)",
         "start": "2026-09-01",
@@ -10745,207 +9274,6 @@
         ]
       },
       {
-        "id": "6d5a391141a848763932eb3b",
-        "title": "Third Rotation Talks",
-        "start": "2027-04-26T19:30:00.000Z",
-        "end": "2027-04-26T21:00:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/bio/event/32821-third-rotation-talks"
-        ]
-      },
-      {
-        "id": "f2bc05b30686319c69348d8c",
-        "title": "Departmental Seminar: Mélanie Hamon",
-        "start": "2027-01-06T17:30:00.000Z",
-        "end": "2027-01-06T18:40:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/bio/event/37757-departmental-seminar-mlanie-hamon"
-        ]
-      },
-      {
-        "id": "23b730fdb46e19646d1ee4f9",
-        "title": "Departmental Seminar: Jamie Maguire",
-        "start": "2027-01-27T17:30:00.000Z",
-        "end": "2027-01-27T18:40:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/bio/event/37758-departmental-seminar-jamie-maguire"
-        ]
-      },
-      {
-        "id": "efd9e2a5ea542bf2052b3682",
-        "title": "Winter Break",
-        "start": "2026-12-24",
-        "end": "2027-01-02",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33066-winter-break"
-        ]
-      },
-      {
-        "id": "f21220db5569cb9720d7416d",
-        "title": "Last Day of Classes",
-        "start": "2027-04-30",
-        "end": "2027-05-01",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33070-last-day-of-classes",
-          "https://events.cmu.edu/mcs/event/33070-last-day-of-classes"
-        ]
-      },
-      {
-        "id": "f75e86296ddba84b939dc96c",
-        "title": "Reading Day",
-        "start": "2027-05-05",
-        "end": "2027-05-06",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33072-reading-day",
-          "https://events.cmu.edu/mcs/event/33072-reading-day"
-        ]
-      },
-      {
-        "id": "d62835f693667d033b20e4d7",
-        "title": "Reading Day",
-        "start": "2027-05-08",
-        "end": "2027-05-10",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33074-reading-day",
-          "https://events.cmu.edu/mcs/event/33074-reading-day"
-        ]
-      },
-      {
-        "id": "66854694ecdb990b8f7ba30b",
-        "title": "Commencement",
-        "start": "2027-05-14",
-        "end": "2027-05-17",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33076-commencement",
-          "https://events.cmu.edu/mcs/event/33076-commencement"
-        ]
-      },
-      {
-        "id": "bcaa762a1e5a137b3f7a1965",
-        "title": "Memorial Day; University Closed",
-        "start": "2027-05-31",
-        "end": "2027-06-01",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33077-memorial-day-university-closed",
-          "https://events.cmu.edu/mcs/event/33077-memorial-day-university-closed"
-        ]
-      },
-      {
-        "id": "908042b7e212c9a85e6bb676",
-        "title": "Juneteenth; University Closed",
-        "start": "2027-06-18",
-        "end": "2027-06-19",
-        "sourceOccurrences": 4,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "58220d8df81e",
-          "68c9b0b21fb8",
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/33078-juneteenth-university-closed",
-          "https://events.cmu.edu/mcs/event/33078-juneteenth-university-closed"
-        ]
-      },
-      {
         "id": "5ce6343859c48cfc1ac7c3cd",
         "title": "Coulter Welcome Center Closed",
         "start": "2027-02-24",
@@ -11303,24 +9631,6 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/admission/event/37449-virtual-residence-hall-tour"
-        ]
-      },
-      {
-        "id": "69c761b8f66ac974710dbc59",
-        "title": "Campus Visit (Campus Tour Only)",
-        "start": "2027-02-23T15:00:00.000Z",
-        "end": "2027-02-23T16:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "59a00f8db799",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/admission/event/37542-campus-visit-campus-tour-only"
         ]
       },
       {
@@ -12872,24 +11182,6 @@
         ]
       },
       {
-        "id": "54f505363fe293c3a42bb97e",
-        "title": "Confirmed MCC Corporate Presentation –Virtual, Full-time and Internship, All Programs",
-        "start": "2026-11-19T17:00:00.000Z",
-        "end": "2026-11-19T17:50:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "5d10172e6358",
-          "da985925fb40"
-        ],
-        "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1935987"
-        ]
-      },
-      {
         "id": "ddfd8672ef91782d68fc5034",
         "title": "Confirmed MCC Event –In Person, All Programs",
         "start": "2026-11-20T16:00:00.000Z",
@@ -13178,24 +11470,6 @@
         ],
         "originalUrls": [
           "https://tartanconnect.cmu.edu/rsvp?id=1938341"
-        ]
-      },
-      {
-        "id": "fc8b46126c80def01868df0f",
-        "title": "Homelessness in Pittsburgh: Lunch & Learn with Light of Life",
-        "start": "2026-11-19T16:00:00.000Z",
-        "end": "2026-11-19T18:00:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "5d10172e6358",
-          "ecdebc9ba1fb"
-        ],
-        "originalUrls": [
-          "https://tartanconnect.cmu.edu/rsvp?id=1938363"
         ]
       },
       {
@@ -14601,6 +12875,126 @@
         ]
       },
       {
+        "id": "f21220db5569cb9720d7416d",
+        "title": "Last Day of Classes",
+        "start": "2027-04-30",
+        "end": "2027-05-01",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33070-last-day-of-classes",
+          "https://events.cmu.edu/mcs/event/33070-last-day-of-classes"
+        ]
+      },
+      {
+        "id": "f75e86296ddba84b939dc96c",
+        "title": "Reading Day",
+        "start": "2027-05-05",
+        "end": "2027-05-06",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33072-reading-day",
+          "https://events.cmu.edu/mcs/event/33072-reading-day"
+        ]
+      },
+      {
+        "id": "d62835f693667d033b20e4d7",
+        "title": "Reading Day",
+        "start": "2027-05-08",
+        "end": "2027-05-10",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33074-reading-day",
+          "https://events.cmu.edu/mcs/event/33074-reading-day"
+        ]
+      },
+      {
+        "id": "66854694ecdb990b8f7ba30b",
+        "title": "Commencement",
+        "start": "2027-05-14",
+        "end": "2027-05-17",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33076-commencement",
+          "https://events.cmu.edu/mcs/event/33076-commencement"
+        ]
+      },
+      {
+        "id": "bcaa762a1e5a137b3f7a1965",
+        "title": "Memorial Day; University Closed",
+        "start": "2027-05-31",
+        "end": "2027-06-01",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33077-memorial-day-university-closed",
+          "https://events.cmu.edu/mcs/event/33077-memorial-day-university-closed"
+        ]
+      },
+      {
+        "id": "908042b7e212c9a85e6bb676",
+        "title": "Juneteenth; University Closed",
+        "start": "2027-06-18",
+        "end": "2027-06-19",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "68c9b0b21fb8",
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/live/events/33078-juneteenth-university-closed",
+          "https://events.cmu.edu/mcs/event/33078-juneteenth-university-closed"
+        ]
+      },
+      {
         "id": "d47c93b3c456e5102a28735a",
         "title": "New Horizons in the Calculus of Variations and Its Applications",
         "start": "2027-05-24",
@@ -14676,6 +13070,24 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/math/event/37784-math-colloquium-joe-jackson-university-of-chicago"
+        ]
+      },
+      {
+        "id": "99fa3f1e4fba3fa630b3c8a8",
+        "title": "Three Minute Thesis (3MT) 2027 Championship",
+        "start": "2027-03-24T22:00:00.000Z",
+        "end": "2027-03-25T00:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "6bab7f11462d",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://cmu.libcal.com/calendar/events/2027-3MT-Champ"
         ]
       },
       {
@@ -14843,24 +13255,6 @@
         ]
       },
       {
-        "id": "5f863ac3bd99458967dabce4",
-        "title": "GSPS: Zelong Li",
-        "start": "2026-11-19T22:30:00.000Z",
-        "end": "2026-11-19T23:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "7493d352b89a",
-          "90cd2ffe2c86"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/math/event/35905-gsps-zelong-li"
-        ]
-      },
-      {
         "id": "494112b4ef72354bf9c6e8fa",
         "title": "GSPS: Yucheng Guo",
         "start": "2026-12-03T22:30:00.000Z",
@@ -14933,22 +13327,21 @@
         ]
       },
       {
-        "id": "6aef4e5cc755ca6a66d3a17c",
-        "title": "AI-SDM Student Session: DLC Lunch & Learn",
-        "start": "2026-12-03T17:00:00.000Z",
-        "end": "2026-12-03T18:00:00.000Z",
+        "id": "1b9d8b68d3cdedd9bb16eb78",
+        "title": "Adamson Awards feat. Danez Smith",
+        "start": "2027-04-29T21:00:00.000Z",
+        "end": "2027-04-29T21:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
-          "87507d15b7a1",
-          "bf6c8d5cccc3"
+          "7dd208226033",
+          "e8b71eac1119"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/ai-sdm/event/33820-ai-sdm-student-session-dlc-lunch-learn",
-          "https://events.cmu.edu/live/events/33820-ai-sdm-student-brainstorming-session"
+          "https://events.cmu.edu/english/event/37115-adamson-awards-feat-danez-smith"
         ]
       },
       {
@@ -14974,7 +13367,7 @@
         "title": "Pride Month Begins",
         "start": "2027-06-01",
         "end": "2027-06-02",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
         ],
@@ -14982,31 +13375,11 @@
         "sourceIds": [
           "982c26d90129",
           "c6bf444aa58e",
-          "ccabd5dde2a8",
           "e8b71eac1119"
         ],
         "originalUrls": [
           "https://events.cmu.edu/live/events/25624-pride-month-begins",
           "https://events.cmu.edu/interfaith-calendar/event/25624-pride-month-begins"
-        ]
-      },
-      {
-        "id": "23721b21c50e887d2212c7c5",
-        "title": "Fall Deans’ Lists Posted",
-        "start": "2027-01-04",
-        "end": "2027-01-05",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "982c26d90129",
-          "fe717318a657"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/live/events/31809-fall-deans-lists-posted",
-          "https://events.cmu.edu/academic-calendar/event/31809-fall-deans-lists-posted"
         ]
       },
       {
@@ -15087,7 +13460,7 @@
         "title": "RETI Consortium seminar with PJM Interconnection’s Darlene J. Phillips",
         "start": "2026-12-17T17:00:00.000Z",
         "end": "2026-12-17T17:00:00.000Z",
-        "sourceOccurrences": 4,
+        "sourceOccurrences": 3,
         "reasons": [
           "shared-event-link"
         ],
@@ -15095,8 +13468,7 @@
         "sourceIds": [
           "9e775d8561f3",
           "a387644dcf0a",
-          "c7a2fb7ee246",
-          "e2ff798380de"
+          "c7a2fb7ee246"
         ],
         "originalUrls": [
           "https://events.cmu.edu/energy/event/35455-reti-consortium-seminar-with-pjm-interconnections",
@@ -15130,19 +13502,17 @@
         "title": "Graduate Student Seminar",
         "start": "2026-11-20T17:30:00.000Z",
         "end": "2026-11-20T17:30:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "a7c788b3ea2a",
-          "b7c01c6836cd",
           "b7fd3056adb2"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/32772-graduate-student-seminar",
-          "https://events.cmu.edu/mse/event/32772-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/32772-graduate-student-seminar"
         ]
       },
       {
@@ -15150,19 +13520,17 @@
         "title": "CANCELED: Graduate Student Seminar",
         "start": "2026-11-27T17:30:00.000Z",
         "end": "2026-11-27T17:30:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "a7c788b3ea2a",
-          "b7c01c6836cd",
           "b7fd3056adb2"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/32773-graduate-student-seminar",
-          "https://events.cmu.edu/mse/event/32773-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/32773-graduate-student-seminar"
         ]
       },
       {
@@ -15170,19 +13538,17 @@
         "title": "Graduate Student Seminar",
         "start": "2026-12-04T17:30:00.000Z",
         "end": "2026-12-04T17:30:00.000Z",
-        "sourceOccurrences": 3,
+        "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
           "a7c788b3ea2a",
-          "b7c01c6836cd",
           "b7fd3056adb2"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/live/events/32774-graduate-student-seminar",
-          "https://events.cmu.edu/mse/event/32774-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/32774-graduate-student-seminar"
         ]
       },
       {
@@ -15223,6 +13589,42 @@
         "originalUrls": [
           "https://events.cmu.edu/cmist/event/33951-cmist-graduate-program-virtual-open-house-ms-stair",
           "https://events.cmu.edu/live/events/33951-cmist-graduate-program-virtual-open-house-ms-stair"
+        ]
+      },
+      {
+        "id": "6d5a391141a848763932eb3b",
+        "title": "Third Rotation Talks",
+        "start": "2027-04-26T19:30:00.000Z",
+        "end": "2027-04-26T21:00:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/bio/event/32821-third-rotation-talks"
+        ]
+      },
+      {
+        "id": "23b730fdb46e19646d1ee4f9",
+        "title": "Departmental Seminar: Jamie Maguire",
+        "start": "2027-01-27T17:30:00.000Z",
+        "end": "2027-01-27T18:40:00.000Z",
+        "sourceOccurrences": 2,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "aa8390d8ece6",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/bio/event/37758-departmental-seminar-jamie-maguire"
         ]
       },
       {
@@ -15297,26 +13699,6 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/physics/event/37118-physics-faculty-visits-with-meg-urry-dickson-prize"
-        ]
-      },
-      {
-        "id": "0ba0555262a6a87edb02e125",
-        "title": "Getting Started - An Overview of the Reappointment, Promotion and Tenure Process",
-        "start": "2027-02-17T15:00:00.000Z",
-        "end": "2027-02-17T16:30:00.000Z",
-        "sourceOccurrences": 3,
-        "reasons": [
-          "copied-description",
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "aa8390d8ece6",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/physics/event/37375-getting-started-an-overview-of-the-reappointment",
-          "https://events.cmu.edu/live/events/37037-getting-started-an-overview-of-the-reappointment"
         ]
       },
       {
@@ -15572,6 +13954,272 @@
         ]
       },
       {
+        "id": "bb94932026635c1354e7fef2",
+        "title": "Inaugural Massalski Lecture",
+        "start": "2027-04-09T14:30:00.000Z",
+        "end": "2027-04-09T14:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/35234-inaugural-massalski-lecture"
+        ]
+      },
+      {
+        "id": "6ff5c0c72dd8a50950f874fb",
+        "title": "Graduate Student Seminar",
+        "start": "2027-01-22T15:30:00.000Z",
+        "end": "2027-01-22T15:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37769-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "91397491ccfa648c4f96f1dc",
+        "title": "Graduate Student Seminar",
+        "start": "2027-01-29T15:30:00.000Z",
+        "end": "2027-01-29T15:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37770-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "7d417e67116fe2e359baf329",
+        "title": "Graduate Student Seminar",
+        "start": "2027-02-05T15:30:00.000Z",
+        "end": "2027-02-05T15:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37771-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "fa9ce76853f63d632bf77e41",
+        "title": "Graduate Student Seminar",
+        "start": "2027-02-12T15:30:00.000Z",
+        "end": "2027-02-12T15:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37772-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "487f54cd5e55ef3685ea9036",
+        "title": "Graduate Student Seminar",
+        "start": "2027-02-19T15:30:00.000Z",
+        "end": "2027-02-19T15:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37773-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "68a6bb8f9845dbddde31389d",
+        "title": "Graduate Student Seminar",
+        "start": "2027-02-26T15:30:00.000Z",
+        "end": "2027-02-26T15:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37774-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "1c9b63892a6069d22f61b2f1",
+        "title": "Graduate Student Seminar",
+        "start": "2027-03-05T15:30:00.000Z",
+        "end": "2027-03-05T15:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37775-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "1abc067c45da4a420aa03bfa",
+        "title": "Graduate Student Seminar",
+        "start": "2027-03-19T14:30:00.000Z",
+        "end": "2027-03-19T14:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37777-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "c4b12bfdb7f041e3db957e8c",
+        "title": "Graduate Student Seminar",
+        "start": "2027-03-26T14:30:00.000Z",
+        "end": "2027-03-26T14:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37778-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "576b5d855f6bd15eb8d31e43",
+        "title": "Graduate Student Seminar",
+        "start": "2027-04-02T14:30:00.000Z",
+        "end": "2027-04-02T14:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37779-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "f1c98e66a6e1b74e87d1c13d",
+        "title": "Graduate Student Seminar",
+        "start": "2027-04-16T14:30:00.000Z",
+        "end": "2027-04-16T14:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37781-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "8e2b467f12eb53e02d43d554",
+        "title": "Graduate Student Seminar",
+        "start": "2027-04-23T14:30:00.000Z",
+        "end": "2027-04-23T14:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37782-graduate-student-seminar"
+        ]
+      },
+      {
+        "id": "2d344e0f46cdfde112927989",
+        "title": "Graduate Student Seminar",
+        "start": "2027-04-30T14:30:00.000Z",
+        "end": "2027-04-30T14:30:00.000Z",
+        "sourceOccurrences": 3,
+        "reasons": [
+          "shared-event-link"
+        ],
+        "sourceConflicts": [],
+        "sourceIds": [
+          "b7c01c6836cd",
+          "cdd4d5698566",
+          "e8b71eac1119"
+        ],
+        "originalUrls": [
+          "https://events.cmu.edu/mse/event/37783-graduate-student-seminar"
+        ]
+      },
+      {
         "id": "1dc985538d4f94bdcf0a9a8d",
         "title": "National Arab American Heritage Month Begins",
         "start": "2027-04-01",
@@ -15660,24 +14308,6 @@
         ],
         "originalUrls": [
           "https://events.cmu.edu/interfaith-calendar/event/25660-black-history-month-begins"
-        ]
-      },
-      {
-        "id": "c5f345d5cb95317bd0b707e1",
-        "title": "Theophany of our Lord / Feast of the Epiphany / Día de los Reyes",
-        "start": "2027-01-06",
-        "end": "2027-01-07",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "c6bf444aa58e",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/interfaith-calendar/event/29779-theophany-of-our-lord-feast-of-the-epiphany-dia"
         ]
       },
       {
@@ -16473,24 +15103,6 @@
         ]
       },
       {
-        "id": "97e62ce34421fe6e61c97963",
-        "title": "Nativity Fast Ends",
-        "start": "2027-01-06",
-        "end": "2027-01-07",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "c6bf444aa58e",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/interfaith-calendar/event/35187-nativity-fast-ends"
-        ]
-      },
-      {
         "id": "6b22c7ace800bd67f7f7fa6a",
         "title": "Feast of the Annunciation",
         "start": "2027-04-07",
@@ -16617,273 +15229,79 @@
         ]
       },
       {
-        "id": "bb94932026635c1354e7fef2",
-        "title": "Inaugural Massalski Lecture",
-        "start": "2027-04-09T14:30:00.000Z",
-        "end": "2027-04-09T14:30:00.000Z",
+        "id": "82d2ead1ebba8d4e9d555eb9",
+        "title": "Soft Tech Quilting Bee",
+        "start": "2026-11-25T22:00:00.000Z",
+        "end": "2026-11-26T00:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
+          "c7a2fb7ee246",
+          "ccabd5dde2a8"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/mse/event/35234-inaugural-massalski-lecture"
+          "https://events.cmu.edu/live/events/34037-soft-tech-quilting-bee",
+          "https://events.cmu.edu/ideate/event/34037-soft-tech-quilting-bee"
         ]
       },
       {
-        "id": "6ff5c0c72dd8a50950f874fb",
-        "title": "Graduate Student Seminar",
-        "start": "2027-01-22T15:30:00.000Z",
-        "end": "2027-01-22T15:30:00.000Z",
+        "id": "f7617f2ac1110715ddc43899",
+        "title": "Soft Tech Quilting Bee",
+        "start": "2026-12-02T22:00:00.000Z",
+        "end": "2026-12-03T00:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
+          "c7a2fb7ee246",
+          "ccabd5dde2a8"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/mse/event/37769-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/34038-soft-tech-quilting-bee",
+          "https://events.cmu.edu/ideate/event/34038-soft-tech-quilting-bee"
         ]
       },
       {
-        "id": "91397491ccfa648c4f96f1dc",
-        "title": "Graduate Student Seminar",
-        "start": "2027-01-29T15:30:00.000Z",
-        "end": "2027-01-29T15:30:00.000Z",
+        "id": "f2a6b4310c904cb4dee09be0",
+        "title": "Soft Tech Quilting Bee",
+        "start": "2026-12-09T22:00:00.000Z",
+        "end": "2026-12-10T00:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
+          "c7a2fb7ee246",
+          "ccabd5dde2a8"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/mse/event/37770-graduate-student-seminar"
+          "https://events.cmu.edu/live/events/34039-soft-tech-quilting-bee",
+          "https://events.cmu.edu/ideate/event/34039-soft-tech-quilting-bee"
         ]
       },
       {
-        "id": "7d417e67116fe2e359baf329",
-        "title": "Graduate Student Seminar",
-        "start": "2027-02-05T15:30:00.000Z",
-        "end": "2027-02-05T15:30:00.000Z",
+        "id": "10a245dafbe8d9d2700eaa22",
+        "title": "Soft Tech Quilting Bee",
+        "start": "2026-12-16T22:00:00.000Z",
+        "end": "2026-12-17T00:00:00.000Z",
         "sourceOccurrences": 2,
         "reasons": [
           "shared-event-link"
         ],
         "sourceConflicts": [],
         "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
+          "c7a2fb7ee246",
+          "ccabd5dde2a8"
         ],
         "originalUrls": [
-          "https://events.cmu.edu/mse/event/37771-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "fa9ce76853f63d632bf77e41",
-        "title": "Graduate Student Seminar",
-        "start": "2027-02-12T15:30:00.000Z",
-        "end": "2027-02-12T15:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37772-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "487f54cd5e55ef3685ea9036",
-        "title": "Graduate Student Seminar",
-        "start": "2027-02-19T15:30:00.000Z",
-        "end": "2027-02-19T15:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37773-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "68a6bb8f9845dbddde31389d",
-        "title": "Graduate Student Seminar",
-        "start": "2027-02-26T15:30:00.000Z",
-        "end": "2027-02-26T15:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37774-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "1c9b63892a6069d22f61b2f1",
-        "title": "Graduate Student Seminar",
-        "start": "2027-03-05T15:30:00.000Z",
-        "end": "2027-03-05T15:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37775-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "1abc067c45da4a420aa03bfa",
-        "title": "Graduate Student Seminar",
-        "start": "2027-03-19T14:30:00.000Z",
-        "end": "2027-03-19T14:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37777-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "c4b12bfdb7f041e3db957e8c",
-        "title": "Graduate Student Seminar",
-        "start": "2027-03-26T14:30:00.000Z",
-        "end": "2027-03-26T14:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37778-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "576b5d855f6bd15eb8d31e43",
-        "title": "Graduate Student Seminar",
-        "start": "2027-04-02T14:30:00.000Z",
-        "end": "2027-04-02T14:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37779-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "f1c98e66a6e1b74e87d1c13d",
-        "title": "Graduate Student Seminar",
-        "start": "2027-04-16T14:30:00.000Z",
-        "end": "2027-04-16T14:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37781-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "8e2b467f12eb53e02d43d554",
-        "title": "Graduate Student Seminar",
-        "start": "2027-04-23T14:30:00.000Z",
-        "end": "2027-04-23T14:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37782-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "2d344e0f46cdfde112927989",
-        "title": "Graduate Student Seminar",
-        "start": "2027-04-30T14:30:00.000Z",
-        "end": "2027-04-30T14:30:00.000Z",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "cdd4d5698566",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/mse/event/37783-graduate-student-seminar"
-        ]
-      },
-      {
-        "id": "be013351d04b3296bdf339fe",
-        "title": "Summer & Mini-5 Classes Begin",
-        "start": "2027-05-17",
-        "end": "2027-05-18",
-        "sourceOccurrences": 2,
-        "reasons": [
-          "shared-event-link"
-        ],
-        "sourceConflicts": [],
-        "sourceIds": [
-          "d93abdb4309a",
-          "e8b71eac1119"
-        ],
-        "originalUrls": [
-          "https://events.cmu.edu/dietrich/event/32186-summer-mini-5-classes-begin"
+          "https://events.cmu.edu/live/events/34040-soft-tech-quilting-bee",
+          "https://events.cmu.edu/ideate/event/34040-soft-tech-quilting-bee"
         ]
       },
       {
@@ -17631,6 +16049,6 @@
         ]
       }
     ],
-    "checkedAt": "2026-12-19T15:51:43.462Z"
+    "checkedAt": "2026-12-20T16:06:37.988Z"
   }
 }
