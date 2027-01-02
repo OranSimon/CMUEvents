@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fetchEvents } from '../src/adapters/index.mjs';
 import { fetchHtml, parseHtml } from '../src/adapters/html.mjs';
+import { normalizeCoverage, validateSourceCoverage } from '../src/lib/source-coverage.mjs';
 
 const plans = JSON.parse(readFileSync(new URL('../config/source-plans.json', import.meta.url))).plans;
 const base = 'https://example.edu/events/';
@@ -46,6 +47,39 @@ test('monthly navigation crosses years and follows advertised months only within
   assert.equal(result.coverage.inspectionComplete, true);
   assert.equal(result.coverage.assets.length, 3);
   assert.deepEqual(result.events, []);
+});
+
+test('a broken SV month template with both links disabled reports an upstream failure without clearing records', async () => {
+  const plan = plans.find(plan => plan.id === '97bebc670839');
+  const placeholder = '${parentTitle} ${gparent.name}';
+  const page = month(placeholder, '<a href="#">No Previous Events</a><span class="div"></span><a href="#">No Upcoming Events</a>')
+    .replace('class="calendar"', 'class="eventListing"')
+    + '<section class="eventListing"><a href="http://www.youtube.com/user/CMUEngineering">Videos</a></section>';
+  const collect = html => fetchEvents(plan, { fetchText: async url => {
+    assert.equal(url, plan.url);
+    return html;
+  } });
+  const result = await collect(page);
+  assert.equal(result.partial, true);
+  assert.ok(!result.completeSnapshot && !result.undated);
+  assert.deepEqual(result.events, []);
+  assert.deepEqual(result.coverage.internalIssues, []);
+  assert.equal(result.coverage.externalIssues.length, 1);
+  assert.equal(result.coverage.assets[0].monthLabel, placeholder);
+  const checkedAt = '2027-01-01T18:50:00Z';
+  const source = { id: plan.id, state: 'error', coverage: normalizeCoverage(result.coverage, checkedAt) };
+  assert.equal(validateSourceCoverage([source], [plan.id], checkedAt, checkedAt).passed, true);
+
+  for (const changed of [
+    page.replace(placeholder, 'Month unavailable'),
+    page.replace('href="#"', 'href="/events/archive"'),
+    page.replace('No Previous Events', 'No Upcoming Events'),
+    page.replace('<h2>Events</h2>', '<h2><a href="/new-calendar">Events</a></h2>'),
+    page.replace('</h3>', '</h3><p>New seminar</p>'),
+    page.replace('<span class="div"></span>', '<iframe src="/new-calendar"></iframe>'),
+  ]) {
+    assert.equal((await collect(changed)).coverage.inspectionComplete, false);
+  }
 });
 
 test('new content, missing headings and changed navigation require review rather than becoming healthy zero', async () => {

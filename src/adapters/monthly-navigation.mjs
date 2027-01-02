@@ -14,6 +14,20 @@ function monthIndex(text) {
   return match && month >= 0 ? +match[2] * 12 + month : null;
 }
 
+// The SV calendar can publish its literal template at year rollover. Only
+// recognize that failure when both directions are explicitly unavailable.
+function hasBrokenMonthTemplate(headings, navigation) {
+  if (headings.length !== 1 || headings.children().length || headings.text().trim() !== '${parentTitle} ${gparent.name}'
+    || navigation.length !== 1) return false;
+  const disabled = navigation.children('a[href="#"]');
+  if (disabled.length !== 2 || disabled.children().length
+    || disabled.first().text().trim() !== 'No Previous Events'
+    || disabled.last().text().trim() !== 'No Upcoming Events') return false;
+  const remaining = navigation.clone();
+  remaining.children('a[href="#"], span.div:empty').remove();
+  return !remaining.children().length && !remaining.text().trim();
+}
+
 /**
  * Inspect month navigation structurally and follow only advertised months in scope.
  * Unexpected content stays a parser gap, even if another card was recognized.
@@ -33,13 +47,15 @@ export function inspectMonthlyNavigation(html, plan, context = {}) {
   const headings = scopes.find(config.monthSelector);
   const month = headings.length === 1 ? monthIndex(headings.text()) : null;
   const navigation = scopes.find(config.navigationSelector);
-  if (!scopes.length || month === null || navigation.length !== 1 || !navigation.find('a[href]').length) {
+  const brokenTemplate = month === null && hasBrokenMonthTemplate(headings, navigation);
+  if (!scopes.length || (month === null && !brokenTemplate) || navigation.length !== 1 || !navigation.find('a[href]').length) {
     issues.push(`Monthly calendar structure is missing or ambiguous (${base})`);
   } else {
     const boundary = value => value ? +value.slice(0, 4) * 12 + +value.slice(5, 7) - 1 : null;
     const start = boundary(context.windowStart);
     const end = boundary(context.windowEnd);
     navigation.find('a[href]').each((_, element) => {
+      if (brokenTemplate) return;
       if (config.terminalSelector && config.terminalPattern && $(element).is(config.terminalSelector)
         && new RegExp(config.terminalPattern, 'i').test($(element).text().trim())
         && /^#?$/.test($(element).attr('href'))) return;
@@ -54,8 +70,10 @@ export function inspectMonthlyNavigation(html, plan, context = {}) {
     remaining.find(config.monthSelector).remove();
     remaining.find(config.navigationSelector).remove();
     if (config.headingSelector) {
-      if (remaining.find(config.headingSelector).length !== 1) issues.push(`Monthly calendar heading inventory changed (${base})`);
-      else remaining.find(config.headingSelector).remove();
+      const heading = remaining.find(config.headingSelector);
+      if (heading.length !== 1 || (brokenTemplate && (heading.children().length || heading.text().trim() !== 'Events'))) {
+        issues.push(`Monthly calendar heading inventory changed (${base})`);
+      } else heading.remove();
     }
     const allowed = new Set(config.ancillaryLinks || []);
     remaining.find('a[href]').each((_, element) => {
@@ -65,10 +83,14 @@ export function inspectMonthlyNavigation(html, plan, context = {}) {
       issues.push(`Monthly calendar contains content beyond recognized navigation; inspect current event structure (${base})`);
     }
   }
-  return { recognized: !issues.length, partial: Boolean(issues.length), undated: !issues.length,
-    paginationLinks: [...links], warnings: issues.length ? issues : [`Monitored monthly navigation without published occurrence records (${base})`],
+  const externalIssues = brokenTemplate && !issues.length
+    ? [`Publisher returned an unresolved month template with both navigation links disabled (${base})`] : [];
+  const warnings = [...issues, ...externalIssues];
+  const classification = issues.length ? 'unresolved-calendar-content' : brokenTemplate ? 'publisher-template-error' : 'navigation-only';
+  return { recognized: !issues.length, partial: Boolean(warnings.length), undated: !warnings.length,
+    paginationLinks: [...links], warnings: warnings.length ? warnings : [`Monitored monthly navigation without published occurrence records (${base})`],
     coverage: { version: 1, kind: 'monthly-navigation', inspectionComplete: !issues.length,
-      internalIssues: issues, externalIssues: [], nonBlockingIssues: [],
-      assets: [{ url: base, classification: issues.length ? 'unresolved-calendar-content' : 'navigation-only',
+      internalIssues: issues, externalIssues, nonBlockingIssues: [],
+      assets: [{ url: base, classification,
         monthLabel: headings.text().trim(), advertisedMonthsInWindow: [...links] }] } };
 }
